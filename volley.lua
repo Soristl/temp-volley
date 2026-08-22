@@ -1744,9 +1744,11 @@ function refletzSyncSystem()
   -- Should use the global copy, since the default tfm list
   -- can be outdated sometimes. @Vit0rg
   for n, data in pairs(tfm.get.room.playerList) do
-    if data.averageLatency < lowestSync then
-      lowestSync = data.averageLatency
-      bestPlayer = n
+    if not string.match(n, '%*') then
+      if data.averageLatency < lowestSync then
+        lowestSync = data.averageLatency
+        bestPlayer = n
+      end
     end
   end
 
@@ -2498,6 +2500,10 @@ local function cmdAdmin(args)
 
   if not target or permission > 1 then return end
 
+  if string.match(target, "%*") then
+    return
+  end
+
   -- This loop approach will be outdated when
   -- we are sure that the playerList is
   -- always updated on join and leave events.
@@ -2518,6 +2524,10 @@ local function cmdUnadmin(args)
 
   if not target then return end
   if USER_PERMISSIONS[target] > 2 then return end
+
+  if string.match(target, "%*") then
+    return
+  end
 
   -- Unadmin All (Perm Admin only)
   if USER_PERMISSIONS[name] > 2 then
@@ -3289,6 +3299,8 @@ COMMANDS = {
 
 -- Main handler
 function eventChatCommand(name, c)
+  if playerBan[name] then return end
+
   local args = split(c)
   local cmdName = string.lower(args[1])
   args[1] = name
@@ -3554,6 +3566,7 @@ end
   -- Vit0rg
 ]]
 function eventKeyboard(name, key, down, x, y, xv, yv)
+  if playerBan[name] then return end
   -- Shouldn't the player data be memoized?
   local player = tfm.get.room.playerList[name]
   if not player then return end
@@ -3871,12 +3884,13 @@ end
 --[[ src/events/eventNewPlayer.lua ]]--
 
 function eventNewPlayer(name)
-  if string.sub(name, 1, 1) == "*" then
+  if string.match(name, "%*") then
     tfm.exec.chatMessage("<bv>This room does not allow guest accounts to enter. Create an account to enter the room.<n>",
       name)
-    tfm.exec.kickPlayer(name)
+    playerBanHistory[name] = "VOLLEY SYSTEM"
+    playerBan[name] = true
 
-    return
+    tfm.exec.kickPlayer(name)
   end
 
   setPlayerData(name)
@@ -4041,6 +4055,7 @@ end
 --[[ src/events/eventPlayerDied.lua ]]--
 
 function eventPlayerDied(name)
+  if playerBan[name] then return end
   local playerName = name
   if playerInGame[playerName] and gameStats.canTransform and not playerPressSpace[name] then
     isPlayerDead[playerName] = true
@@ -4114,6 +4129,7 @@ end
 --[[ src/events/eventTextAreaCallback.lua ]]--
 
 function eventTextAreaCallback(id, name, c)
+  if playerBan[name] then return end
   if gameStats.initTimer > 2 and gameStats.canJoin then
     if string.sub(c, 1, 11) == "joinTeamRed" and playerInGame[name] == false and playersRed[tonumber(string.sub(c, 12))].name == '' then
       local isPlayerBanned = messagePlayerIsBanned(name)
@@ -4338,7 +4354,7 @@ function eventTextAreaCallback(id, name, c)
     closeWindow(20, nil)
   elseif c == "roomadmin" then
     tfm.exec.chatMessage("<rose>/room *#volley0" .. name .. "<n>", name)
-  elseif string.sub(c, 1, 4) == "sync" then
+  elseif string.sub(c, 1, 4) == "sync" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 2 then
     local playerSync = string.sub(c, 5)
 
     print(playerLeft[name])
@@ -4349,7 +4365,7 @@ function eventTextAreaCallback(id, name, c)
     else
       closeWindow(24, name)
       tfm.exec.setPlayerSync(playerSync)
-      tfm.exec.chatMessage("<bv>Set new player sync: " .. playerSync .. "<n>", nil)
+      tfm.exec.chatMessage("<bv>Set new player sync: " .. playerSync .. " selected by admin "..name.."<n>", nil)
     end
   elseif c == "openMode" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
     settingsMode[name] = true
@@ -13003,7 +13019,7 @@ end
 
 --[[ src/ui/addWindow/windowUISync.lua ]]--
 
-local function windowUISync(args)
+function windowUISync(args)
   local name = args[1]
   closeRankingUI(name)
   openRank[name] = false
@@ -13013,8 +13029,10 @@ local function windowUISync(args)
   local playersSync = {}
   local list = tfm.get.room.playerList
   for player, data in pairs(list) do
-    local latency = data.averageLatency
-    playersSync[#playersSync + 1] = { name = player, sync = latency, status = getSyncGrade(latency) }
+    if not string.match(player, "%*") then
+      local latency = data.averageLatency
+      playersSync[#playersSync + 1] = { name = player, sync = latency, status = getSyncGrade(latency) }
+    end
   end
 
   table.sort(playersSync, function(a, b) return a.sync < b.sync end)
@@ -13458,6 +13476,11 @@ function init()
   
 
   for name, data in pairs(tfm.get.room.playerList) do
+    if string.match(name, '%*') then
+      playerBanHistory[name] = 'VOLLEY SYSTEM'
+      playerBan[name] = true
+    end
+
     playerLeftRight[name] = 0
     playerConsumableKey[name] = 56
     playerConsumable[name] = true
