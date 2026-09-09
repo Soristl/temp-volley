@@ -88,7 +88,7 @@ tfm.exec.chatMessage_colors = {
 local lang = {}
 local languages = "[AR/BR/EN/FR/PL]"
 
-local gameVersion = "V2.4.0"
+local gameVersion = "V2.5.0"
 
 lang.br = {
   welcomeMessage = "<j>Bem vindo ao Volley, jogo criado por Refletz#6472<n>",
@@ -100,7 +100,7 @@ lang.br = {
   closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Fechar",
   helpTitle = "<p align='center'><font size='16px'>Como jogar Volley (" .. gameVersion .. ")",
   helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>O objetivo do vôlei é evitar que a bola caia no chão de sua quadra, e para evitar isso, você pode transformar seu rato em um objeto circular apertando a tecla <j>[ Espaço ]<n>, o rato se destransforma 3 segundos depois. A equipe que fazer 7 pontos primeiro vence!<br>Criar uma sala com admin: <bv><a href='event:roomadmin'>/sala *#volley0SeuNome#0000</a><n><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Para modificar o idioma do minigame<br><j>!join<n> <rose>*<n> - Para entrar na partida <br><j>!leave<n> <rose>*<n> - Para sair da partida e ir para a área de espectador<br><j>!resettimer<n> <vp>*<n> - Resetar o tempo no lobby antes de começar a partida<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Para selecionar um mapa em especifico antes de começar uma partida<br><j>!pw<n> <ch>[senha]<n> <vp>*<n> - Colocar uma senha na sala" },
+    [1] = { text = "<br><br><p align='left'><font size='12px'>O objetivo do vôlei é evitar que a bola caia no chão de sua quadra, e para evitar isso, você pode transformar seu rato em um objeto circular apertando a tecla <j>[ Espaço ]<n>, o rato se destransforma 3 segundos depois. A equipe que fazer 7 pontos primeiro vence!<br>O primeiro jogador da sala se torna o Room Creator. Criar uma sala: <bv><a href='event:roomadmin'>/sala *#volley0SeuNome#0000</a><n><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Para modificar o idioma do minigame<br><j>!join<n> <rose>*<n> - Para entrar na partida <br><j>!leave<n> <rose>*<n> - Para sair da partida e ir para a área de espectador<br><j>!resettimer<n> <vp>*<n> - Resetar o tempo no lobby antes de começar a partida<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Para selecionar um mapa em especifico antes de começar uma partida<br><j>!password / !pw<n> <ch>[senha]<n> <vp>*<n> - Colocar uma senha na sala" },
     [2] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!winscore<n> <ch>[número]<n> <rose>*<n> <vp>*<n> - Mudar o numero máximo de pontos para vencer uma partida<br><j>!customMap<n> <ch>[true ou false]<n> <ch>[index do mapa]<n> <vp>*<n> - Selecionar um mapa costumizado<br><j>!maps<n> - Mostra a lista de mapas<br><j>!votemap<n> <ch>[numero]<n> - Votar em um mapa costumizado para a próxima partida<br><j>!setscore<n> <ch>[nome do jogador]<n> <ch>[numero]<n> <rose>*<n> <vp>*<n> - Troca a score do jogador pelo numero<br><j>!setscore<n> <ch>[nome do jogador]<n> <rose>*<n> <vp>*<n> - Adiciona +1 a score do jogador<br><j>!setscore<n> <ch>[red ou blue]<n> <ch>[numero]<n> <rose>*<n> <vp>*<n> - Troca a score do time pelo numero<br><j>!4teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona o modo de 4 times do Volley<br>" },
     [3] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Seleciona o máximo de jogadores para entrar na sala<br><j>!balls<n> - Mostra a lista de bolas costumizadas do #Volley<br><j>!customball<n> <ch>[Número]<n> <vp>*<n> - Seleciona uma bola costumizável para a próxima partida<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Encerra uma partida que estava em andamento e retorna para o lobby<br><j>!setplayerforce<n> <ch>[Número: 0 - 1.05]<n> <vp>*<n> - Seleciona a força para o objeto esférico do rato<br><j>!2teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona o modo especial de 2 times<br><j>!sync<n> <vp>*<n> - O sistema escolhe o jogador com a menor latência para sincronizar a sala<br><j>!synctfm<n> <vp>*<n> - O sistema do TFM escolhe o jogador com a menor latência para sincronizar" },
     [4] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!skiptimer<n> <vp>*<n> - Inicia a partida o mais rápido possível<br><j>!realmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona Volley Real Mode<br><j>!twoballs<n> <ch>[true ou false]<n> <vp>*<n> - Ativa duas bolas em jogo<br><j>!consumables<n> <ch>[true ou false]<n> <vp>*<n> - Escolha um consumível com as teclas (7, 8, 9 e 0) e ative eles apertando M no modo normal<br><j>!settings<n> <vp>*<n> - Comando para fazer configurações globais na sala<br><j>!setsync<n> <vp>*<n> - Seleciona a sync para o jogador<br><j>!crown<n> <ch>[true ou false]<n> - Ativa/desativa imagens de coroa" },
@@ -142,7 +142,7 @@ lang.en = {
   closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Close",
   helpTitle = "<p align='center'><font size='16px'>How to play Volley (" .. gameVersion .. ")",
   helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>The objective of volleyball is to prevent the ball from falling to the floor of your court, and to avoid this, you can turn your mouse into a circular object by pressing the <j>[ Space ]<n> key, the mouse untransforms 3 seconds later. The team that scores 7 points first wins!<br>Create a room with admin: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - To modify the minigame language<br><j>!join<n> <rose>*<n> - To join the match<br><j>!leave<n> <rose>*<n> - To leave the match and go to the spectator area<br><j>!resettimer<n> <vp>*<n> - Reset time in the lobby before starting the match<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - To select a specific map before starting a match<br><j>!pw<n> <ch>[password]<n> <vp>*<n> - Put a password in the room" },
+    [1] = { text = "<br><br><p align='left'><font size='12px'>The objective of volleyball is to prevent the ball from falling to the floor of your court, and to avoid this, you can turn your mouse into a circular object by pressing the <j>[ Space ]<n> key, the mouse untransforms 3 seconds later. The team that scores 7 points first wins!<br>The first player in the room becomes the Room Creator. Create a room: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - To modify the minigame language<br><j>!join<n> <rose>*<n> - To join the match<br><j>!leave<n> <rose>*<n> - To leave the match and go to the spectator area<br><j>!resettimer<n> <vp>*<n> - Reset time in the lobby before starting the match<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - To select a specific map before starting a match<br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - Put a password in the room" },
     [2] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands):<br><br><j>!winscore<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Change the maximum number of points to win a match<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - Select a custom map<br><j>!maps<n> - Shows the list of maps<br><j>!votemap<n> <ch>[number]<n> - Vote for a custom map for the next match<br><j>!setscore<n> <ch>[Player name]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Swap the player's score by number<br><j>!setscore<n> <ch>[Player name]<n> <rose>*<n> <vp>*<n> - Adds +1 to player's score<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Swap the team's score for the number<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Select 4-team Volley mode" },
     [3] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Selects the maximum number of players to enter the room<br><j>!balls<n> - Shows the list of #Volley custom balls<br><j>!customball<n> <ch>[Number]<n> <vp>*<n> - Select a customizable ball for the next match<br><j>!lobby<n> <rose>*<n> <vp>*<n> - End a match that was in progress and return to the lobby<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - Selects the strength for the spherical mouse object<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Selects the special 2-team mode<br><j>!sync<n> <vp>*<n> - The system chooses the player with the lowest latency to synchronize the room<br><j>!synctfm<n> <vp>*<n> - The TFM system chooses the player with the lowest latency to synchronize the room" },
     [4] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands)<br><br><j>!skiptimer<n> <vp>*<n> - Start the game as quickly as possible<br><j>!realmode<n> <ch>[true or false]<n> <vp>*<n> - Selects Volley Real Mode<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - Activates two balls in game<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - Choose a consumable with the keys (7, 8, 9 and 0) and activate them by pressing M in normal mode<br><j>!settings<n> <vp>*<n> - Command to make global settings in the room<br><j>!setsync<n> <vp>*<n> - Selects sync for the player<br><j>!crown<n> <ch>[true or false]<n> - Enables/disables crown images" },
@@ -184,7 +184,7 @@ lang.ar = {
   closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>إغلاق",
   helpTitle = "<p align='center'><font size='16px'>كيفية لعب الكرة الطائرة (" .. gameVersion .. ")",
   helpText = {
-    [1] = { text = "<br><br><p align='right'><font size='12px'>هدف كرة الطائرة هو منع الكرة من السقوط إلى أرضية ملعب فريقك، ولتحقيق هذا، يمكنك تحويل الفأر الخاص بك إلى كائن دائري عن طريق الضغط على <j>[ مسطرة ]<n> مفتاح, ويعود الفأر إلى شكله الأصلي بعد 3 ثوانٍ. الفريق الذي يسجل 7 نقاط أولاً يفوز!<br>إنشاء غرفة بخاصيات المشرف: <bv><a href='event:roomadmin'>/room *#volley0إسمك#0000</a><n><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - لتعديل لغة النمط<br><j>!join<n> <rose>*<n> - للإنضمام للمباراة<br><j>!leave<n> <rose>*<n> - لمغادرة المباراة والذهاب إلى منطقة المتفرجين<br><j>!resettimer<n> <vp>*<n> - قم بإعادة ضبط الوقت في الردهة قبل بدء المباراة<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - لتحديد خريطة معينة قبل بدء المباراة<br><j>!pw<n> <ch>[password]<n> <vp>*<n> - ضع كلمة مرور في الغرفة" },
+    [1] = { text = "<br><br><p align='right'><font size='12px'>هدف كرة الطائرة هو منع الكرة من السقوط إلى أرضية ملعب فريقك، ولتحقيق هذا، يمكنك تحويل الفأر الخاص بك إلى كائن دائري عن طريق الضغط على <j>[ مسطرة ]<n> مفتاح, ويعود الفأر إلى شكله الأصلي بعد 3 ثوانٍ. الفريق الذي يسجل 7 نقاط أولاً يفوز!<br>أول لاعب يدخل الغرفة يصبح Room Creator. إنشاء غرفة: <bv><a href='event:roomadmin'>/room *#volley0إسمك#0000</a><n><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - لتعديل لغة النمط<br><j>!join<n> <rose>*<n> - للإنضمام للمباراة<br><j>!leave<n> <rose>*<n> - لمغادرة المباراة والذهاب إلى منطقة المتفرجين<br><j>!resettimer<n> <vp>*<n> - قم بإعادة ضبط الوقت في الردهة قبل بدء المباراة<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - لتحديد خريطة معينة قبل بدء المباراة<br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - ضع كلمة مرور في الغرفة" },
     [2] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف):<br><br><j>!winscore<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - تغيير الحد الأقصى لعدد النقاط للفوز بالمباراة<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - اختر ماب مخصص<br><j>!maps<n> - تظهر قائمة الخرائط<br><j>!votemap<n> <ch>[number]<n> - التصويت للحصول على ماب مخصص للمباراة القادمة<br><j>!setscore<n> <ch>[Player name]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - قم بتبديل نتيجة اللاعب بالرقم<br><j>!setscore<n> <ch>[Player name]<n> <rose>*<n> <vp>*<n> - يضيف +1 إلى نتيجة اللاعب<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - قم بتبديل نتيجة الفريق بالرقم<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - حدد وضع الكرة الطائرة المكون من 4 فرق" },
     [3] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - يحدد الحد الأقصى لعدد اللاعبين لدخول الغرفة<br><j>!balls<n> - تظهر قائمة الكرات الخاصة بالنمط <br><j>!customball<n> <ch>[Number]<n> <vp>*<n> - حدد كرة خاصة للمباراة القادمة<br><j>!lobby<n> <rose>*<n> <vp>*<n> - إنهاء المباراة الجارية والعودة إلى الردهة<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - تحديد قوة شكل الفأر الكروي<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - يختار الوضع الخاص المكون من فريقين<br><j>!sync<n> <vp>*<n> - يختار النظام اللاعب ذو زمن الاستجابة الأقل لمزامنة الغرفة<br><j>!synctfm<n> <vp>*<n> - يقام نظام TFM باختيار اللاعب صاحب أقل زمن استجابة لمزامنة الغرفة." },
     [4] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف)<br><br><j>!skiptimer<n> <vp>*<n> - يتخطى وقت الانتظار لبدء اللعبة إلى 5 ثواني <br><j>!realmode<n> <ch>[true or false خطأ]<n> <vp>*<n> - تحديد الوضع الحقيقي للكرة الطائرة<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - ينشط كرتين في اللعبة<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - اختر عنصرًا مستهلكًا به المفاتيح (7 و 8 و 9 و 0) وتفعيلها بالضغط على M في الوضع العادي<br><j>!settings<n> <vp>*<n> - الأمر بإجراء الإعدادات العامة في الغرفة<br><j>!setsync<n> <vp>*<n> - يحدد المزامنة للمشغل<br><j>!crown<n> <ch>[true or false]<n> - تمكين/تعطيل صور التاج" },
@@ -226,8 +226,8 @@ lang.fr = {
   closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Fermer",
   helpTitle = "<p align='center'><font size='16px'>Comment jouer au Volley (" .. gameVersion .. ")",
   helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>L'objectif du volley est d'éviter que la balle ne tombe sur le sol de votre côté du terrain, et pour éviter cela, vous pouvez transformer votre souris en un objet circulaire en pressant la touche <j><br>[ Espace ]<n>, la souris reprend sa forme originale 3 secondes plus tard. L'équipe qui marque 7 points en première gagne!<br>Créer un salon avec admin: <bv><a href='event:roomadmin'>/salon *#volley0VotreNom#0000</a><n><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Pour modifier la langue du mini-jeu<br><j>!join<n> <rose>*<n> - Pour rejoindre la partie<br><j>!leave<n> <rose>*<n> - Pour quitter la partie et aller dans la zone des spectateurs<br><j>!resettimer<n> <vp>*<n> - Réinitialise le temps dans le lobby avant de commencer la partie<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Pour sélectionner une carte spécifique avant de commencer la partie" },
-    [2] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!pw<n> <ch>[password]<n> <vp>*<n> - Mettre un mot de passe dans le salon<br><j>!winscore<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score à atteindre pour gagner la partie<br><j>!customMap<n> <ch>[true ou false]<n> <ch>[index de la carte]<n> <vp>*<n> - Sélectionne une carte customisée<br><j>!maps<n> - Affiche la liste de cartes<br><j>!votemap<n> <ch>[nombre]<n> - Vote pour une carte customisée pour la prochaine partie<br><j>!setscore<n> <ch>[Nom du joueur]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score du joueur par le nombre<br><j>!setscore<n> <ch>[Nom du joueur]<n> <rose>*<n> <vp>*<n> - Ajoute +1 au score du joueur<br><j>!setscore<n> <ch>[red ou blue]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score de l'équipe par le nombre<br><j>!4teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode de 4 équipes au Volley" },
+    [1] = { text = "<br><br><p align='left'><font size='12px'>L'objectif du volley est d'éviter que la balle ne tombe sur le sol de votre côté du terrain, et pour éviter cela, vous pouvez transformer votre souris en un objet circulaire en pressant la touche <j><br>[ Espace ]<n>, la souris reprend sa forme originale 3 secondes plus tard. L'équipe qui marque 7 points en première gagne!<br>Le premier joueur du salon devient Room Creator. Créer un salon: <bv><a href='event:roomadmin'>/salon *#volley0VotreNom#0000</a><n><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Pour modifier la langue du mini-jeu<br><j>!join<n> <rose>*<n> - Pour rejoindre la partie<br><j>!leave<n> <rose>*<n> - Pour quitter la partie et aller dans la zone des spectateurs<br><j>!resettimer<n> <vp>*<n> - Réinitialise le temps dans le lobby avant de commencer la partie<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Pour sélectionner une carte spécifique avant de commencer la partie" },
+    [2] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - Mettre un mot de passe dans le salon<br><j>!winscore<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score à atteindre pour gagner la partie<br><j>!customMap<n> <ch>[true ou false]<n> <ch>[index de la carte]<n> <vp>*<n> - Sélectionne une carte customisée<br><j>!maps<n> - Affiche la liste de cartes<br><j>!votemap<n> <ch>[nombre]<n> - Vote pour une carte customisée pour la prochaine partie<br><j>!setscore<n> <ch>[Nom du joueur]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score du joueur par le nombre<br><j>!setscore<n> <ch>[Nom du joueur]<n> <rose>*<n> <vp>*<n> - Ajoute +1 au score du joueur<br><j>!setscore<n> <ch>[red ou blue]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score de l'équipe par le nombre<br><j>!4teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode de 4 équipes au Volley" },
     [3] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Sélectionne le nombre maximum de joueurs pouvant entrer dans le salon<br><j>!balls<n> - Affiche la liste des balles customisées du #Volley<br><j>!customball<n> <ch>[Nombre]<n> <vp>*<n> - Sélectionne une balle customisée pour la prochaine partie<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Termine un match en cours et retourne au lobby<br><j>!setplayerforce<n> <ch>[Nombre: 0 - 1.05]<n> <vp>*<n> - Sélectionne la force pour l'objet sphérique de la souris<br><j>!2teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode de jeu spécial à 2 équipes<br><j>!sync<n> <vp>*<n> - Le système choisit le joueur avec la latence la plus faible pour synchroniser le salon<br><j>!synctfm<n> <vp>*<n> - Le système TFM choisit le joueur avec la latence la plus faible pour synchroniser le salon" },
     [4] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes amdin)<br><br><j>!skiptimer<n> <vp>*<n> - Commence la partie le plus vite possible<br><j>!realmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode réel de volée<br><j>!twoballs<n> <ch>[true ou false] <n> <vp>*<n> - Active deux balles dans le jeu<br><j>!consumables<n> <ch>[true ou false]<n> <vp>*<n> - Choisissez un consommable avec les touches (7, 8, 9 et 0) et activez-les en appuyant sur M en mode normal<br><j>!settings<n> <vp>*<n> - Commande pour effectuer les réglages globaux dans la pièce<br><j>!setsync<n> <vp>*<n> - Sélectionne la synchronisation pour le lecteur<br><j>!crown<n> <ch>[true ou false]<n> - Activer/désactiver les images de couronne" },
     [5] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes amdin)<br><br><j>!profile<n> <vp>*<n> - Affiche votre profil sur Volley, vous pouvez également ouvrir votre profil en utilisant la touche P<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - Affiche le profil du joueur sélectionné dans Volley<br><j>!stoptimer<n> <vp>*<n> - Arrête le temps du lobby<br><j>!3teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Active le mode à 3 équipes<br><j>!threeballs<n> <ch>[true ou false]<n> <vp>*<n> - Active le mode à 3 balles en mode 3 équipes" }
@@ -268,7 +268,7 @@ lang.pl = {
   closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Close",
   helpTitle = "<p align='center'><font size='16px'>Jak grać w Volley (" .. gameVersion .. ")",
   helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>Celem siatkówki jest zapobieganie upadkowi piłki na podłogę twojego boiska, a aby to osiągnąć, możesz zamienić myszkę w okrągły obiekt, naciskając przycisk <j>[ Space ]<n> Mysz wraca do pierwotnego kształtu po 3 sekundach. Drużyna, która pierwsza zdobędzie 7 punktów, wygrywa!<br>Stwórz swój pokój: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Aby zmodyfikować język minigry<br><j>!join<n> <rose>*<n> - Aby dołączyć do meczu<br><j>!leave<n> <rose>*<n> - Aby opuścić mecz i przejść do strefy oglądających<br><j>!resettimer<n> <vp>*<n> - Resetuje czas w lobby przed rozpoczęciem się meczu<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Aby wybrać określoną mapę przed rozpoczęciem meczu<br><j>!pw<n> <ch>[hasło]<n> <vp>*<n> - Ustaw hasło w pokoju" },
+    [1] = { text = "<br><br><p align='left'><font size='12px'>Celem siatkówki jest zapobieganie upadkowi piłki na podłogę twojego boiska, a aby to osiągnąć, możesz zamienić myszkę w okrągły obiekt, naciskając przycisk <j>[ Space ]<n> Mysz wraca do pierwotnego kształtu po 3 sekundach. Drużyna, która pierwsza zdobędzie 7 punktów, wygrywa!<br>Pierwszy gracz w pokoju zostaje Room Creator. Stwórz swój pokój: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Aby zmodyfikować język minigry<br><j>!join<n> <rose>*<n> - Aby dołączyć do meczu<br><j>!leave<n> <rose>*<n> - Aby opuścić mecz i przejść do strefy oglądających<br><j>!resettimer<n> <vp>*<n> - Resetuje czas w lobby przed rozpoczęciem się meczu<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Aby wybrać określoną mapę przed rozpoczęciem meczu<br><j>!password / !pw<n> <ch>[hasło]<n> <vp>*<n> - Ustaw hasło w pokoju" },
     [2] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora):<br><br><j>!winscore<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień maksymalną ilość punktów by wygrać mecz<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - Wybierz niestandardową mapę<br><j>!maps<n> - Pokazuje listę map<br><j>!votemap<n> <ch>[liczba]<n> - Głosowanie za niestadardową mapę w następnym meczu<br><j>!setscore<n> <ch>[nazwa gracza]<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień wynik gracza na liczbę<br><j>!setscore<n> <ch>[nazwa gracza]<n> <rose>*<n> <vp>*<n> - Dodaje +1 do wyniku gracza<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień wynik drużyny<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Wybierz 4-drużynowy Volley mode" },
     [3] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Wybierz maksymalną ilość graczy, którzy mogą dołączyć do pokoju<br><j>!balls<n> - Pokazuje listę niestandardowych piłek #Volley<br><j>!customball<n> <ch>[liczba]<n> <vp>*<n> - Wybierz niestandardową piłkę na następny mecz<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Zakończ mecz, który był w trakcie i wróć do lobby<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - Wybierz siłę dla okrągłego obiektu myszy<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Wybierz tryb specjalny dwóch drużyn<br><j>!sync<n> <vp>*<n> - System wybiera gracza z najniższym opóźnieniem, aby zsynchronizować pokój<br><j>!synctfm<n> <vp>*<n> - System TFM wybiera gracza z najniższym opóźnieniem, aby zsynchronizować pokój" },
     [4] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora)<br><br><j>!skiptimer<n> <vp>*<n> - Uruchom grę tak szybko, jak to możliwe<br><j>!realmode<n> <ch>[true or false]<n> <vp>*<n> - Wybiera tryb prawdziwej siatkówki<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - Aktywuje dwie kule w grze<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - Wybierz materiał eksploatacyjny za pomocą klawiszy (7, 8, 9 i 0) i aktywuj je naciskając M w trybie normalnym<br><j>!settings<n> <vp>*<n> - Polecenie wykonania globalnych ustawień w pomieszczeniu<br><j>!setsync<n> <vp>*<n> - Wybiera synchronizację odtwarzacza<br><j>!crown<n> <ch>[true or false]<n> - Włącz/wyłącz obrazy korony" },
@@ -298,6 +298,73 @@ lang.pl = {
     [6] = ""
   },
   mapSelect = 'Wybierz mapę'
+}
+
+lang.en.profile = {
+  title = "PLAYER PROFILE", modes = { "Normal", "2 teams", "3 teams", "4 teams", "Real" },
+  matches = "Matches played", wins = "Victories", rate = "Win rate", rank = "Room rank", unranked = "Unranked",
+  trophies = "Trophy showcase", trophy = "Trophy", quantity = "Collected %d time(s)", locked = "Not collected yet",
+  session = "Current room session", close = "Close", show = "Show trophy",
+  roles = { "Player", "Admin", "Temporary permanent admin", "Inactive permanent admin", "Permanent admin" },
+  notFound = "Player not found in this room session.", ambiguous = "Several players have this name. Use Name#0000."
+}
+lang.fr.profile = {
+  title = "PROFIL DU JOUEUR", modes = { "Normal", "2 équipes", "3 équipes", "4 équipes", "Real" },
+  matches = "Matchs joués", wins = "Victoires", rate = "Taux de victoire", rank = "Classement du salon", unranked = "Non classé",
+  trophies = "Vitrine de trophées", trophy = "Trophée", quantity = "Obtenu %d fois", locked = "Pas encore obtenu",
+  session = "Statistiques de la session du salon", close = "Fermer", show = "Montrer le trophée",
+  roles = { "Joueur", "Admin", "Tempo perma", "Perma inactif", "Perma" },
+  notFound = "Joueur introuvable dans cette session du salon.", ambiguous = "Plusieurs joueurs portent ce pseudo. Précise Nom#0000."
+}
+lang.br.profile = {
+  title = "PERFIL DO JOGADOR", modes = { "Normal", "2 equipes", "3 equipes", "4 equipes", "Real" },
+  matches = "Partidas jogadas", wins = "Vitórias", rate = "Taxa de vitórias", rank = "Posição na sala", unranked = "Sem classificação",
+  trophies = "Vitrine de troféus", trophy = "Troféu", quantity = "Obtido %d vez(es)", locked = "Ainda não obtido",
+  session = "Estatísticas da sessão da sala", close = "Fechar", show = "Mostrar troféu",
+  roles = { "Jogador", "Admin", "Admin permanente temporário", "Admin permanente inativo", "Admin permanente" },
+  notFound = "Jogador não encontrado nesta sessão da sala.", ambiguous = "Vários jogadores têm esse nome. Use Nome#0000."
+}
+lang.pl.profile = {
+  title = "PROFIL GRACZA", modes = { "Normalny", "2 drużyny", "3 drużyny", "4 drużyny", "Real" },
+  matches = "Rozegrane mecze", wins = "Zwycięstwa", rate = "Procent zwycięstw", rank = "Pozycja w pokoju", unranked = "Bez pozycji",
+  trophies = "Kolekcja trofeów", trophy = "Trofeum", quantity = "Zdobyto %d raz(y)", locked = "Jeszcze nie zdobyto",
+  session = "Statystyki bieżącej sesji pokoju", close = "Zamknij", show = "Pokaż trofeum",
+  roles = { "Gracz", "Admin", "Tymczasowy stały admin", "Nieaktywny stały admin", "Stały admin" },
+  notFound = "Nie znaleziono gracza w tej sesji pokoju.", ambiguous = "Kilku graczy ma tę nazwę. Użyj Nazwa#0000."
+}
+lang.ar.profile = {
+  title = "ملف اللاعب", modes = { "عادي", "فريقان", "3 فرق", "4 فرق", "Real" },
+  matches = "المباريات", wins = "الانتصارات", rate = "نسبة الفوز", rank = "ترتيب الغرفة", unranked = "غير مصنف",
+  trophies = "مجموعة الجوائز", trophy = "جائزة", quantity = "تم الحصول عليها %d مرة", locked = "لم يتم الحصول عليها بعد",
+  session = "إحصائيات جلسة الغرفة الحالية", close = "إغلاق", show = "عرض الجائزة",
+  roles = { "لاعب", "مشرف", "مشرف دائم مؤقت", "مشرف دائم غير نشط", "مشرف دائم" },
+  notFound = "اللاعب غير موجود في جلسة الغرفة الحالية.", ambiguous = "هناك عدة لاعبين بهذا الاسم. استخدم Name#0000."
+}
+
+lang.en.ranking = {
+  title = "ROOM RANKING", you = "Your rank", player = "Player · click to view profile", matches = "Matches", rate = "Win %",
+  players = "%d ranked players", teamWins = "Wins by team", teams = { "Red", "Blue", "Yellow", "Green" },
+  empty = "No matches played in this mode yet.", findMe = "Find my position"
+}
+lang.fr.ranking = {
+  title = "CLASSEMENT DU SALON", you = "Ta position", player = "Joueur · cliquer pour voir le profil", matches = "Matchs", rate = "Victoire %",
+  players = "%d joueurs classés", teamWins = "Victoires par équipe", teams = { "Rouge", "Bleu", "Jaune", "Vert" },
+  empty = "Aucun match joué dans ce mode pour le moment.", findMe = "Trouver ma position"
+}
+lang.br.ranking = {
+  title = "CLASSIFICAÇÃO DA SALA", you = "Sua posição", player = "Jogador · clique para ver o perfil", matches = "Partidas", rate = "Vitória %",
+  players = "%d jogadores classificados", teamWins = "Vitórias por equipe", teams = { "Verm.", "Azul", "Amar.", "Verde" },
+  empty = "Nenhuma partida jogada neste modo ainda.", findMe = "Encontrar minha posição"
+}
+lang.pl.ranking = {
+  title = "RANKING POKOJU", you = "Twoja pozycja", player = "Gracz · kliknij, aby zobaczyć profil", matches = "Mecze", rate = "Wygrane %",
+  players = "%d sklasyfikowanych graczy", teamWins = "Wygrane drużyn", teams = { "Czerw.", "Nieb.", "Żółty", "Ziel." },
+  empty = "Nie rozegrano jeszcze meczów w tym trybie.", findMe = "Znajdź moją pozycję"
+}
+lang.ar.ranking = {
+  title = "ترتيب الغرفة", you = "ترتيبك", player = "اللاعب · اضغط لعرض الملف", matches = "مباريات", rate = "الفوز %",
+  players = "%d لاعبين مصنفين", teamWins = "انتصارات الفرق", teams = { "أحمر", "أزرق", "أصفر", "أخضر" },
+  empty = "لم تلعب أي مباريات في هذا الوضع بعد.", findMe = "اعثر على ترتيبي"
 }
 
 
@@ -583,14 +650,8 @@ else
   trad = lang.en
 end
 
-local regex = "#volley%d+([%+_]*[%w_#]+)"
-local getRoomAdmin = string.match(tfm.get.room.name, regex)
-
-if getRoomAdmin ~= nil then
-  USER_PERMISSIONS[getRoomAdmin] = 2
-else
-  getRoomAdmin = ''
-end
+-- Session ownership is separate from the existing permission levels.
+local roomCreator = { name = nil, adminRevoked = false, selectionClosed = false }
 
 tfm.exec.disableAutoShaman(true)
 tfm.exec.disableAutoNewGame(true)
@@ -655,30 +716,37 @@ local rankThreeTeamsMode = {}
 local playersThreeTeamsMode = {}
 local pageThreeTeamsMode = {}
 local openRank = {}
+local rankingState = {}
 local countMatches = 0
 local playerLastMatchCount = {}
 local playerLeft = {}
 
 local showCrownImages = {}
-local redCrown = { '15296835cdd.png', '1529683757b.png', '15296838f74.png', '1529683a830.png', '1529683c1e0.png',
-  '1529655c3e4.png', '1529655df16.png', '1529655fb1b.png', '152965616ff.png', '15296563a9e.png' }
-local blueCrown = { '1529682cc1e.png', '1529682e815.png', '15296830d1a.png', '1529683291f.png', '15296834389.png',
-  '1529653b65f.png', '1529653d855.png', '1529653fa44.png', '15296541aed.png', '15296543994.png' }
-local yellowCrown = { '192e02e0140.png', '192e02e18b0.png', '192e02e3022.png', '192e02e4795.png', '192e02e5f06.png',
-  '192e02e767b.png', '192e02e8deb.png', '192e02ea7b1.png', '192e02ebf90.png', '192e02ed701.png' }
-local greenCrown = { '192e02d16d0.png', '192e02d2e3f.png', '192e02d45b2.png', '192e02d5d22.png', '192e02d7494.png',
-  '192e02d8c06.png', '192e02da37a.png', '192e02dbaea.png', '192e02dd25c.png', '192e02de9ce.png' }
+local redCrown = { '1a078540734.png', '1a078542676.png', '1a078545557.png', '1a078547498.png', '1a0785493dc.png',
+  '1a07854baed.png', '1a07854da2f.png', '1a07854f19f.png', '1a078550912.png', '1a078552083.png' }
+local blueCrown = { '1a078523255.png', '1a0785249c6.png', '1a078526139.png', '1a0785278ab.png', '1a07852901b.png',
+  '1a07852a78c.png', '1a07852befe.png', '1a07852d670.png', '1a07852ede3.png', '1a078530553.png' }
+local yellowCrown = { '1a0785537f5.png', '1a078554f67.png', '1a0785566d6.png', '1a078557e46.png', '1a0785595b7.png',
+  '1a07855ad29.png', '1a07855c49a.png', '1a07855dc0b.png', '1a07855f37c.png', '1a078560aeb.png' }
+local greenCrown = { '1a078531cc4.png', '1a078533435.png', '1a078534ba9.png', '1a07853631b.png', '1a078537a8c.png',
+  '1a0785391fd.png', '1a07853a96e.png', '1a07853c0e1.png', '1a07853d852.png', '1a07853efc2.png' }
 local rankCrown = {}
 
 local playerAchievements = {}
 local playerAchievementsImages = {}
 local playerTrophyImage = {}
 local isOpenProfile = {}
+local profileState = {}
+local profileKeyTime = {}
+local rankKeyTime = {}
+local panelOpenTime = {}
 local timestamp = 0
 
 local selectMapOpen = {}
 local selectMapPage = {}
 local selectMapImages = {}
+local selectBallOpen = {}
+local selectBallPage = {}
 local customMapCommand = {}
 
 local lobbySpawn = {}
@@ -762,6 +830,8 @@ for name, data in pairs(tfm.get.room.playerList) do
   selectMapOpen[name] = false
   selectMapPage[name] = 1
   selectMapImages[name] = {}
+  selectBallOpen[name] = false
+  selectBallPage[name] = 1
 
   isOpenProfile[name] = false
   playerTrophyImage[name] = 0
@@ -821,24 +891,28 @@ end
 firstRun = true
 
 
+
 --[[ src/globals/balls.lua ]]--
 
 local balls = {
-  [1] = { id = 6, isImage = false, image = '', name = 'Default ball' },
-  [2] = { id = 608, isImage = false, image = '', name = 'Futuristic ball' },
-  [3] = { id = 611, isImage = false, image = '', name = 'Dino egg ball' },
-  [4] = { id = 612, isImage = false, image = '', name = 'Basketball' },
-  [5] = { id = 616, isImage = false, image = '', name = 'Earth ball' },
-  [6] = { id = 619, isImage = false, image = '', name = 'Poisoned apple ball' },
-  [7] = { id = 621, isImage = false, image = '', name = 'Snow globe ball' },
-  [8] = { id = 626, isImage = false, image = '', name = 'Bubble ball' },
-  [9] = { id = 630, isImage = false, image = '', name = 'Moon ball' },
-  [10] = { id = 635, isImage = false, image = '', name = 'Crystal ball' },
-  [11] = { id = 6, isImage = true, image = '18fd18e2334.png', name = 'White Volley ball' },
-  [12] = { id = 6, isImage = true, image = '18fd18e5dc6.png', name = 'Original Volley ball' },
-  [13] = { id = 604, isImage = true, image = '197d9275c53.png', name = 'Morocco ball' },
-  [14] = { id = 604, isImage = false, image = '', name = 'Soccer ball' },
-  [15] = { id = 6, isImage = true, image = '19a63e144c6.png', name = 'Uruguay ball' }
+  [1] = { id = 6, isImage = false, image = '1a063033815.png', name = 'Default ball' },
+  [2] = { id = 608, isImage = false, image = '1a063037e69.png', name = 'Futuristic ball' },
+  [3] = { id = 611, isImage = false, image = '1a063034f85.png', name = 'Dino egg ball' },
+  [4] = { id = 612, isImage = false, image = '1a06302f1c3.png', name = 'Basketball' },
+  [5] = { id = 616, isImage = false, image = '1a0630366f8.png', name = 'Earth ball' },
+  [6] = { id = 619, isImage = false, image = '1a06303ad4e.png', name = 'Poisoned apple ball' },
+  [7] = { id = 621, isImage = false, image = '1a06303c4c1.png', name = 'Snow globe ball' },
+  [8] = { id = 626, isImage = false, image = '1a063030932.png', name = 'Bubble ball' },
+  [9] = { id = 630, isImage = false, image = '1a0630395db.png', name = 'Moon ball' },
+  [10] = { id = 635, isImage = false, image = '1a0630320a2.png', name = 'Crystal ball' },
+  [11] = { id = 6, isImage = true, image = '18fd18e2334.png', name = 'White Volley ball', size = 30, category = 'collection' },
+  [12] = { id = 6, isImage = true, image = '18fd18e5dc6.png', name = 'Original Volley ball', size = 30, category = 'collection', categoryOrder = 0 },
+  [13] = { id = 604, isImage = true, image = 'img@1a080202d73', name = 'Morocco ball', size = 30, category = 'worldcup' },
+  [14] = { id = 604, isImage = false, image = '1a06303dc32.png', name = 'Soccer ball' },
+  [15] = { id = 6, isImage = true, image = 'img@1a08020e8dd', name = 'Uruguay ball', size = 30, category = 'worldcup' },
+  [16] = { id = 6, isImage = true, image = 'img@1a0802163d6', name = 'Lagon Volley ball', size = 30, category = 'collection' },
+  [17] = { id = 6, isImage = true, image = 'img@1a080213157', name = 'Corail Volley ball', size = 30, category = 'collection' },
+  [18] = { id = 6, isImage = true, image = 'img@1a08021a21f', name = 'Royal Volley ball', size = 30, category = 'collection' }
   -- [99] = {
   --   id = 6,
   --   isImage = no,
@@ -846,6 +920,27 @@ local balls = {
   --   name = 'Custom ball'
   -- }
 }
+
+-- Attaches the ball skin image to a spawned ball object.
+-- Skins are 40x40 px by default; legacy 30x30 skins declare size = 30.
+function addBallSkin(objId)
+  local ball = balls[gameStats.customBallId]
+
+  if not objId or ball.image == '' then return end
+
+  local offset = -(ball.size or 40) / 2
+  tfm.exec.addImage(ball.image, "#" .. objId, offset, offset, nil, 1, 1, _, 10)
+end
+
+
+
+--[[ src/globals/clubhouse.lua ]]--
+
+-- Clubhouse assets matched by exact decoded RGBA pixels.
+clubhouse = {["images"]={["01-lobby-details-v2-3200x1800.png"]="1a076680835.jpg",["02-room-settings-650x300.png"]="1a075f6a64f.png",["03-select-map-ball-650x300.png"]="1a075f6bdc9.png",["04-menu-200x270.png"]="1a075f6d535.png",["05-profile-660x330.png"]="1a075f6eca7.png",["06-ranking-740x350.png"]="1a075f7041a.png",["07-help-650x300.png"]="1a075f71b8b.png",["08-podium-600x160.png"]="1a075f732fb.png",["02-score-couverture-100x106.png"]="1a0764ed43b.png",["10-victory-560x160.png"]="1a075f761df.png",["18-logo-volley.png"]="1a075f7794e.png",["19-logo-clubhouse.png"]="1a075f790c1.png",["20-join-red-free-150x40.png"]="1a075f7a831.png",["20-join-red-occupied-150x40.png"]="1a075f7bfa3.png",["21-join-blue-free-150x40.png"]="1a075f7d714.png",["21-join-blue-occupied-150x40.png"]="1a075f7ee88.png",["22-join-yellow-free-150x40.png"]="1a075f805f8.png",["22-join-yellow-occupied-150x40.png"]="1a075f81d69.png",["23-join-green-free-150x40.png"]="1a075f834da.png",["23-join-green-occupied-150x40.png"]="1a075f84c4e.png",["24-button-menu-100x30.png"]="1a075f863bd.png",["25-button-select-map-ball-150x30.png"]="1a075f87b2d.png",["26-button-room-settings-150x30.png"]="1a075f8929d.png",["27-select-ball-650x300.png"]="1a07607da71.png",["28-sync-400x250.png"]="1a075f96216.png",["29-dropdown-modes-190x146.png"]="1a075f97988.png",["30-dropdown-map-sizes-190x98.png"]="1a075f990fa.png",["titre-balls-ar.png"]="1a075f9a86c.png",["titre-balls-br.png"]="1a075f9bfdd.png",["titre-balls-en.png"]="1a075f9d750.png",["titre-balls-fr.png"]="1a075f9eec3.png",["titre-balls-pl.png"]="1a075fa0635.png",["titre-credits-ar.png"]="1a075fa1da7.png",["titre-credits-br.png"]="1a075fa3518.png",["titre-credits-en.png"]="1a075fa4c9b.png",["titre-credits-fr.png"]="1a075fa63fd.png",["titre-credits-pl.png"]="1a075fa7b6f.png",["titre-help-ar.png"]="1a075fa92e2.png",["titre-help-br.png"]="1a075faaa52.png",["titre-help-en.png"]="1a075fac1c4.png",["titre-help-fr.png"]="1a075fad939.png",["titre-help-pl.png"]="1a075faf0a9.png",["titre-maps-ar.png"]="1a075fb081a.png",["titre-maps-br.png"]="1a075fb1f8b.png",["titre-maps-en.png"]="1a075fb36fc.png",["titre-maps-fr.png"]="1a075fb4e6e.png",["titre-maps-pl.png"]="1a075fb65e1.png",["titre-menu-ar.png"]="1a075fb7d52.png",["titre-menu-br.png"]="1a075fc3ec4.png",["titre-menu-en.png"]="1a075fc3ec4.png",["titre-menu-fr.png"]="1a075fc3ec4.png",["titre-menu-pl.png"]="1a075fc3ec4.png",["titre-profile-ar.png"]="1a075fc5634.png",["titre-profile-br.png"]="1a075fc6da5.png",["titre-profile-en.png"]="1a075fc8516.png",["titre-profile-fr.png"]="1a075fc9c8a.png",["titre-profile-pl.png"]="1a075fcb3fb.png",["titre-ranking-ar.png"]="1a075fccb6b.png",["titre-ranking-br.png"]="1a075fce2de.png",["titre-ranking-en.png"]="1a075fd90d1.png",["titre-ranking-fr.png"]="1a075fda844.png",["titre-ranking-pl.png"]="1a075fdbfb6.png",["titre-real_rules-ar.png"]="1a075fdd725.png",["titre-real_rules-br.png"]="1a075fdee96.png",["titre-real_rules-en.png"]="1a075fe0609.png",["titre-real_rules-fr.png"]="1a075fe1d7b.png",["titre-real_rules-pl.png"]="1a075fe34eb.png",["titre-settings-ar.png"]="1a075fe4c5b.png",["titre-settings-br.png"]="1a075fe63cd.png",["titre-settings-en.png"]="1a075fe7b3f.png",["titre-settings-fr.png"]="1a075fe92b0.png",["titre-settings-pl.png"]="1a075feaa22.png",["titre-sync-ar.png"]="1a075fec193.png",["titre-sync-br.png"]="1a075fed906.png",["titre-sync-en.png"]="1a075fef078.png",["titre-sync-fr.png"]="1a075ff07eb.png",["titre-sync-pl.png"]="1a075ff1f5c.png",["titre-victory-ar.png"]="1a075ff36cd.png",["titre-victory-br.png"]="1a075ff4e40.png",["titre-victory-en.png"]="1a075ff65b1.png",["titre-victory-fr.png"]="1a075ff7d23.png",["titre-victory-pl.png"]="1a075ff9492.png"},["screens"]={["lobby"]={["file"]="01-lobby-details-v2-3200x1800.png",["x"]=0,["y"]=0,["width"]=800,["height"]=400,["base"]=93000,["regions"]={["countdown"]={["x"]=375,["y"]=65,["width"]=50,["height"]=25,["font_size"]=18,["align"]="center",["color"]="#DEC18A"}}},["settings"]={["file"]="02-room-settings-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=93100,["regions"]={["title"]={["x"]=74,["y"]=18,["width"]=482,["height"]=25,["font_size"]=16,["align"]="center",["color"]="#DEC18A"},["close"]={["x"]=594,["y"]=21,["width"]=27,["height"]=25,["font_size"]=18,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.close",["display"]="close_icon"},["tab_left"]={["x"]=25,["y"]=60,["width"]=287,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.game"},["tab_right"]={["x"]=335,["y"]=60,["width"]=288,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.advanced"},["label_1"]={["x"]=28,["y"]=94,["width"]=375,["height"]=31,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="settings.mode"},["action_1"]={["x"]=427,["y"]=99,["width"]=190,["height"]=21,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.normal"},["label_2"]={["x"]=28,["y"]=134,["width"]=375,["height"]=31,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="settings.randomball"},["action_2"]={["x"]=427,["y"]=139,["width"]=190,["height"]=21,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="state.enabled"},["label_3"]={["x"]=28,["y"]=174,["width"]=375,["height"]=31,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="settings.randommap"},["action_3"]={["x"]=427,["y"]=179,["width"]=190,["height"]=21,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="state.disabled"},["label_4"]={["x"]=28,["y"]=214,["width"]=375,["height"]=31,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="settings.two_balls"},["action_4"]={["x"]=427,["y"]=219,["width"]=190,["height"]=21,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="state.disabled"},["previous"]={["x"]=37,["y"]=263,["width"]=143,["height"]=17,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.previous"},["page"]={["x"]=275,["y"]=263,["width"]=100,["height"]=17,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.page"},["next"]={["x"]=466,["y"]=263,["width"]=143,["height"]=17,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.next"}}},["selector"]={["file"]="03-select-map-ball-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=93200,["regions"]={["title"]={["x"]=74,["y"]=18,["width"]=482,["height"]=25,["font_size"]=16,["align"]="center",["color"]="#DEC18A"},["close"]={["x"]=594,["y"]=21,["width"]=27,["height"]=25,["font_size"]=18,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.close",["display"]="close_icon"},["tab_left"]={["x"]=25,["y"]=60,["width"]=287,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.maps"},["tab_right"]={["x"]=335,["y"]=60,["width"]=288,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.balls"},["preview_1"]={["x"]=27,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_1"]={["x"]=27,["y"]=188,["width"]=103,["height"]=18,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_1"]={["x"]=32,["y"]=219,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["vote_1"]={["x"]=32,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.vote"},["preview_2"]={["x"]=149,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_2"]={["x"]=149,["y"]=188,["width"]=103,["height"]=18,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_2"]={["x"]=154,["y"]=219,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["vote_2"]={["x"]=154,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.vote"},["preview_3"]={["x"]=271,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_3"]={["x"]=271,["y"]=188,["width"]=103,["height"]=18,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_3"]={["x"]=276,["y"]=219,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["vote_3"]={["x"]=276,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.vote"},["preview_4"]={["x"]=393,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_4"]={["x"]=393,["y"]=188,["width"]=103,["height"]=18,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_4"]={["x"]=398,["y"]=219,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["vote_4"]={["x"]=398,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.vote"},["preview_5"]={["x"]=515,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_5"]={["x"]=515,["y"]=188,["width"]=103,["height"]=18,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_5"]={["x"]=520,["y"]=219,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["vote_5"]={["x"]=520,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.vote"},["previous"]={["x"]=33,["y"]=269,["width"]=136,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.previous"},["page"]={["x"]=306,["y"]=269,["width"]=38,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.page"},["next"]={["x"]=479,["y"]=269,["width"]=136,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.next"}}},["menu"]={["file"]="04-menu-200x270.png",["x"]=5,["y"]=15,["width"]=200,["height"]=270,["base"]=93300,["regions"]={["title"]={["x"]=28,["y"]=48,["width"]=147,["height"]=23,["font_size"]=14,["align"]="center",["color"]="#DEC18A"},["close"]={["x"]=169,["y"]=12,["width"]=17,["height"]=20,["font_size"]=14,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.close",["display"]="close_icon"},["item_1"]={["x"]=40,["y"]=87,["width"]=132,["height"]=23,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="title.help"},["item_2"]={["x"]=40,["y"]=124,["width"]=132,["height"]=23,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.real"},["item_3"]={["x"]=40,["y"]=161,["width"]=132,["height"]=23,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="title.ranking"},["item_4"]={["x"]=40,["y"]=198,["width"]=132,["height"]=23,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="title.credits"},["footer"]={["x"]=36,["y"]=242,["width"]=136,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#DEC18A"}}},["profile"]={["file"]="05-profile-660x330.png",["x"]=70,["y"]=35,["width"]=660,["height"]=330,["base"]=93400,["regions"]={["title"]={["x"]=54,["y"]=17,["width"]=394,["height"]=17,["font_size"]=10,["align"]="left",["color"]="#DEC18A"},["name"]={["x"]=54,["y"]=39,["width"]=430,["height"]=30,["font_size"]=21,["align"]="left",["color"]="#E3ECE7"},["role"]={["x"]=24,["y"]=69,["width"]=435,["height"]=21,["font_size"]=10,["align"]="left",["color"]="#DEC18A",["text_key"]="role.creator"},["close"]={["x"]=550,["y"]=13,["width"]=91,["height"]=16,["font_size"]=10,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close"},["rank"]={["x"]=510,["y"]=32,["width"]=125,["height"]=37,["font_size"]=28,["align"]="right",["color"]="#DEC18A"},["rank_label"]={["x"]=470,["y"]=69,["width"]=165,["height"]=20,["font_size"]=10,["align"]="right",["color"]="#E3ECE7",["text_key"]="profile.rank"},["mode_1"]={["x"]=24,["y"]=99,["width"]=114,["height"]=23,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.normal"},["mode_2"]={["x"]=147,["y"]=99,["width"]=114,["height"]=23,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.two"},["mode_3"]={["x"]=270,["y"]=99,["width"]=114,["height"]=23,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.three"},["mode_4"]={["x"]=393,["y"]=99,["width"]=114,["height"]=23,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.four"},["mode_5"]={["x"]=516,["y"]=99,["width"]=114,["height"]=23,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.real"},["stat_label_1"]={["x"]=24,["y"]=135,["width"]=190,["height"]=16,["font_size"]=10,["align"]="left",["color"]="#A9BCB4",["text_key"]="profile.matches"},["stat_value_1"]={["x"]=24,["y"]=152,["width"]=190,["height"]=32,["font_size"]=25,["align"]="left",["color"]="#E3ECE7"},["stat_label_2"]={["x"]=235,["y"]=135,["width"]=190,["height"]=16,["font_size"]=10,["align"]="left",["color"]="#A9BCB4",["text_key"]="profile.wins"},["stat_value_2"]={["x"]=235,["y"]=152,["width"]=190,["height"]=32,["font_size"]=25,["align"]="left",["color"]="#E3ECE7"},["stat_label_3"]={["x"]=446,["y"]=135,["width"]=190,["height"]=16,["font_size"]=10,["align"]="left",["color"]="#A9BCB4",["text_key"]="profile.rate"},["stat_value_3"]={["x"]=446,["y"]=152,["width"]=190,["height"]=32,["font_size"]=25,["align"]="left",["color"]="#E3ECE7"},["trophies_title"]={["x"]=24,["y"]=192,["width"]=600,["height"]=20,["font_size"]=12,["align"]="left",["color"]="#E3ECE7",["text_key"]="profile.trophies"},["trophy_1"]={["x"]=24,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_2"]={["x"]=130,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_3"]={["x"]=236,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_4"]={["x"]=342,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_5"]={["x"]=448,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_6"]={["x"]=554,["y"]=215,["width"]=82,["height"]=50,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["trophy_detail"]={["x"]=24,["y"]=271,["width"]=475,["height"]=28,["font_size"]=10,["align"]="left",["color"]="#E3ECE7",["text_key"]="profile.trophy_count"},["equip"]={["x"]=515,["y"]=277,["width"]=120,["height"]=24,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.show_trophy"},["session"]={["x"]=24,["y"]=305,["width"]=610,["height"]=13,["font_size"]=9,["align"]="left",["color"]="#A9BCB4",["text_key"]="profile.session"}}},["ranking"]={["file"]="06-ranking-740x350.png",["x"]=30,["y"]=25,["width"]=740,["height"]=350,["base"]=93500,["regions"]={["title"]={["x"]=52,["y"]=14,["width"]=530,["height"]=27,["font_size"]=17,["align"]="left",["color"]="#DEC18A"},["close"]={["x"]=611,["y"]=15,["width"]=109,["height"]=23,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close"},["session"]={["x"]=20,["y"]=41,["width"]=650,["height"]=15,["font_size"]=9,["align"]="left",["color"]="#A9BCB4",["text_key"]="profile.session"},["mode_1"]={["x"]=20,["y"]=60,["width"]=131,["height"]=24,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.normal"},["mode_2"]={["x"]=162,["y"]=60,["width"]=131,["height"]=24,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.two"},["mode_3"]={["x"]=304,["y"]=60,["width"]=131,["height"]=24,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.three"},["mode_4"]={["x"]=446,["y"]=60,["width"]=131,["height"]=24,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.four"},["mode_5"]={["x"]=588,["y"]=60,["width"]=131,["height"]=24,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="mode.real"},["own_rank"]={["x"]=20,["y"]=92,["width"]=380,["height"]=21,["font_size"]=11,["align"]="left",["color"]="#DEC18A",["text_key"]="ranking.your_rank"},["players"]={["x"]=403,["y"]=92,["width"]=317,["height"]=21,["font_size"]=10,["align"]="right",["color"]="#E3ECE7",["text_key"]="ranking.total"},["column_0"]={["x"]=20,["y"]=118,["width"]=31,["height"]=20,["font_size"]=10,["align"]="left",["color"]="#A9BCB4"},["column_1"]={["x"]=56,["y"]=118,["width"]=222,["height"]=20,["font_size"]=10,["align"]="left",["color"]="#E3ECE7",["text_key"]="ranking.player"},["column_2"]={["x"]=285,["y"]=118,["width"]=63,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#A9BCB4",["text_key"]="ranking.matches"},["column_3"]={["x"]=353,["y"]=118,["width"]=67,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="ranking.wins"},["column_4"]={["x"]=425,["y"]=118,["width"]=80,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#A9BCB4",["text_key"]="ranking.rate"},["column_5"]={["x"]=520,["y"]=118,["width"]=43,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#EF7777",["text_key"]="team.short_red"},["column_6"]={["x"]=572,["y"]=118,["width"]=43,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#75A8FA",["text_key"]="team.short_blue"},["column_7"]={["x"]=624,["y"]=118,["width"]=43,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#F5C264",["text_key"]="team.short_yellow"},["column_8"]={["x"]=676,["y"]=118,["width"]=43,["height"]=20,["font_size"]=10,["align"]="center",["color"]="#69C4A0",["text_key"]="team.short_green"},["row_0"]={["x"]=18,["y"]=141,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_0_0"]={["x"]=20,["y"]=141,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_0_1"]={["x"]=56,["y"]=141,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_0_2"]={["x"]=285,["y"]=141,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_0_3"]={["x"]=353,["y"]=141,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_0_4"]={["x"]=425,["y"]=141,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_0_5"]={["x"]=520,["y"]=141,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_0_6"]={["x"]=572,["y"]=141,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_0_7"]={["x"]=624,["y"]=141,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_0_8"]={["x"]=676,["y"]=141,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_1"]={["x"]=18,["y"]=162,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_1_0"]={["x"]=20,["y"]=162,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_1_1"]={["x"]=56,["y"]=162,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_1_2"]={["x"]=285,["y"]=162,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_1_3"]={["x"]=353,["y"]=162,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_1_4"]={["x"]=425,["y"]=162,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_1_5"]={["x"]=520,["y"]=162,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_1_6"]={["x"]=572,["y"]=162,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_1_7"]={["x"]=624,["y"]=162,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_1_8"]={["x"]=676,["y"]=162,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_2"]={["x"]=18,["y"]=183,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_2_0"]={["x"]=20,["y"]=183,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_2_1"]={["x"]=56,["y"]=183,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_2_2"]={["x"]=285,["y"]=183,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_2_3"]={["x"]=353,["y"]=183,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_2_4"]={["x"]=425,["y"]=183,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_2_5"]={["x"]=520,["y"]=183,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_2_6"]={["x"]=572,["y"]=183,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_2_7"]={["x"]=624,["y"]=183,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_2_8"]={["x"]=676,["y"]=183,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_3"]={["x"]=18,["y"]=204,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_3_0"]={["x"]=20,["y"]=204,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_3_1"]={["x"]=56,["y"]=204,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_3_2"]={["x"]=285,["y"]=204,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_3_3"]={["x"]=353,["y"]=204,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_3_4"]={["x"]=425,["y"]=204,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_3_5"]={["x"]=520,["y"]=204,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_3_6"]={["x"]=572,["y"]=204,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_3_7"]={["x"]=624,["y"]=204,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_3_8"]={["x"]=676,["y"]=204,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_4"]={["x"]=18,["y"]=225,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_4_0"]={["x"]=20,["y"]=225,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_4_1"]={["x"]=56,["y"]=225,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_4_2"]={["x"]=285,["y"]=225,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_4_3"]={["x"]=353,["y"]=225,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_4_4"]={["x"]=425,["y"]=225,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_4_5"]={["x"]=520,["y"]=225,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_4_6"]={["x"]=572,["y"]=225,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_4_7"]={["x"]=624,["y"]=225,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_4_8"]={["x"]=676,["y"]=225,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_5"]={["x"]=18,["y"]=246,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_5_0"]={["x"]=20,["y"]=246,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_5_1"]={["x"]=56,["y"]=246,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_5_2"]={["x"]=285,["y"]=246,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_5_3"]={["x"]=353,["y"]=246,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_5_4"]={["x"]=425,["y"]=246,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_5_5"]={["x"]=520,["y"]=246,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_5_6"]={["x"]=572,["y"]=246,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_5_7"]={["x"]=624,["y"]=246,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_5_8"]={["x"]=676,["y"]=246,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_6"]={["x"]=18,["y"]=267,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_6_0"]={["x"]=20,["y"]=267,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_6_1"]={["x"]=56,["y"]=267,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_6_2"]={["x"]=285,["y"]=267,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_6_3"]={["x"]=353,["y"]=267,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_6_4"]={["x"]=425,["y"]=267,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_6_5"]={["x"]=520,["y"]=267,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_6_6"]={["x"]=572,["y"]=267,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_6_7"]={["x"]=624,["y"]=267,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_6_8"]={["x"]=676,["y"]=267,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["row_7"]={["x"]=18,["y"]=288,["width"]=704,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["cell_7_0"]={["x"]=20,["y"]=288,["width"]=31,["height"]=19,["font_size"]=11,["align"]="left",["color"]="#A9BCB4"},["cell_7_1"]={["x"]=56,["y"]=288,["width"]=222,["height"]=19,["font_size"]=10,["align"]="left",["color"]="#E3ECE7"},["cell_7_2"]={["x"]=285,["y"]=288,["width"]=63,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_7_3"]={["x"]=353,["y"]=288,["width"]=67,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["cell_7_4"]={["x"]=425,["y"]=288,["width"]=80,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#A9BCB4"},["cell_7_5"]={["x"]=520,["y"]=288,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#EF7777"},["cell_7_6"]={["x"]=572,["y"]=288,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#75A8FA"},["cell_7_7"]={["x"]=624,["y"]=288,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#F5C264"},["cell_7_8"]={["x"]=676,["y"]=288,["width"]=43,["height"]=19,["font_size"]=11,["align"]="center",["color"]="#69C4A0"},["previous"]={["x"]=20,["y"]=315,["width"]=135,["height"]=22,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.previous"},["page"]={["x"]=160,["y"]=315,["width"]=75,["height"]=22,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.page"},["find_me"]={["x"]=250,["y"]=315,["width"]=230,["height"]=22,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.find_me"},["next"]={["x"]=570,["y"]=315,["width"]=150,["height"]=22,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.next"}}},["help"]={["file"]="07-help-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=93600,["regions"]={["title"]={["x"]=54,["y"]=19,["width"]=478,["height"]=25,["font_size"]=16,["align"]="left",["color"]="#DEC18A"},["close"]={["x"]=550,["y"]=15,["width"]=80,["height"]=20,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close"},["previous"]={["x"]=28,["y"]=263,["width"]=170,["height"]=20,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="action.previous"},["page"]={["x"]=290,["y"]=263,["width"]=70,["height"]=20,["font_size"]=11,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.page"},["next"]={["x"]=452,["y"]=263,["width"]=170,["height"]=20,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.next"},["body"]={["x"]=24,["y"]=57,["width"]=602,["height"]=190,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"}}},["podium"]={["file"]="08-podium-600x160.png",["x"]=100,["y"]=115,["width"]=600,["height"]=160,["base"]=93700,["regions"]={["place_1"]={["x"]=16,["y"]=60,["width"]=171,["height"]=72,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["place_2"]={["x"]=215,["y"]=37,["width"]=173,["height"]=95,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["place_3"]={["x"]=416,["y"]=68,["width"]=168,["height"]=64,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"}}},["score"]={["file"]="02-score-couverture-100x106.png",["x"]=0,["y"]=20,["width"]=100,["height"]=64,["base"]=93800,["regions"]={["value"]={["x"]=17,["y"]=14,["width"]=70,["height"]=42,["font_size"]=36,["align"]="center",["color"]="#EF7777"}}},["victory"]={["file"]="10-victory-560x160.png",["x"]=120,["y"]=120,["width"]=560,["height"]=160,["base"]=93900,["regions"]={["message"]={["x"]=67,["y"]=60,["width"]=426,["height"]=42,["font_size"]=28,["align"]="center",["color"]="#75A8FA"},["detail"]={["x"]=68,["y"]=106,["width"]=424,["height"]=20,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="victory.winner"}}},["selector_balls"]={["file"]="27-select-ball-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=94000,["regions"]={["title"]={["x"]=74,["y"]=18,["width"]=482,["height"]=25,["font_size"]=16,["align"]="center",["color"]="#DEC18A"},["close"]={["x"]=594,["y"]=21,["width"]=27,["height"]=25,["font_size"]=18,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.close",["display"]="close_icon"},["tab_left"]={["x"]=25,["y"]=60,["width"]=287,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.maps"},["tab_right"]={["x"]=335,["y"]=60,["width"]=288,["height"]=22,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="tab.balls"},["preview_1"]={["x"]=27,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_1"]={["x"]=27,["y"]=188,["width"]=103,["height"]=40,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_1"]={["x"]=32,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["preview_2"]={["x"]=149,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_2"]={["x"]=149,["y"]=188,["width"]=103,["height"]=40,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_2"]={["x"]=154,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["preview_3"]={["x"]=271,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_3"]={["x"]=271,["y"]=188,["width"]=103,["height"]=40,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_3"]={["x"]=276,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["preview_4"]={["x"]=393,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_4"]={["x"]=393,["y"]=188,["width"]=103,["height"]=40,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_4"]={["x"]=398,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["preview_5"]={["x"]=515,["y"]=98,["width"]=104,["height"]=76,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_5"]={["x"]=515,["y"]=188,["width"]=103,["height"]=40,["font_size"]=11,["align"]="center",["color"]="#E3ECE7"},["select_5"]={["x"]=520,["y"]=240,["width"]=93,["height"]=14,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.select"},["previous"]={["x"]=33,["y"]=269,["width"]=136,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.previous"},["page"]={["x"]=306,["y"]=269,["width"]=38,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.page"},["next"]={["x"]=479,["y"]=269,["width"]=136,["height"]=15,["font_size"]=10,["align"]="center",["color"]="#E3ECE7",["text_key"]="action.next"}}},["credits"]={["file"]="07-help-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=94100,["regions"]={["title"]={["x"]=54,["y"]=19,["width"]=478,["height"]=25,["font_size"]=16,["align"]="left",["color"]="#DEC18A"},["close"]={["x"]=550,["y"]=15,["width"]=80,["height"]=20,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close"},["body"]={["x"]=24,["y"]=62,["width"]=602,["height"]=204,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"}}},["real_rules"]={["file"]="07-help-650x300.png",["x"]=125,["y"]=60,["width"]=650,["height"]=300,["base"]=94200,["regions"]={["title"]={["x"]=54,["y"]=19,["width"]=478,["height"]=25,["font_size"]=16,["align"]="left",["color"]="#DEC18A"},["close"]={["x"]=550,["y"]=15,["width"]=80,["height"]=20,["font_size"]=11,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close"},["body"]={["x"]=24,["y"]=62,["width"]=602,["height"]=204,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"}}},["sync"]={["file"]="28-sync-400x250.png",["x"]=300,["y"]=70,["width"]=400,["height"]=250,["base"]=94300,["regions"]={["title"]={["x"]=48,["y"]=16,["width"]=270,["height"]=24,["font_size"]=16,["align"]="left",["color"]="#E3ECE7"},["close"]={["x"]=325,["y"]=15,["width"]=57,["height"]=20,["font_size"]=14,["align"]="right",["color"]="#E3ECE7",["text_key"]="action.close",["display"]="close_icon"},["instruction"]={["x"]=22,["y"]=47,["width"]=356,["height"]=24,["font_size"]=10,["align"]="left",["color"]="#E3ECE7",["text_key"]="sync.instruction"},["empty"]={["x"]=22,["y"]=106,["width"]=356,["height"]=60,["font_size"]=12,["align"]="center",["color"]="#E3ECE7",["text_key"]="state.no_players"},["row_1"]={["x"]=22,["y"]=78,["width"]=356,["height"]=24,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_1"]={["x"]=29,["y"]=79,["width"]=276,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["ping_1"]={["x"]=311,["y"]=79,["width"]=57,["height"]=22,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["row_2"]={["x"]=22,["y"]=107,["width"]=356,["height"]=24,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_2"]={["x"]=29,["y"]=108,["width"]=276,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["ping_2"]={["x"]=311,["y"]=108,["width"]=57,["height"]=22,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["row_3"]={["x"]=22,["y"]=136,["width"]=356,["height"]=24,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_3"]={["x"]=29,["y"]=137,["width"]=276,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["ping_3"]={["x"]=311,["y"]=137,["width"]=57,["height"]=22,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["row_4"]={["x"]=22,["y"]=165,["width"]=356,["height"]=24,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_4"]={["x"]=29,["y"]=166,["width"]=276,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["ping_4"]={["x"]=311,["y"]=166,["width"]=57,["height"]=22,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"},["row_5"]={["x"]=22,["y"]=194,["width"]=356,["height"]=24,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["name_5"]={["x"]=29,["y"]=195,["width"]=276,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7"},["ping_5"]={["x"]=311,["y"]=195,["width"]=57,["height"]=22,["font_size"]=10,["align"]="right",["color"]="#E3ECE7"}}},["dropdown_modes"]={["file"]="29-dropdown-modes-190x146.png",["x"]=552,["y"]=184,["width"]=190,["height"]=146,["base"]=94400,["regions"]={["option_1"]={["x"]=12,["y"]=12,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="mode.normal"},["option_2"]={["x"]=12,["y"]=36,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="mode.four"},["option_3"]={["x"]=12,["y"]=60,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="mode.three"},["option_4"]={["x"]=12,["y"]=84,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="mode.two"},["option_5"]={["x"]=12,["y"]=108,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="mode.real"}}},["dropdown_map_sizes"]={["file"]="30-dropdown-map-sizes-190x98.png",["x"]=552,["y"]=184,["width"]=190,["height"]=98,["base"]=94500,["regions"]={["option_1"]={["x"]=12,["y"]=12,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="size.small"},["option_2"]={["x"]=12,["y"]=36,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="size.large"},["option_3"]={["x"]=12,["y"]=60,["width"]=166,["height"]=22,["font_size"]=11,["align"]="left",["color"]="#E3ECE7",["text_key"]="size.extra_large"}}}},["titles"]={["menu"]={["fr"]={["file"]="titre-menu-fr.png",["x"]=33,["y"]=63},["en"]={["file"]="titre-menu-en.png",["x"]=33,["y"]=63},["br"]={["file"]="titre-menu-br.png",["x"]=33,["y"]=63},["pl"]={["file"]="titre-menu-pl.png",["x"]=33,["y"]=63},["ar"]={["file"]="titre-menu-ar.png",["x"]=33,["y"]=63}},["selector"]={["fr"]={["file"]="titre-maps-fr.png",["x"]=199,["y"]=78},["en"]={["file"]="titre-maps-en.png",["x"]=199,["y"]=78},["br"]={["file"]="titre-maps-br.png",["x"]=199,["y"]=78},["pl"]={["file"]="titre-maps-pl.png",["x"]=199,["y"]=78},["ar"]={["file"]="titre-maps-ar.png",["x"]=199,["y"]=78}},["selector_balls"]={["fr"]={["file"]="titre-balls-fr.png",["x"]=199,["y"]=78},["en"]={["file"]="titre-balls-en.png",["x"]=199,["y"]=78},["br"]={["file"]="titre-balls-br.png",["x"]=199,["y"]=78},["pl"]={["file"]="titre-balls-pl.png",["x"]=199,["y"]=78},["ar"]={["file"]="titre-balls-ar.png",["x"]=199,["y"]=78}},["settings"]={["fr"]={["file"]="titre-settings-fr.png",["x"]=199,["y"]=78},["en"]={["file"]="titre-settings-en.png",["x"]=199,["y"]=78},["br"]={["file"]="titre-settings-br.png",["x"]=199,["y"]=78},["pl"]={["file"]="titre-settings-pl.png",["x"]=199,["y"]=78},["ar"]={["file"]="titre-settings-ar.png",["x"]=199,["y"]=78}},["profile"]={["fr"]={["file"]="titre-profile-fr.png",["x"]=124,["y"]=52},["en"]={["file"]="titre-profile-en.png",["x"]=124,["y"]=52},["br"]={["file"]="titre-profile-br.png",["x"]=124,["y"]=52},["pl"]={["file"]="titre-profile-pl.png",["x"]=124,["y"]=52},["ar"]={["file"]="titre-profile-ar.png",["x"]=124,["y"]=52}},["ranking"]={["fr"]={["file"]="titre-ranking-fr.png",["x"]=82,["y"]=39},["en"]={["file"]="titre-ranking-en.png",["x"]=82,["y"]=39},["br"]={["file"]="titre-ranking-br.png",["x"]=82,["y"]=39},["pl"]={["file"]="titre-ranking-pl.png",["x"]=82,["y"]=39},["ar"]={["file"]="titre-ranking-ar.png",["x"]=82,["y"]=39}},["help"]={["fr"]={["file"]="titre-help-fr.png",["x"]=179,["y"]=79},["en"]={["file"]="titre-help-en.png",["x"]=179,["y"]=79},["br"]={["file"]="titre-help-br.png",["x"]=179,["y"]=79},["pl"]={["file"]="titre-help-pl.png",["x"]=179,["y"]=79},["ar"]={["file"]="titre-help-ar.png",["x"]=179,["y"]=79}},["credits"]={["fr"]={["file"]="titre-credits-fr.png",["x"]=179,["y"]=79},["en"]={["file"]="titre-credits-en.png",["x"]=179,["y"]=79},["br"]={["file"]="titre-credits-br.png",["x"]=179,["y"]=79},["pl"]={["file"]="titre-credits-pl.png",["x"]=179,["y"]=79},["ar"]={["file"]="titre-credits-ar.png",["x"]=179,["y"]=79}},["real_rules"]={["fr"]={["file"]="titre-real_rules-fr.png",["x"]=179,["y"]=79},["en"]={["file"]="titre-real_rules-en.png",["x"]=179,["y"]=79},["br"]={["file"]="titre-real_rules-br.png",["x"]=179,["y"]=79},["pl"]={["file"]="titre-real_rules-pl.png",["x"]=179,["y"]=79},["ar"]={["file"]="titre-real_rules-ar.png",["x"]=179,["y"]=79}},["sync"]={["fr"]={["file"]="titre-sync-fr.png",["x"]=348,["y"]=86},["en"]={["file"]="titre-sync-en.png",["x"]=348,["y"]=86},["br"]={["file"]="titre-sync-br.png",["x"]=348,["y"]=86},["pl"]={["file"]="titre-sync-pl.png",["x"]=348,["y"]=86},["ar"]={["file"]="titre-sync-ar.png",["x"]=348,["y"]=86}},["victory"]={["fr"]={["file"]="titre-victory-fr.png",["x"]=187,["y"]=180},["en"]={["file"]="titre-victory-en.png",["x"]=187,["y"]=180},["br"]={["file"]="titre-victory-br.png",["x"]=187,["y"]=180},["pl"]={["file"]="titre-victory-pl.png",["x"]=187,["y"]=180},["ar"]={["file"]="titre-victory-ar.png",["x"]=187,["y"]=180}}},["strings"]={["title.menu"]={["fr"]="Menu",["en"]="Menu",["br"]="Menu",["pl"]="Menu",["ar"]="القائمة"},["title.maps"]={["fr"]="Choisir une carte",["en"]="Select a map",["br"]="Escolher mapa",["pl"]="Wybierz mapę",["ar"]="اختر خريطة"},["title.balls"]={["fr"]="Choisir un ballon",["en"]="Select a ball",["br"]="Escolher bola",["pl"]="Wybierz piłkę",["ar"]="اختر كرة"},["title.settings"]={["fr"]="Réglages du salon",["en"]="Room settings",["br"]="Configurações da sala",["pl"]="Ustawienia pokoju",["ar"]="إعدادات الغرفة"},["title.profile"]={["fr"]="Profil du joueur",["en"]="Player profile",["br"]="Perfil do jogador",["pl"]="Profil gracza",["ar"]="ملف اللاعب"},["title.ranking"]={["fr"]="Classement du salon",["en"]="Room ranking",["br"]="Classificação da sala",["pl"]="Ranking pokoju",["ar"]="ترتيب الغرفة"},["title.help"]={["fr"]="Comment jouer",["en"]="How to play",["br"]="Como jogar",["pl"]="Jak grać",["ar"]="كيفية اللعب"},["title.credits"]={["fr"]="Crédits",["en"]="Credits",["br"]="Créditos",["pl"]="Twórcy",["ar"]="الاعتمادات"},["title.real_rules"]={["fr"]="Règles du Real Mode",["en"]="Real Mode rules",["br"]="Regras do Real Mode",["pl"]="Zasady Real Mode",["ar"]="قواعد الوضع الحقيقي"},["title.sync"]={["fr"]="Joueur de synchronisation",["en"]="Sync player",["br"]="Jogador de sincronização",["pl"]="Gracz synchronizacji",["ar"]="لاعب المزامنة"},["title.victory"]={["fr"]="Victoire",["en"]="Victory",["br"]="Vitória",["pl"]="Zwycięstwo",["ar"]="انتصار"},["action.close"]={["fr"]="Fermer",["en"]="Close",["br"]="Fechar",["pl"]="Zamknij",["ar"]="إغلاق"},["action.previous"]={["fr"]="Précédent",["en"]="Previous",["br"]="Anterior",["pl"]="Wstecz",["ar"]="السابق"},["action.next"]={["fr"]="Suivant",["en"]="Next",["br"]="Próximo",["pl"]="Dalej",["ar"]="التالي"},["action.join"]={["fr"]="Rejoindre",["en"]="Join",["br"]="Entrar",["pl"]="Dołącz",["ar"]="انضمام"},["action.leave"]={["fr"]="Quitter l’équipe",["en"]="Leave team",["br"]="Sair da equipe",["pl"]="Opuść drużynę",["ar"]="مغادرة الفريق"},["action.select"]={["fr"]="Choisir",["en"]="Select",["br"]="Escolher",["pl"]="Wybierz",["ar"]="اختيار"},["action.selected"]={["fr"]="Sélectionné",["en"]="Selected",["br"]="Selecionado",["pl"]="Wybrano",["ar"]="محدد"},["map.selected"]={["fr"]="Choisie",["en"]="Selected",["br"]="Selecionado",["pl"]="Wybrana",["ar"]="محددة"},["ball.selected"]={["fr"]="Choisi",["en"]="Selected",["br"]="Selecionada",["pl"]="Wybrana",["ar"]="محددة"},["action.vote"]={["fr"]="Voter ({count})",["en"]="Vote ({count})",["br"]="Votar ({count})",["pl"]="Głosuj ({count})",["ar"]="تصويت ({count})"},["action.voted"]={["fr"]="Vote enregistré",["en"]="Vote recorded",["br"]="Voto registrado",["pl"]="Głos zapisany",["ar"]="تم تسجيل الصوت"},["action.find_me"]={["fr"]="Ma position",["en"]="My position",["br"]="Minha posição",["pl"]="Moja pozycja",["ar"]="ترتيبي"},["action.show_trophy"]={["fr"]="Afficher",["en"]="Display",["br"]="Exibir",["pl"]="Pokaż",["ar"]="عرض"},["action.page"]={["fr"]="{page} / {pages}",["en"]="{page} / {pages}",["br"]="{page} / {pages}",["pl"]="{page} / {pages}",["ar"]="{page} / {pages}"},["state.enabled"]={["fr"]="Activé",["en"]="Enabled",["br"]="Ativado",["pl"]="Włączone",["ar"]="مفعّل"},["state.disabled"]={["fr"]="Désactivé",["en"]="Disabled",["br"]="Desativado",["pl"]="Wyłączone",["ar"]="معطّل"},["state.unavailable"]={["fr"]="Indisponible",["en"]="Unavailable",["br"]="Indisponível",["pl"]="Niedostępne",["ar"]="غير متاح"},["state.admin_only"]={["fr"]="Admin requis",["en"]="Admin required",["br"]="Requer admin",["pl"]="Wymagany admin",["ar"]="للمشرف فقط"},["state.waiting"]={["fr"]="En attente",["en"]="Waiting",["br"]="Aguardando",["pl"]="Oczekiwanie",["ar"]="انتظار"},["state.empty"]={["fr"]="Aucun résultat",["en"]="No results",["br"]="Nenhum resultado",["pl"]="Brak wyników",["ar"]="لا توجد نتائج"},["state.no_players"]={["fr"]="Aucun joueur disponible",["en"]="No players available",["br"]="Nenhum jogador disponível",["pl"]="Brak dostępnych graczy",["ar"]="لا يوجد لاعبون متاحون"},["state.unranked"]={["fr"]="Non classé",["en"]="Unranked",["br"]="Sem classificação",["pl"]="Bez pozycji",["ar"]="غير مصنف"},["state.no_matches"]={["fr"]="Aucun match joué dans ce mode.",["en"]="No matches played in this mode.",["br"]="Nenhuma partida neste modo.",["pl"]="Brak rozegranych meczów w tym trybie.",["ar"]="لم تُلعب مباريات في هذا الوضع."},["state.locked_trophy"]={["fr"]="Trophée non obtenu",["en"]="Trophy not earned",["br"]="Troféu não obtido",["pl"]="Trofeum niezdobyte",["ar"]="لم تُكتسب الجائزة"},["lobby.menu"]={["fr"]="Menu",["en"]="Menu",["br"]="Menu",["pl"]="Menu",["ar"]="القائمة"},["lobby.selector"]={["fr"]="Carte / ballon",["en"]="Map / ball",["br"]="Mapa / bola",["pl"]="Mapa / piłka",["ar"]="خريطة / كرة"},["lobby.settings"]={["fr"]="Réglages",["en"]="Settings",["br"]="Configurações",["pl"]="Ustawienia",["ar"]="الإعدادات"},["lobby.starts_in"]={["fr"]="Départ dans {seconds} s",["en"]="Starts in {seconds}s",["br"]="Começa em {seconds}s",["pl"]="Start za {seconds} s",["ar"]="تبدأ بعد {seconds} ث"},["tab.maps"]={["fr"]="Cartes",["en"]="Maps",["br"]="Mapas",["pl"]="Mapy",["ar"]="الخرائط"},["tab.balls"]={["fr"]="Ballons",["en"]="Balls",["br"]="Bolas",["pl"]="Piłki",["ar"]="الكرات"},["tab.game"]={["fr"]="Partie",["en"]="Game",["br"]="Partida",["pl"]="Gra",["ar"]="المباراة"},["tab.advanced"]={["fr"]="Options avancées",["en"]="Advanced options",["br"]="Opções avançadas",["pl"]="Opcje zaawansowane",["ar"]="خيارات متقدمة"},["mode.normal"]={["fr"]="Normal",["en"]="Normal",["br"]="Normal",["pl"]="Normalny",["ar"]="عادي"},["mode.two"]={["fr"]="2 équipes",["en"]="2 teams",["br"]="2 equipes",["pl"]="2 drużyny",["ar"]="فريقان"},["mode.three"]={["fr"]="3 équipes",["en"]="3 teams",["br"]="3 equipes",["pl"]="3 drużyny",["ar"]="ثلاثة فرق"},["mode.four"]={["fr"]="4 équipes",["en"]="4 teams",["br"]="4 equipes",["pl"]="4 drużyny",["ar"]="أربعة فرق"},["mode.real"]={["fr"]="Real Mode",["en"]="Real Mode",["br"]="Real Mode",["pl"]="Real Mode",["ar"]="Real Mode"},["size.small"]={["fr"]="Petit",["en"]="Small",["br"]="Pequeno",["pl"]="Mały",["ar"]="صغير"},["size.large"]={["fr"]="Grand",["en"]="Large",["br"]="Grande",["pl"]="Duży",["ar"]="كبير"},["size.extra_large"]={["fr"]="Très grand",["en"]="Extra large",["br"]="Muito grande",["pl"]="Bardzo duży",["ar"]="كبير جدًا"},["settings.mode"]={["fr"]="Mode de jeu",["en"]="Game mode",["br"]="Modo de jogo",["pl"]="Tryb gry",["ar"]="وضع اللعب"},["settings.randomball"]={["fr"]="Commande !randomball",["en"]="!randomball command",["br"]="Comando !randomball",["pl"]="Komenda !randomball",["ar"]="أمر !randomball"},["settings.randommap"]={["fr"]="Commande !randommap",["en"]="!randommap command",["br"]="Comando !randommap",["pl"]="Komenda !randommap",["ar"]="أمر !randommap"},["settings.two_balls"]={["fr"]="Deux ballons",["en"]="Two balls",["br"]="Duas bolas",["pl"]="Dwie piłki",["ar"]="كرتان"},["settings.map_size"]={["fr"]="Taille du terrain — mode normal",["en"]="Court size — Normal mode",["br"]="Tamanho da quadra — modo normal",["pl"]="Rozmiar boiska — tryb normalny",["ar"]="حجم الملعب — الوضع العادي"},["settings.consumables"]={["fr"]="Consommables — mode normal",["en"]="Consumables — Normal mode",["br"]="Consumíveis — modo normal",["pl"]="Przedmioty jednorazowe — tryb normalny",["ar"]="الأدوات الاستهلاكية — الوضع العادي"},["settings.three_balls"]={["fr"]="Trois ballons — mode 3 équipes",["en"]="Three balls — 3-team mode",["br"]="Três bolas — modo de 3 equipes",["pl"]="Trzy piłki — tryb 3 drużyn",["ar"]="ثلاث كرات — وضع ثلاثة فرق"},["settings.minimalist"]={["fr"]="Décor minimaliste",["en"]="Minimalist scenery",["br"]="Cenário minimalista",["pl"]="Minimalistyczna sceneria",["ar"]="ديكور مبسط"},["profile.matches"]={["fr"]="Matchs joués",["en"]="Matches played",["br"]="Partidas jogadas",["pl"]="Rozegrane mecze",["ar"]="المباريات"},["profile.wins"]={["fr"]="Victoires",["en"]="Wins",["br"]="Vitórias",["pl"]="Zwycięstwa",["ar"]="الانتصارات"},["profile.rate"]={["fr"]="Taux de victoire",["en"]="Win rate",["br"]="Taxa de vitórias",["pl"]="Procent zwycięstw",["ar"]="نسبة الفوز"},["profile.rank"]={["fr"]="Rang dans le salon",["en"]="Room rank",["br"]="Posição na sala",["pl"]="Pozycja w pokoju",["ar"]="الترتيب في الغرفة"},["profile.trophies"]={["fr"]="Trophées",["en"]="Trophies",["br"]="Troféus",["pl"]="Trofea",["ar"]="الجوائز"},["profile.trophy_count"]={["fr"]="Obtenu {count} fois",["en"]="Earned {count} times",["br"]="Obtido {count} vezes",["pl"]="Zdobyto {count} razy",["ar"]="تم الحصول عليها {count} مرة"},["profile.session"]={["fr"]="Session du salon · statistiques non sauvegardées",["en"]="Room session · statistics are not saved",["br"]="Sessão da sala · estatísticas não salvas",["pl"]="Sesja pokoju · statystyki nie są zapisywane",["ar"]="جلسة الغرفة · لا تُحفظ الإحصائيات"},["profile.player_not_found"]={["fr"]="Joueur introuvable dans cette session.",["en"]="Player not found in this session.",["br"]="Jogador não encontrado nesta sessão.",["pl"]="Nie znaleziono gracza w tej sesji.",["ar"]="اللاعب غير موجود في هذه الجلسة."},["profile.ambiguous"]={["fr"]="Plusieurs joueurs portent ce nom. Précise Nom#0000.",["en"]="Several players share that name. Use Name#0000.",["br"]="Vários jogadores têm esse nome. Use Nome#0000.",["pl"]="Kilku graczy ma tę nazwę. Użyj Nazwa#0000.",["ar"]="هناك عدة لاعبين بهذا الاسم. استخدم Name#0000."},["role.player"]={["fr"]="Joueur",["en"]="Player",["br"]="Jogador",["pl"]="Gracz",["ar"]="لاعب"},["role.admin"]={["fr"]="Admin",["en"]="Admin",["br"]="Admin",["pl"]="Admin",["ar"]="مشرف"},["role.temporary"]={["fr"]="Perma temporaire",["en"]="Temporary permanent admin",["br"]="Admin permanente temporário",["pl"]="Tymczasowy stały admin",["ar"]="مشرف دائم مؤقت"},["role.inactive"]={["fr"]="Perma inactif",["en"]="Inactive permanent admin",["br"]="Admin permanente inativo",["pl"]="Nieaktywny stały admin",["ar"]="مشرف دائم غير نشط"},["role.permanent"]={["fr"]="Perma",["en"]="Permanent admin",["br"]="Admin permanente",["pl"]="Stały admin",["ar"]="مشرف دائم"},["role.creator"]={["fr"]="Room Creator",["en"]="Room Creator",["br"]="Room Creator",["pl"]="Room Creator",["ar"]="Room Creator"},["ranking.player"]={["fr"]="Joueur",["en"]="Player",["br"]="Jogador",["pl"]="Gracz",["ar"]="اللاعب"},["ranking.matches"]={["fr"]="Matchs",["en"]="Matches",["br"]="Partidas",["pl"]="Mecze",["ar"]="مباريات"},["ranking.wins"]={["fr"]="Victoires",["en"]="Wins",["br"]="Vitórias",["pl"]="Wygrane",["ar"]="انتصارات"},["ranking.rate"]={["fr"]="Taux",["en"]="Rate",["br"]="Taxa",["pl"]="Procent",["ar"]="النسبة"},["ranking.your_rank"]={["fr"]="Ta position : {rank}",["en"]="Your rank: {rank}",["br"]="Sua posição: {rank}",["pl"]="Twoja pozycja: {rank}",["ar"]="ترتيبك: {rank}"},["ranking.total"]={["fr"]="{count} joueurs classés",["en"]="{count} ranked players",["br"]="{count} jogadores classificados",["pl"]="{count} sklasyfikowanych graczy",["ar"]="{count} لاعبين مصنفين"},["ranking.by_team"]={["fr"]="Victoires par équipe",["en"]="Wins by team",["br"]="Vitórias por equipe",["pl"]="Wygrane drużyn",["ar"]="الانتصارات حسب الفريق"},["ranking.hint"]={["fr"]="Clique sur un pseudo pour voir son profil.",["en"]="Click a name to view the player’s profile.",["br"]="Clique em um nome para ver o perfil.",["pl"]="Kliknij nazwę gracza, aby zobaczyć profil.",["ar"]="اضغط على اسم اللاعب لعرض ملفه."},["team.red"]={["fr"]="Rouge",["en"]="Red",["br"]="Vermelho",["pl"]="Czerwoni",["ar"]="الأحمر"},["team.blue"]={["fr"]="Bleue",["en"]="Blue",["br"]="Azul",["pl"]="Niebiescy",["ar"]="الأزرق"},["team.yellow"]={["fr"]="Jaune",["en"]="Yellow",["br"]="Amarelo",["pl"]="Żółci",["ar"]="الأصفر"},["team.green"]={["fr"]="Verte",["en"]="Green",["br"]="Verde",["pl"]="Zieloni",["ar"]="الأخضر"},["team.short_red"]={["fr"]="Rouge",["en"]="Red",["br"]="Verm.",["pl"]="Czerw.",["ar"]="أحمر"},["team.short_blue"]={["fr"]="Bleue",["en"]="Blue",["br"]="Azul",["pl"]="Nieb.",["ar"]="أزرق"},["team.short_yellow"]={["fr"]="Jaune",["en"]="Yellow",["br"]="Amar.",["pl"]="Żółci",["ar"]="أصفر"},["team.short_green"]={["fr"]="Verte",["en"]="Green",["br"]="Verde",["pl"]="Ziel.",["ar"]="أخضر"},["victory.winner"]={["fr"]="Équipe gagnante : {team}",["en"]="Winning team: {team}",["br"]="Equipe vencedora: {team}",["pl"]="Zwycięska drużyna: {team}",["ar"]="الفريق الفائز: {team}"},["sync.instruction"]={["fr"]="Choisis le joueur qui synchronise la partie.",["en"]="Choose the player who synchronizes the match.",["br"]="Escolha o jogador que sincroniza a partida.",["pl"]="Wybierz gracza synchronizującego mecz.",["ar"]="اختر اللاعب الذي يزامن المباراة."},["sync.latency"]={["fr"]="{latency} ms",["en"]="{latency} ms",["br"]="{latency} ms",["pl"]="{latency} ms",["ar"]="{latency} ms"},["sync.missing"]={["fr"]="Ce joueur est parti. Choisis un autre joueur.",["en"]="This player left. Choose another player.",["br"]="Este jogador saiu. Escolha outro jogador.",["pl"]="Ten gracz wyszedł. Wybierz innego.",["ar"]="غادر هذا اللاعب. اختر لاعبًا آخر."},["credits.created_by"]={["fr"]="Jeu créé par",["en"]="Game created by",["br"]="Jogo criado por",["pl"]="Twórca gry",["ar"]="أنشأ اللعبة"},["credits.original_translation"]={["fr"]="Traductions d’origine",["en"]="Original translations",["br"]="Traduções originais",["pl"]="Oryginalne tłumaczenia",["ar"]="الترجمات الأصلية"},["help.basics"]={["fr"]="Bien commencer",["en"]="Getting started",["br"]="Primeiros passos",["pl"]="Pierwsze kroki",["ar"]="البداية"},["help.players"]={["fr"]="Commandes des joueurs",["en"]="Player commands",["br"]="Comandos dos jogadores",["pl"]="Komendy graczy",["ar"]="أوامر اللاعبين"},["help.room"]={["fr"]="Réglages du salon",["en"]="Room controls",["br"]="Controles da sala",["pl"]="Zarządzanie pokojem",["ar"]="إدارة الغرفة"},["help.modes"]={["fr"]="Modes et options",["en"]="Modes and options",["br"]="Modos e opções",["pl"]="Tryby i opcje",["ar"]="الأوضاع والخيارات"},["help.admin_notice"]={["fr"]="Certaines commandes exigent des droits d’admin et ne sont disponibles que dans certains modes.",["en"]="Some commands require admin rights and are only available in certain modes.",["br"]="Alguns comandos exigem direitos de admin e só estão disponíveis em certos modos.",["pl"]="Niektóre komendy wymagają uprawnień admina i działają tylko w określonych trybach.",["ar"]="تتطلب بعض الأوامر صلاحيات مشرف ولا تتوفر إلا في أوضاع محددة."},["help.objective"]={["fr"]="Empêche le ballon de toucher le sol de ton côté du filet. Les conditions de victoire dépendent du mode et des réglages du salon.",["en"]="Keep the ball from hitting the floor on your side of the net. Win conditions depend on the mode and room settings.",["br"]="Evite que a bola toque o chão do seu lado da rede. A vitória depende do modo e das configurações da sala.",["pl"]="Nie pozwól piłce dotknąć podłoża po twojej stronie siatki. Warunki zwycięstwa zależą od trybu i ustawień pokoju.",["ar"]="امنع الكرة من لمس الأرض في جهتك من الشبكة. تعتمد شروط الفوز على الوضع وإعدادات الغرفة."},["help.transform"]={["fr"]="Appuie sur Espace pour transformer ta souris et renvoyer le ballon. La transformation est temporaire.",["en"]="Press Space to transform your mouse and return the ball. The transformation is temporary.",["br"]="Pressione Espaço para transformar seu rato e devolver a bola. A transformação é temporária.",["pl"]="Naciśnij Spację, aby przemienić mysz i odbić piłkę. Przemiana jest tymczasowa.",["ar"]="اضغط على المسافة لتحويل فأرتك وإعادة الكرة. التحول مؤقت."},["help.join"]={["fr"]="Dans le lobby, choisis une place libre pour rejoindre une équipe. Une place occupée affiche le pseudo du joueur.",["en"]="In the lobby, choose an empty slot to join a team. Occupied slots show the player’s name.",["br"]="No lobby, escolha uma vaga para entrar em uma equipe. As vagas ocupadas mostram o nome do jogador.",["pl"]="W lobby wybierz wolne miejsce, aby dołączyć do drużyny. Zajęte miejsca pokazują nazwę gracza.",["ar"]="اختر مكانًا فارغًا في الردهة للانضمام إلى فريق. تعرض الأماكن المشغولة أسماء اللاعبين."},["help.shortcuts"]={["fr"]="P ouvre ton profil ; L ouvre le classement du salon. Ces statistiques concernent la session en cours.",["en"]="P opens your profile; L opens the room ranking. These statistics cover the current session.",["br"]="P abre seu perfil; L abre a classificação da sala. As estatísticas são da sessão atual.",["pl"]="P otwiera profil, a L ranking pokoju. Statystyki dotyczą bieżącej sesji.",["ar"]="يفتح P ملفك ويفتح L ترتيب الغرفة. تخص هذه الإحصائيات الجلسة الحالية."},["help.creator"]={["fr"]="Le premier joueur éligible devient Room Creator et reçoit au moins les droits d’admin de niveau 2. Ce rôle n’est pas transféré automatiquement.",["en"]="The first eligible player becomes Room Creator and receives at least level 2 admin rights. This role does not transfer automatically.",["br"]="O primeiro jogador elegível se torna Room Creator e recebe pelo menos direitos de admin de nível 2. O cargo não é transferido automaticamente.",["pl"]="Pierwszy uprawniony gracz zostaje Room Creator i otrzymuje co najmniej uprawnienia admina poziomu 2. Rola nie jest przekazywana automatycznie.",["ar"]="يصبح أول لاعب مؤهل Room Creator ويحصل على صلاحيات مشرف من المستوى 2 على الأقل. لا ينتقل الدور تلقائيًا."},["help.selection"]={["fr"]="Les cartes proposent un choix et un vote. Les ballons proposent uniquement un choix. Les actions disponibles dépendent de tes droits et de l’état de la partie.",["en"]="Maps offer selection and voting. Balls offer selection only. Available actions depend on your rights and the match state.",["br"]="Mapas permitem escolher e votar. Bolas permitem apenas escolher. As ações dependem dos seus direitos e do estado da partida.",["pl"]="Mapy można wybierać i głosować na nie. Piłki można tylko wybierać. Dostępne działania zależą od uprawnień i stanu meczu.",["ar"]="يمكن اختيار الخرائط والتصويت لها، أما الكرات فيمكن اختيارها فقط. تعتمد الإجراءات المتاحة على صلاحياتك وحالة المباراة."},["real.transform"]={["fr"]="Chaque équipe dispose de trois transformations par échange, et d’une seule au service.",["en"]="Each team has three transformations per rally, and only one on serve.",["br"]="Cada equipe tem três transformações por troca de bola e apenas uma no saque.",["pl"]="Każda drużyna ma trzy przemiany na wymianę i jedną przy zagrywce.",["ar"]="لكل فريق ثلاثة تحولات في التبادل وتحول واحد عند الإرسال."},["real.out_no_touch"]={["fr"]="Si le ballon sort de ton côté sans transformation de ton équipe, le point revient à ton équipe.",["en"]="If the ball goes out on your side without your team transforming, your team scores.",["br"]="Se a bola sair do seu lado sem sua equipe se transformar, sua equipe marca o ponto.",["pl"]="Jeśli piłka wyjdzie po twojej stronie bez przemiany twojej drużyny, punkt otrzymuje twoja drużyna.",["ar"]="إذا خرجت الكرة من جهتك دون أن يتحول فريقك، يحصل فريقك على النقطة."},["real.out_touch"]={["fr"]="Si ton équipe s’est transformée avant que le ballon sorte de ton côté, le point revient à l’adversaire.",["en"]="If your team transformed before the ball went out on your side, the opponent scores.",["br"]="Se sua equipe se transformou antes de a bola sair do seu lado, o adversário marca o ponto.",["pl"]="Jeśli twoja drużyna przemieniła się przed wyjściem piłki po twojej stronie, punkt otrzymuje przeciwnik.",["ar"]="إذا تحول فريقك قبل خروج الكرة من جهتك، يحصل الخصم على النقطة."},["real.serve"]={["fr"]="Les joueurs servent à tour de rôle.",["en"]="Players take turns serving.",["br"]="Os jogadores se revezam no saque.",["pl"]="Gracze zagrywają na zmianę.",["ar"]="يتناوب اللاعبون على الإرسال."},["real.outside"]={["fr"]="Après avoir quitté le terrain, tu disposes de sept secondes pour agir avant que la transformation soit bloquée.",["en"]="After leaving the court, you have seven seconds to act before transformation is blocked.",["br"]="Após sair da quadra, você tem sete segundos para agir antes de a transformação ser bloqueada.",["pl"]="Po opuszczeniu boiska masz siedem sekund na działanie, zanim przemiana zostanie zablokowana.",["ar"]="بعد مغادرة الملعب، لديك سبع ثوانٍ للتصرف قبل حظر التحول."},["real.force"]={["fr"]="Les touches 1, 2, 3 et 4 règlent ta force.",["en"]="Keys 1, 2, 3 and 4 adjust your strength.",["br"]="As teclas 1, 2, 3 e 4 ajustam sua força.",["pl"]="Klawisze 1, 2, 3 i 4 zmieniają siłę.",["ar"]="تضبط المفاتيح 1 و2 و3 و4 قوتك."},["command.01"]={["fr"]="Changer la langue.",["en"]="Change the language.",["br"]="Alterar o idioma.",["pl"]="Zmień język.",["ar"]="تغيير اللغة."},["command.02"]={["fr"]="Rejoindre la partie.",["en"]="Join the match.",["br"]="Entrar na partida.",["pl"]="Dołącz do meczu.",["ar"]="الانضمام إلى المباراة."},["command.03"]={["fr"]="Quitter l’équipe et devenir spectateur.",["en"]="Leave your team and spectate.",["br"]="Sair da equipe e assistir.",["pl"]="Opuść drużynę i obserwuj.",["ar"]="مغادرة الفريق والمشاهدة."},["command.04"]={["fr"]="Voir ton profil ou celui d’un joueur.",["en"]="View your profile or another player’s.",["br"]="Ver seu perfil ou o de outro jogador.",["pl"]="Zobacz swój profil lub profil gracza.",["ar"]="عرض ملفك أو ملف لاعب آخر."},["command.05"]={["fr"]="Afficher la liste des cartes.",["en"]="List the maps.",["br"]="Listar os mapas.",["pl"]="Wyświetl listę map.",["ar"]="عرض قائمة الخرائط."},["command.06"]={["fr"]="Afficher la liste des ballons.",["en"]="List the balls.",["br"]="Listar as bolas.",["pl"]="Wyświetl listę piłek.",["ar"]="عرض قائمة الكرات."},["command.07"]={["fr"]="Voter pour une carte.",["en"]="Vote for a map.",["br"]="Votar em um mapa.",["pl"]="Zagłosuj na mapę.",["ar"]="التصويت لخريطة."},["command.08"]={["fr"]="Afficher ou masquer les couronnes.",["en"]="Show or hide crowns.",["br"]="Mostrar ou ocultar coroas.",["pl"]="Pokaż lub ukryj korony.",["ar"]="إظهار التيجان أو إخفاؤها."},["command.09"]={["fr"]="Ouvrir les réglages du salon.",["en"]="Open room settings.",["br"]="Abrir as configurações da sala.",["pl"]="Otwórz ustawienia pokoju.",["ar"]="فتح إعدادات الغرفة."},["command.10"]={["fr"]="Définir le mot de passe du salon.",["en"]="Set the room password.",["br"]="Definir a senha da sala.",["pl"]="Ustaw hasło pokoju.",["ar"]="تعيين كلمة مرور الغرفة."},["command.11"]={["fr"]="Définir le score nécessaire pour gagner.",["en"]="Set the score required to win.",["br"]="Definir a pontuação para vencer.",["pl"]="Ustaw wynik wymagany do wygranej.",["ar"]="تعيين النتيجة المطلوبة للفوز."},["command.12"]={["fr"]="Définir la capacité du salon.",["en"]="Set the room capacity.",["br"]="Definir a capacidade da sala.",["pl"]="Ustaw limit graczy w pokoju.",["ar"]="تعيين سعة الغرفة."},["command.13"]={["fr"]="Relancer le compte à rebours du lobby.",["en"]="Restart the lobby countdown.",["br"]="Reiniciar a contagem do lobby.",["pl"]="Uruchom ponownie odliczanie w lobby.",["ar"]="إعادة بدء عدّ الردهة."},["command.14"]={["fr"]="Arrêter ou reprendre le compte à rebours.",["en"]="Stop or resume the countdown.",["br"]="Parar ou retomar a contagem.",["pl"]="Zatrzymaj lub wznów odliczanie.",["ar"]="إيقاف العد أو استئنافه."},["command.15"]={["fr"]="Écourter l’attente avant le match.",["en"]="Shorten the wait before the match.",["br"]="Encurtar a espera antes da partida.",["pl"]="Skróć oczekiwanie na mecz.",["ar"]="تقليل الانتظار قبل المباراة."},["command.16"]={["fr"]="Terminer la partie et revenir au lobby.",["en"]="End the match and return to the lobby.",["br"]="Encerrar a partida e voltar ao lobby.",["pl"]="Zakończ mecz i wróć do lobby.",["ar"]="إنهاء المباراة والعودة إلى الردهة."},["command.17"]={["fr"]="Choisir la taille du terrain.",["en"]="Choose the court size.",["br"]="Escolher o tamanho da quadra.",["pl"]="Wybierz rozmiar boiska.",["ar"]="اختيار حجم الملعب."},["command.18"]={["fr"]="Activer ou désactiver une carte personnalisée.",["en"]="Enable or disable a custom map.",["br"]="Ativar ou desativar um mapa personalizado.",["pl"]="Włącz lub wyłącz niestandardową mapę.",["ar"]="تفعيل خريطة مخصصة أو تعطيلها."},["command.19"]={["fr"]="Choisir un ballon personnalisé.",["en"]="Choose a custom ball.",["br"]="Escolher uma bola personalizada.",["pl"]="Wybierz niestandardową piłkę.",["ar"]="اختيار كرة مخصصة."},["command.20"]={["fr"]="Modifier le score d’un joueur ; sans nombre, ajouter un point.",["en"]="Change a player’s score; omit the number to add one point.",["br"]="Alterar a pontuação de um jogador; sem número, adicionar um ponto.",["pl"]="Zmień wynik gracza; bez liczby dodaj punkt.",["ar"]="تغيير نتيجة لاعب؛ دون رقم تُضاف نقطة."},["command.21"]={["fr"]="Modifier le score d’une équipe.",["en"]="Change a team’s score.",["br"]="Alterar a pontuação de uma equipe.",["pl"]="Zmień wynik drużyny.",["ar"]="تغيير نتيجة فريق."},["command.22"]={["fr"]="Activer ou désactiver le mode 2 équipes.",["en"]="Enable or disable 2-team mode.",["br"]="Ativar ou desativar o modo de 2 equipes.",["pl"]="Włącz lub wyłącz tryb 2 drużyn.",["ar"]="تفعيل وضع فريقين أو تعطيله."},["command.23"]={["fr"]="Activer ou désactiver le mode 3 équipes.",["en"]="Enable or disable 3-team mode.",["br"]="Ativar ou desativar o modo de 3 equipes.",["pl"]="Włącz lub wyłącz tryb 3 drużyn.",["ar"]="تفعيل وضع ثلاثة فرق أو تعطيله."},["command.24"]={["fr"]="Activer ou désactiver le mode 4 équipes.",["en"]="Enable or disable 4-team mode.",["br"]="Ativar ou desativar o modo de 4 equipes.",["pl"]="Włącz lub wyłącz tryb 4 drużyn.",["ar"]="تفعيل وضع أربعة فرق أو تعطيله."},["command.25"]={["fr"]="Activer ou désactiver le Real Mode.",["en"]="Enable or disable Real Mode.",["br"]="Ativar ou desativar o Real Mode.",["pl"]="Włącz lub wyłącz Real Mode.",["ar"]="تفعيل Real Mode أو تعطيله."},["command.26"]={["fr"]="Activer ou désactiver les deux ballons.",["en"]="Enable or disable two balls.",["br"]="Ativar ou desativar duas bolas.",["pl"]="Włącz lub wyłącz dwie piłki.",["ar"]="تفعيل الكرتين أو تعطيلهما."},["command.27"]={["fr"]="Activer trois ballons dans le mode 3 équipes.",["en"]="Enable three balls in 3-team mode.",["br"]="Ativar três bolas no modo de 3 equipes.",["pl"]="Włącz trzy piłki w trybie 3 drużyn.",["ar"]="تفعيل ثلاث كرات في وضع ثلاثة فرق."},["command.28"]={["fr"]="Activer les consommables. Choisir avec 7, 8, 9 ou 0, puis utiliser avec M.",["en"]="Enable consumables. Choose with 7, 8, 9 or 0, then use with M.",["br"]="Ativar consumíveis. Escolher com 7, 8, 9 ou 0 e usar com M.",["pl"]="Włącz przedmioty jednorazowe. Wybierz klawiszem 7, 8, 9 lub 0, użyj M.",["ar"]="تفعيل الأدوات الاستهلاكية. اختر بالمفاتيح 7 أو 8 أو 9 أو 0 واستخدم M."},["command.29"]={["fr"]="Régler la force de transformation.",["en"]="Set transformation strength.",["br"]="Ajustar a força da transformação.",["pl"]="Ustaw siłę przemiany.",["ar"]="ضبط قوة التحول."},["command.30"]={["fr"]="Confier la synchronisation au joueur avec la latence la plus faible.",["en"]="Assign synchronization to the lowest-latency player.",["br"]="Atribuir a sincronização ao jogador com menor latência.",["pl"]="Przydziel synchronizację graczowi z najniższym opóźnieniem.",["ar"]="إسناد المزامنة للاعب ذي أقل زمن استجابة."},["command.31"]={["fr"]="Laisser Transformice choisir la synchronisation.",["en"]="Let Transformice choose synchronization.",["br"]="Deixar o Transformice escolher a sincronização.",["pl"]="Pozwól Transformice wybrać synchronizację.",["ar"]="السماح لـ Transformice باختيار المزامنة."},["command.32"]={["fr"]="Choisir manuellement le joueur de synchronisation.",["en"]="Choose the sync player manually.",["br"]="Escolher manualmente o jogador de sincronização.",["pl"]="Wybierz ręcznie gracza synchronizacji.",["ar"]="اختيار لاعب المزامنة يدويًا."}},["help"]={["fr"]={{["group"]="help.basics",["lines"]={"Bien commencer","","Empêche le ballon de toucher le sol de ton côté du filet. Les conditions de victoire dépendent du mode","et des réglages du salon.","","Appuie sur Espace pour transformer ta souris et renvoyer le ballon. La transformation est temporaire.","","Dans le lobby, choisis une place libre pour rejoindre une équipe. Une place occupée affiche le pseudo du","joueur.","","P ouvre ton profil ; L ouvre le classement du salon. Ces statistiques concernent la session en cours."},["keys"]={"help.objective","help.transform","help.join","help.shortcuts"}},{["group"]="help.basics",["lines"]={"Bien commencer","","Le premier joueur éligible devient Room Creator et reçoit au moins les droits d’admin de niveau 2. Ce","rôle n’est pas transféré automatiquement.","","Les cartes proposent un choix et un vote. Les ballons proposent uniquement un choix. Les actions","disponibles dépendent de tes droits et de l’état de la partie.","","Certaines commandes exigent des droits d’admin et ne sont disponibles que dans certains modes."},["keys"]={"help.creator","help.selection","help.admin_notice"}},{["group"]="help.players",["lines"]={"Commandes des joueurs","","!lang AR/BR/EN/FR/PL — Changer la langue.","","!join — Rejoindre la partie.","","!leave — Quitter l’équipe et devenir spectateur.","","!profile [Name#0000] — Voir ton profil ou celui d’un joueur.","","!maps — Afficher la liste des cartes.","","!balls — Afficher la liste des ballons."},["keys"]={"command.01","command.02","command.03","command.04","command.05","command.06"}},{["group"]="help.players",["lines"]={"Commandes des joueurs","","!votemap [index] — Voter pour une carte.","","!crown [true/false] — Afficher ou masquer les couronnes."},["keys"]={"command.07","command.08"}},{["group"]="help.room",["lines"]={"Réglages du salon","","!settings — Ouvrir les réglages du salon.","","!pw [password] — Définir le mot de passe du salon.","","!winscore [number] — Définir le score nécessaire pour gagner.","","!setmaxplayers [6-20] — Définir la capacité du salon.","","!resettimer — Relancer le compte à rebours du lobby.","","!stoptimer — Arrêter ou reprendre le compte à rebours."},["keys"]={"command.09","command.10","command.11","command.12","command.13","command.14"}},{["group"]="help.room",["lines"]={"Réglages du salon","","!skiptimer — Écourter l’attente avant le match.","","!lobby — Terminer la partie et revenir au lobby.","","!setmap [small/large/extra-large] — Choisir la taille du terrain.","","!custommap [true/false] [index] — Activer ou désactiver une carte personnalisée.","","!customball [index] — Choisir un ballon personnalisé.","","!setscore [Name#0000] [number] — Modifier le score d’un joueur ; sans nombre, ajouter un point."},["keys"]={"command.15","command.16","command.17","command.18","command.19","command.20"}},{["group"]="help.room",["lines"]={"Réglages du salon","","!setscore [red/blue] [number] — Modifier le score d’une équipe."},["keys"]={"command.21"}},{["group"]="help.modes",["lines"]={"Modes et options","","!2teamsmode [true/false] — Activer ou désactiver le mode 2 équipes.","","!3teamsmode [true/false] — Activer ou désactiver le mode 3 équipes.","","!4teamsmode [true/false] — Activer ou désactiver le mode 4 équipes.","","!realmode [true/false] — Activer ou désactiver le Real Mode.","","!twoballs [true/false] — Activer ou désactiver les deux ballons.","","!threeballs [true/false] — Activer trois ballons dans le mode 3 équipes."},["keys"]={"command.22","command.23","command.24","command.25","command.26","command.27"}},{["group"]="help.modes",["lines"]={"Modes et options","","!consumables [true/false] — Activer les consommables. Choisir avec 7, 8, 9 ou 0, puis utiliser avec M.","","!setplayerforce [0-1.05] — Régler la force de transformation."},["keys"]={"command.28","command.29"}},{["group"]="help.room",["lines"]={"Réglages du salon","","!sync — Confier la synchronisation au joueur avec la latence la plus faible.","","!synctfm — Laisser Transformice choisir la synchronisation.","","!setsync — Choisir manuellement le joueur de synchronisation."},["keys"]={"command.30","command.31","command.32"}}},["en"]={{["group"]="help.basics",["lines"]={"Getting started","","Keep the ball from hitting the floor on your side of the net. Win conditions depend on the mode and","room settings.","","Press Space to transform your mouse and return the ball. The transformation is temporary.","","In the lobby, choose an empty slot to join a team. Occupied slots show the player’s name.","","P opens your profile; L opens the room ranking. These statistics cover the current session.","","The first eligible player becomes Room Creator and receives at least level 2 admin rights. This role does","not transfer automatically."},["keys"]={"help.objective","help.transform","help.join","help.shortcuts","help.creator"}},{["group"]="help.basics",["lines"]={"Getting started","","Maps offer selection and voting. Balls offer selection only. Available actions depend on your rights and","the match state.","","Some commands require admin rights and are only available in certain modes."},["keys"]={"help.selection","help.admin_notice"}},{["group"]="help.players",["lines"]={"Player commands","","!lang AR/BR/EN/FR/PL — Change the language.","","!join — Join the match.","","!leave — Leave your team and spectate.","","!profile [Name#0000] — View your profile or another player’s.","","!maps — List the maps.","","!balls — List the balls."},["keys"]={"command.01","command.02","command.03","command.04","command.05","command.06"}},{["group"]="help.players",["lines"]={"Player commands","","!votemap [index] — Vote for a map.","","!crown [true/false] — Show or hide crowns."},["keys"]={"command.07","command.08"}},{["group"]="help.room",["lines"]={"Room controls","","!settings — Open room settings.","","!pw [password] — Set the room password.","","!winscore [number] — Set the score required to win.","","!setmaxplayers [6-20] — Set the room capacity.","","!resettimer — Restart the lobby countdown.","","!stoptimer — Stop or resume the countdown."},["keys"]={"command.09","command.10","command.11","command.12","command.13","command.14"}},{["group"]="help.room",["lines"]={"Room controls","","!skiptimer — Shorten the wait before the match.","","!lobby — End the match and return to the lobby.","","!setmap [small/large/extra-large] — Choose the court size.","","!custommap [true/false] [index] — Enable or disable a custom map.","","!customball [index] — Choose a custom ball.","","!setscore [Name#0000] [number] — Change a player’s score; omit the number to add one point."},["keys"]={"command.15","command.16","command.17","command.18","command.19","command.20"}},{["group"]="help.room",["lines"]={"Room controls","","!setscore [red/blue] [number] — Change a team’s score."},["keys"]={"command.21"}},{["group"]="help.modes",["lines"]={"Modes and options","","!2teamsmode [true/false] — Enable or disable 2-team mode.","","!3teamsmode [true/false] — Enable or disable 3-team mode.","","!4teamsmode [true/false] — Enable or disable 4-team mode.","","!realmode [true/false] — Enable or disable Real Mode.","","!twoballs [true/false] — Enable or disable two balls.","","!threeballs [true/false] — Enable three balls in 3-team mode."},["keys"]={"command.22","command.23","command.24","command.25","command.26","command.27"}},{["group"]="help.modes",["lines"]={"Modes and options","","!consumables [true/false] — Enable consumables. Choose with 7, 8, 9 or 0, then use with M.","","!setplayerforce [0-1.05] — Set transformation strength."},["keys"]={"command.28","command.29"}},{["group"]="help.room",["lines"]={"Room controls","","!sync — Assign synchronization to the lowest-latency player.","","!synctfm — Let Transformice choose synchronization.","","!setsync — Choose the sync player manually."},["keys"]={"command.30","command.31","command.32"}}},["br"]={{["group"]="help.basics",["lines"]={"Primeiros passos","","Evite que a bola toque o chão do seu lado da rede. A vitória depende do modo e das configurações da","sala.","","Pressione Espaço para transformar seu rato e devolver a bola. A transformação é temporária.","","No lobby, escolha uma vaga para entrar em uma equipe. As vagas ocupadas mostram o nome do","jogador.","","P abre seu perfil; L abre a classificação da sala. As estatísticas são da sessão atual."},["keys"]={"help.objective","help.transform","help.join","help.shortcuts"}},{["group"]="help.basics",["lines"]={"Primeiros passos","","O primeiro jogador elegível se torna Room Creator e recebe pelo menos direitos de admin de nível 2. O","cargo não é transferido automaticamente.","","Mapas permitem escolher e votar. Bolas permitem apenas escolher. As ações dependem dos seus","direitos e do estado da partida.","","Alguns comandos exigem direitos de admin e só estão disponíveis em certos modos."},["keys"]={"help.creator","help.selection","help.admin_notice"}},{["group"]="help.players",["lines"]={"Comandos dos jogadores","","!lang AR/BR/EN/FR/PL — Alterar o idioma.","","!join — Entrar na partida.","","!leave — Sair da equipe e assistir.","","!profile [Name#0000] — Ver seu perfil ou o de outro jogador.","","!maps — Listar os mapas.","","!balls — Listar as bolas."},["keys"]={"command.01","command.02","command.03","command.04","command.05","command.06"}},{["group"]="help.players",["lines"]={"Comandos dos jogadores","","!votemap [index] — Votar em um mapa.","","!crown [true/false] — Mostrar ou ocultar coroas."},["keys"]={"command.07","command.08"}},{["group"]="help.room",["lines"]={"Controles da sala","","!settings — Abrir as configurações da sala.","","!pw [password] — Definir a senha da sala.","","!winscore [number] — Definir a pontuação para vencer.","","!setmaxplayers [6-20] — Definir a capacidade da sala.","","!resettimer — Reiniciar a contagem do lobby.","","!stoptimer — Parar ou retomar a contagem."},["keys"]={"command.09","command.10","command.11","command.12","command.13","command.14"}},{["group"]="help.room",["lines"]={"Controles da sala","","!skiptimer — Encurtar a espera antes da partida.","","!lobby — Encerrar a partida e voltar ao lobby.","","!setmap [small/large/extra-large] — Escolher o tamanho da quadra.","","!custommap [true/false] [index] — Ativar ou desativar um mapa personalizado.","","!customball [index] — Escolher uma bola personalizada."},["keys"]={"command.15","command.16","command.17","command.18","command.19"}},{["group"]="help.room",["lines"]={"Controles da sala","","!setscore [Name#0000] [number] — Alterar a pontuação de um jogador; sem número, adicionar um","ponto.","","!setscore [red/blue] [number] — Alterar a pontuação de uma equipe."},["keys"]={"command.20","command.21"}},{["group"]="help.modes",["lines"]={"Modos e opções","","!2teamsmode [true/false] — Ativar ou desativar o modo de 2 equipes.","","!3teamsmode [true/false] — Ativar ou desativar o modo de 3 equipes.","","!4teamsmode [true/false] — Ativar ou desativar o modo de 4 equipes.","","!realmode [true/false] — Ativar ou desativar o Real Mode.","","!twoballs [true/false] — Ativar ou desativar duas bolas.","","!threeballs [true/false] — Ativar três bolas no modo de 3 equipes."},["keys"]={"command.22","command.23","command.24","command.25","command.26","command.27"}},{["group"]="help.modes",["lines"]={"Modos e opções","","!consumables [true/false] — Ativar consumíveis. Escolher com 7, 8, 9 ou 0 e usar com M.","","!setplayerforce [0-1.05] — Ajustar a força da transformação."},["keys"]={"command.28","command.29"}},{["group"]="help.room",["lines"]={"Controles da sala","","!sync — Atribuir a sincronização ao jogador com menor latência.","","!synctfm — Deixar o Transformice escolher a sincronização.","","!setsync — Escolher manualmente o jogador de sincronização."},["keys"]={"command.30","command.31","command.32"}}},["pl"]={{["group"]="help.basics",["lines"]={"Pierwsze kroki","","Nie pozwól piłce dotknąć podłoża po twojej stronie siatki. Warunki zwycięstwa zależą od trybu i ustawień","pokoju.","","Naciśnij Spację, aby przemienić mysz i odbić piłkę. Przemiana jest tymczasowa.","","W lobby wybierz wolne miejsce, aby dołączyć do drużyny. Zajęte miejsca pokazują nazwę gracza.","","P otwiera profil, a L ranking pokoju. Statystyki dotyczą bieżącej sesji.","","Pierwszy uprawniony gracz zostaje Room Creator i otrzymuje co najmniej uprawnienia admina poziomu","2. Rola nie jest przekazywana automatycznie."},["keys"]={"help.objective","help.transform","help.join","help.shortcuts","help.creator"}},{["group"]="help.basics",["lines"]={"Pierwsze kroki","","Mapy można wybierać i głosować na nie. Piłki można tylko wybierać. Dostępne działania zależą od","uprawnień i stanu meczu.","","Niektóre komendy wymagają uprawnień admina i działają tylko w określonych trybach."},["keys"]={"help.selection","help.admin_notice"}},{["group"]="help.players",["lines"]={"Komendy graczy","","!lang AR/BR/EN/FR/PL — Zmień język.","","!join — Dołącz do meczu.","","!leave — Opuść drużynę i obserwuj.","","!profile [Name#0000] — Zobacz swój profil lub profil gracza.","","!maps — Wyświetl listę map.","","!balls — Wyświetl listę piłek."},["keys"]={"command.01","command.02","command.03","command.04","command.05","command.06"}},{["group"]="help.players",["lines"]={"Komendy graczy","","!votemap [index] — Zagłosuj na mapę.","","!crown [true/false] — Pokaż lub ukryj korony."},["keys"]={"command.07","command.08"}},{["group"]="help.room",["lines"]={"Zarządzanie pokojem","","!settings — Otwórz ustawienia pokoju.","","!pw [password] — Ustaw hasło pokoju.","","!winscore [number] — Ustaw wynik wymagany do wygranej.","","!setmaxplayers [6-20] — Ustaw limit graczy w pokoju.","","!resettimer — Uruchom ponownie odliczanie w lobby.","","!stoptimer — Zatrzymaj lub wznów odliczanie."},["keys"]={"command.09","command.10","command.11","command.12","command.13","command.14"}},{["group"]="help.room",["lines"]={"Zarządzanie pokojem","","!skiptimer — Skróć oczekiwanie na mecz.","","!lobby — Zakończ mecz i wróć do lobby.","","!setmap [small/large/extra-large] — Wybierz rozmiar boiska.","","!custommap [true/false] [index] — Włącz lub wyłącz niestandardową mapę.","","!customball [index] — Wybierz niestandardową piłkę.","","!setscore [Name#0000] [number] — Zmień wynik gracza; bez liczby dodaj punkt."},["keys"]={"command.15","command.16","command.17","command.18","command.19","command.20"}},{["group"]="help.room",["lines"]={"Zarządzanie pokojem","","!setscore [red/blue] [number] — Zmień wynik drużyny."},["keys"]={"command.21"}},{["group"]="help.modes",["lines"]={"Tryby i opcje","","!2teamsmode [true/false] — Włącz lub wyłącz tryb 2 drużyn.","","!3teamsmode [true/false] — Włącz lub wyłącz tryb 3 drużyn.","","!4teamsmode [true/false] — Włącz lub wyłącz tryb 4 drużyn.","","!realmode [true/false] — Włącz lub wyłącz Real Mode.","","!twoballs [true/false] — Włącz lub wyłącz dwie piłki.","","!threeballs [true/false] — Włącz trzy piłki w trybie 3 drużyn."},["keys"]={"command.22","command.23","command.24","command.25","command.26","command.27"}},{["group"]="help.modes",["lines"]={"Tryby i opcje","","!consumables [true/false] — Włącz przedmioty jednorazowe. Wybierz klawiszem 7, 8, 9 lub 0, użyj M.","","!setplayerforce [0-1.05] — Ustaw siłę przemiany."},["keys"]={"command.28","command.29"}},{["group"]="help.room",["lines"]={"Zarządzanie pokojem","","!sync — Przydziel synchronizację graczowi z najniższym opóźnieniem.","","!synctfm — Pozwól Transformice wybrać synchronizację.","","!setsync — Wybierz ręcznie gracza synchronizacji."},["keys"]={"command.30","command.31","command.32"}}},["ar"]={{["group"]="help.basics",["lines"]={"البداية","","امنع الكرة من لمس الأرض في جهتك من الشبكة. تعتمد شروط الفوز","على الوضع وإعدادات الغرفة.","","اضغط على المسافة لتحويل فأرتك وإعادة الكرة. التحول مؤقت.","","اختر مكانًا فارغًا في الردهة للانضمام إلى فريق. تعرض الأماكن","المشغولة أسماء اللاعبين.","","يفتح P ملفك ويفتح L ترتيب الغرفة. تخص هذه الإحصائيات الجلسة","الحالية."},["keys"]={"help.objective","help.transform","help.join","help.shortcuts"}},{["group"]="help.basics",["lines"]={"البداية","","يصبح أول لاعب مؤهل Room Creator ويحصل على صلاحيات مشرف من المستوى","2 على الأقل. لا ينتقل الدور تلقائيًا.","","يمكن اختيار الخرائط والتصويت لها، أما الكرات فيمكن اختيارها","فقط. تعتمد الإجراءات المتاحة على صلاحياتك وحالة المباراة.","","تتطلب بعض الأوامر صلاحيات مشرف ولا تتوفر إلا في أوضاع محددة."},["keys"]={"help.creator","help.selection","help.admin_notice"}},{["group"]="help.players",["lines"]={"أوامر اللاعبين","","!lang AR/BR/EN/FR/PL — تغيير اللغة.","","!join — الانضمام إلى المباراة.","","!leave — مغادرة الفريق والمشاهدة.","","!profile [Name#0000] — عرض ملفك أو ملف لاعب آخر.","","!maps — عرض قائمة الخرائط.","","!balls — عرض قائمة الكرات."},["keys"]={"command.01","command.02","command.03","command.04","command.05","command.06"}},{["group"]="help.players",["lines"]={"أوامر اللاعبين","","!votemap [index] — التصويت لخريطة.","","!crown [true/false] — إظهار التيجان أو إخفاؤها."},["keys"]={"command.07","command.08"}},{["group"]="help.room",["lines"]={"إدارة الغرفة","","!settings — فتح إعدادات الغرفة.","","!pw [password] — تعيين كلمة مرور الغرفة.","","!winscore [number] — تعيين النتيجة المطلوبة للفوز.","","!setmaxplayers [6-20] — تعيين سعة الغرفة.","","!resettimer — إعادة بدء عدّ الردهة.","","!stoptimer — إيقاف العد أو استئنافه."},["keys"]={"command.09","command.10","command.11","command.12","command.13","command.14"}},{["group"]="help.room",["lines"]={"إدارة الغرفة","","!skiptimer — تقليل الانتظار قبل المباراة.","","!lobby — إنهاء المباراة والعودة إلى الردهة.","","!setmap [small/large/extra-large] — اختيار حجم الملعب.","","!custommap [true/false] [index] — تفعيل خريطة مخصصة أو تعطيلها.","","!customball [index] — اختيار كرة مخصصة.","","!setscore [Name#0000] [number] — تغيير نتيجة لاعب؛ دون رقم تُضاف نقطة."},["keys"]={"command.15","command.16","command.17","command.18","command.19","command.20"}},{["group"]="help.room",["lines"]={"إدارة الغرفة","","!setscore [red/blue] [number] — تغيير نتيجة فريق."},["keys"]={"command.21"}},{["group"]="help.modes",["lines"]={"الأوضاع والخيارات","","!2teamsmode [true/false] — تفعيل وضع فريقين أو تعطيله.","","!3teamsmode [true/false] — تفعيل وضع ثلاثة فرق أو تعطيله.","","!4teamsmode [true/false] — تفعيل وضع أربعة فرق أو تعطيله.","","!realmode [true/false] — تفعيل Real Mode أو تعطيله.","","!twoballs [true/false] — تفعيل الكرتين أو تعطيلهما.","","!threeballs [true/false] — تفعيل ثلاث كرات في وضع ثلاثة فرق."},["keys"]={"command.22","command.23","command.24","command.25","command.26","command.27"}},{["group"]="help.modes",["lines"]={"الأوضاع والخيارات","","!consumables [true/false] — تفعيل الأدوات الاستهلاكية. اختر بالمفاتيح 7","أو 8 أو 9 أو 0 واستخدم M.","","!setplayerforce [0-1.05] — ضبط قوة التحول."},["keys"]={"command.28","command.29"}},{["group"]="help.room",["lines"]={"إدارة الغرفة","","!sync — إسناد المزامنة للاعب ذي أقل زمن استجابة.","","!synctfm — السماح لـ Transformice باختيار المزامنة.","","!setsync — اختيار لاعب المزامنة يدويًا."},["keys"]={"command.30","command.31","command.32"}}}},["joins"]={["width"]=150,["height"]=40,["coordinate_space"]="map",["states"]={"free","occupied"},["assets"]={{["team"]="red",["state"]="free",["file"]="20-join-red-free-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=12,["align"]="center"},["sha256"]="acda85bb11de114a42e59985d52197f94e830a022aba342a1543935c1b40fa81"},{["team"]="red",["state"]="occupied",["file"]="20-join-red-occupied-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=10,["align"]="center"},["sha256"]="78b32b374c6de0cab5aec621c817b75a8c8e650a0431243bb2a9c20997fd160a"},{["team"]="blue",["state"]="free",["file"]="21-join-blue-free-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=12,["align"]="center"},["sha256"]="d02c95627edbdafd73b9275c3116e84591b1bd86ff52b72b2cc040b5a18f93fe"},{["team"]="blue",["state"]="occupied",["file"]="21-join-blue-occupied-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=10,["align"]="center"},["sha256"]="db065ba119f1d9c6ff2229c5c74f507f0435f9d305b1a5ff5127d95450eeca51"},{["team"]="yellow",["state"]="free",["file"]="22-join-yellow-free-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=12,["align"]="center"},["sha256"]="b210921b22608885107ebacece5631f551c6ea2ccb673d2cd41028e8838541a7"},{["team"]="yellow",["state"]="occupied",["file"]="22-join-yellow-occupied-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=10,["align"]="center"},["sha256"]="b7de4dbea62a2c4227817be8bf2f1f043c9181b84e606bfd3f62b76043cf4291"},{["team"]="green",["state"]="free",["file"]="23-join-green-free-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=12,["align"]="center"},["sha256"]="d9e791ff24067cc38860a9526cc3e724cb2ece24f367544a7d62eebca33c83df"},{["team"]="green",["state"]="occupied",["file"]="23-join-green-occupied-150x40.png",["width"]=150,["height"]=40,["scale_x"]=1,["scale_y"]=1,["text"]={["x"]=18,["y"]=9,["width"]=116,["height"]=20,["font_size"]=10,["align"]="center"},["sha256"]="911a9b3ad12096f0775c491c7b1f1d757f895186e9d4e2cc40ec62f2bf6fe803"}},["modes"]={["two_teams"]={{["area_id"]=1,["team"]="red",["roster_slot"]=1,["x"]=100,["y"]=100},{["area_id"]=2,["team"]="red",["roster_slot"]=2,["x"]=280,["y"]=100},{["area_id"]=3,["team"]="red",["roster_slot"]=3,["x"]=280,["y"]=160},{["area_id"]=4,["team"]="blue",["roster_slot"]=1,["x"]=640,["y"]=100},{["area_id"]=5,["team"]="blue",["roster_slot"]=2,["x"]=460,["y"]=100},{["area_id"]=6,["team"]="blue",["roster_slot"]=3,["x"]=460,["y"]=160},{["area_id"]=8,["team"]="red",["roster_slot"]=4,["x"]=100,["y"]=160},{["area_id"]=9,["team"]="red",["roster_slot"]=5,["x"]=100,["y"]=220},{["area_id"]=10,["team"]="red",["roster_slot"]=6,["x"]=280,["y"]=220},{["area_id"]=11,["team"]="blue",["roster_slot"]=4,["x"]=640,["y"]=160},{["area_id"]=12,["team"]="blue",["roster_slot"]=5,["x"]=460,["y"]=220},{["area_id"]=13,["team"]="blue",["roster_slot"]=6,["x"]=640,["y"]=220}},["three_teams"]={{["area_id"]=1,["team"]="red",["roster_slot"]=1,["x"]=100,["y"]=100},{["area_id"]=2,["team"]="red",["roster_slot"]=2,["x"]=280,["y"]=100},{["area_id"]=3,["team"]="red",["roster_slot"]=3,["x"]=460,["y"]=100},{["area_id"]=4,["team"]="red",["roster_slot"]=4,["x"]=640,["y"]=100},{["area_id"]=5,["team"]="blue",["roster_slot"]=1,["x"]=100,["y"]=160},{["area_id"]=6,["team"]="blue",["roster_slot"]=2,["x"]=280,["y"]=160},{["area_id"]=8,["team"]="blue",["roster_slot"]=3,["x"]=460,["y"]=160},{["area_id"]=9,["team"]="blue",["roster_slot"]=4,["x"]=640,["y"]=160},{["area_id"]=10,["team"]="green",["roster_slot"]=1,["x"]=100,["y"]=220},{["area_id"]=11,["team"]="green",["roster_slot"]=2,["x"]=280,["y"]=220},{["area_id"]=12,["team"]="green",["roster_slot"]=3,["x"]=460,["y"]=220},{["area_id"]=13,["team"]="green",["roster_slot"]=4,["x"]=640,["y"]=220}},["four_teams"]={{["area_id"]=1,["team"]="red",["roster_slot"]=1,["x"]=100,["y"]=100},{["area_id"]=2,["team"]="red",["roster_slot"]=2,["x"]=280,["y"]=100},{["area_id"]=3,["team"]="red",["roster_slot"]=3,["x"]=280,["y"]=160},{["area_id"]=4,["team"]="blue",["roster_slot"]=1,["x"]=640,["y"]=100},{["area_id"]=5,["team"]="blue",["roster_slot"]=2,["x"]=460,["y"]=100},{["area_id"]=6,["team"]="blue",["roster_slot"]=3,["x"]=460,["y"]=160},{["area_id"]=8,["team"]="yellow",["roster_slot"]=1,["x"]=100,["y"]=160},{["area_id"]=9,["team"]="yellow",["roster_slot"]=2,["x"]=100,["y"]=220},{["area_id"]=10,["team"]="yellow",["roster_slot"]=3,["x"]=280,["y"]=220},{["area_id"]=11,["team"]="green",["roster_slot"]=1,["x"]=640,["y"]=160},{["area_id"]=12,["team"]="green",["roster_slot"]=2,["x"]=460,["y"]=220},{["area_id"]=13,["team"]="green",["roster_slot"]=3,["x"]=640,["y"]=220}}},["text"]="Keep Join/translated label or player name in Lua. Images contain no baked text. Preserve current callback routing.",["state_rule"]="Use occupied when the player roster slot has a nonempty name; otherwise free. Interaction remains controlled by Lua."},["launchers"]={{["key"]="menu",["file"]="24-button-menu-100x30.png",["width"]=100,["height"]=30,["x"]=5,["y"]=15,["event"]="menuOpen",["area_id"]=23,["label"]="Menu",["text"]={["x"]=29,["y"]=7,["width"]=61,["height"]=16,["align"]="center",["font_size"]=12},["scale_x"]=1,["scale_y"]=1,["coordinate_space"]="screen",["sha256"]="fedeb994072192df02ed890f9bf7b5380bffa8ed37c301e2e0fbf289c25b7fcc",["text_key"]="lobby.menu"},{["key"]="select",["file"]="25-button-select-map-ball-150x30.png",["width"]=150,["height"]=30,["x"]=10,["y"]=370,["event"]="selectMap",["area_id"]=30,["label"]="Select a map/ball",["text"]={["x"]=29,["y"]=7,["width"]=111,["height"]=16,["align"]="center",["font_size"]=11},["scale_x"]=1,["scale_y"]=1,["coordinate_space"]="screen",["sha256"]="f0442bbb9b4a58ebb3a1b0850c6f3a360211a46a039ef2f8f322a8e50f0102df",["text_key"]="lobby.selector"},{["key"]="settings",["file"]="26-button-room-settings-150x30.png",["width"]=150,["height"]=30,["x"]=180,["y"]=370,["event"]="settings",["area_id"]=31,["label"]="Room settings",["text"]={["x"]=29,["y"]=7,["width"]=111,["height"]=16,["align"]="center",["font_size"]=11},["scale_x"]=1,["scale_y"]=1,["coordinate_space"]="screen",["sha256"]="f94912ab8b5efea2280bbee999b1ad89875286e2cf2f061ce3239f59ec5fe91e",["text_key"]="lobby.settings"}}}
+clubhouse.views = {}
+clubhouse.joinAreas = {}
+clubhouse.scoreAreas = {}
 
 
 
@@ -864,10 +959,18 @@ function initUsersPermissions()
     level = tonumber(level)
 
     if user and level then
+      if user == roomCreator.name then
+        if roomCreator.adminRevoked then
+          level = level > 2 and level or 1
+        else
+          level = math.max(level, 2)
+        end
+      end
       USER_PERMISSIONS[user] = level
     end
   end
 end
+
 
 
 --[[ src/globals/lobbyMapConfig.lua ]]--
@@ -922,21 +1025,21 @@ local customMaps = {
   [2] = {
     [1] = '@7976183',
     [2] = '@7976184',
-    [3] = 'Circle grounds on the sky',
+    [3] = 'Sky circles',
     [4] = 'Refletz#6472',
     [6] = '1955400e807.png'
   },
   [3] = {
     [1] = '@7976186',
     [2] = '@7976187',
-    [3] = 'Trampoline on the edges',
+    [3] = 'Edge trampolines',
     [4] = 'Refletz#6472',
     [6] = '19554039e06.png'
   },
   [4] = {
     [1] = '@7976188',
     [2] = '@7976189',
-    [3] = 'Invisible rectangles',
+    [3] = 'Hidden blocks',
     [4] = 'Refletz#6472',
     [6] = '19554020158.png'
   },
@@ -964,7 +1067,7 @@ local customMaps = {
   [8] = {
     [1] = '@7976196',
     [2] = '@7976197',
-    [3] = 'The floor is chocolate',
+    [3] = 'Choco floor',
     [4] = 'Refletz#6472',
     [6] = '1955402f9ee.png'
   },
@@ -999,14 +1102,14 @@ local customMaps = {
   [13] = {
     [1] = '@7976206',
     [2] = '@7976207',
-    [3] = 'Trambolines in the sky',
+    [3] = 'Sky trampolines',
     [4] = 'Kralizmox#0000',
     [6] = '19554036f23.png'
   },
   [14] = {
     [1] = '@7976208',
     [2] = '@7976209',
-    [3] = 'Rotating trampolines',
+    [3] = 'Spin trampolines',
     [4] = 'Artgir#0000',
     [6] = '19554029c25.png'
   },
@@ -1041,14 +1144,14 @@ local customMaps = {
   [19] = {
     [1] = '@7976218',
     [2] = '@7976219',
-    [3] = 'Black water with chocolate floor',
+    [3] = 'Choco waters',
     [4] = 'Asdfghjkkk#8564',
     [6] = '1955400a1b1.png'
   },
   [20] = {
     [1] = '@7976220',
     [2] = '@7976221',
-    [3] = 'Trampoline rhombuses',
+    [3] = 'Bounce diamonds',
     [4] = 'Ppoppohaejuseyo#2315',
     [6] = '19554038694.png'
   },
@@ -1062,7 +1165,7 @@ local customMaps = {
   [22] = {
     [1] = '@7976224',
     [2] = '@7976225',
-    [3] = 'Black water (small)',
+    [3] = 'Black pond',
     [4] = 'Asdfghjkkk#8564',
     [6] = '19554008a40.png'
   },
@@ -1104,7 +1207,7 @@ local customMaps = {
   [28] = {
     [1] = '@7976236',
     [2] = '@7976237',
-    [3] = 'Very small ice barrier and mice collision',
+    [3] = 'Ice collision',
     [4] = 'Kralizmox#0000',
     [6] = '1955403fbce.png'
   },
@@ -1125,14 +1228,14 @@ local customMaps = {
   [31] = {
     [1] = '@7976242',
     [2] = '@7976243',
-    [3] = 'Ice barrier booster',
+    [3] = 'Ice booster',
     [4] = 'Kralizmox#0000',
     [6] = '1955401bb06.png'
   },
   [32] = {
     [1] = '@7976244',
     [2] = '@7976245',
-    [3] = 'Lightness and Darkness',
+    [3] = 'Light & Dark',
     [4] = 'Kralizmox#0000',
     [6] = '19554026d42.png'
   },
@@ -1167,7 +1270,7 @@ local customMaps = {
   [37] = {
     [1] = '@7976254',
     [2] = '@7976255',
-    [3] = 'The floor is kralizmox',
+    [3] = 'Kralizmox',
     [4] = 'Sfjoud#8638',
     [6] = '1955403115e.png'
   },
@@ -1221,14 +1324,14 @@ local customMaps = {
   [44] = {
     [1] = '@7976268',
     [2] = '@7976269',
-    [3] = 'Quad water cannon',
+    [3] = 'Quad cannons',
     [4] = 'Tanarchosl#4785 and K1ng#7286',
     [6] = '1984ac73e2e.png'
   },
   [45] = {
     [1] = '@7976270',
     [2] = '@7976271',
-    [3] = 'Frozen desert soccer',
+    [3] = 'Frozen soccer',
     [4] = 'Tanarchosl#4785 and Ramasevosaff#0000',
     [6] = '1984ac6cd89.png'
   },
@@ -1266,7 +1369,7 @@ local customMaps = {
   [50] = {
     [1] = '@7976278',
     [2] = '@7976279',
-    [3] = 'Water cannon soccer',
+    [3] = 'Cannon soccer',
     [4] = 'Tanarchosl#4785 and K1ng#7286',
     [6] = '1984ac7252c.png'
   },
@@ -1298,6 +1401,13 @@ local customMaps = {
     [3] = 'Squad',
     [4] = 'Refletz#6472',
     [6] = '19fa04a03ee.png'
+  },
+  [55] = {
+    [1] = '@7984265',
+    [2] = '@7984266',
+    [3] = "Lava Bumpers",
+    [4] = 'Ppoppohaejuseyo#2315',
+    [6] = '1a0871585f1.png'
   }
   -- [99] = {
   --   [1] = 'small map',
@@ -1311,7 +1421,7 @@ local customMaps = {
 local customMapsThreeTeamsMode = {
   [1] = {
     [1] =
-    '<C><P L="1800" G="0,4" MEDATA="15,1;;;;-0;0:::1-" F="3" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1600" H="10" X="800" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="455" T="12" P="0,0,0.3,0.2,0,0,0,0" L="800" o="6a7495" X="400" H="10" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4" /><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="600" c="3" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2600" o="6a7495" X="800" c="4" N="" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1800" o="FF0000" X="900" H="20" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
+    '<C><P L="1800" G="0,4" MEDATA="15,1;;;;-0;0:::1-" F="3" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1600" H="10" X="800" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="455" T="12" P="0,0,0.3,0.2,0,0,0,0" L="800" o="6a7495" X="400" H="10" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4"  m=""/><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4"  m=""/><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="600" c="3" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2600" o="6a7495" X="800" c="4" N="" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1800" o="FF0000" X="900" H="20" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
     [2] = customMaps[6][2],
     [3] = 'Default',
     [4] = 'Refletz#6472',
@@ -1319,7 +1429,7 @@ local customMapsThreeTeamsMode = {
   },
   [2] = {
     [1] =
-    '<C><P L="1800" G="0,4" MEDATA=";;1,1;;-0;0:::1-" F="0" /><Z><S><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1200" H="10" X="600" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" N="" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" N="" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" H="40" L="10" o="FFF200" X="600" c="3" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" H="40" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,180,0,0,0" L="10" o="FF0000" X="600" H="800" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,180,0,0,0" L="10" o="FF0000" X="1200" H="800" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="137" T="1" P="1,987654,0,0.2,-90,0,0,0" L="80" H="10" X="600" /><S Y="137" T="1" P="1,987654,0,0.2,90,0,0,0" L="80" H="10" X="1200" /><S Y="400" T="1" P="0,0,0,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2400" o="6a7495" X="800" c="4" N="" /></S><D><P Y="365" T="258" X="100" P="1,0" /><P Y="365" T="258" X="900" P="1,0" /><P Y="365" T="258" X="1500" P="1,0" /><P Y="0" T="138" X="0" P="0,0" /><P Y="0" T="138" X="1600" P="0,1" /><P Y="0" T="138" X="1800" P="0,1" /><DS Y="-141" X="365" /></D><O><O Y="140" P="0" X="600" C="12" /><O Y="140" P="0" X="1200" C="12" /></O><L /></Z></C>',
+    '<C><P L="1800" G="0,4" MEDATA=";;1,1;;-0;0:::1-" F="0" /><Z><S><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1200" H="10" X="600" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" N="" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4"  m=""/><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" N="" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" H="40" L="10" o="FFF200" X="600" c="3" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" H="40" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,180,0,0,0" L="10" o="FF0000" X="600" H="800" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,180,0,0,0" L="10" o="FF0000" X="1200" H="800" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="137" T="1" P="1,987654,0,0.2,-90,0,0,0" L="80" H="10" X="600" /><S Y="137" T="1" P="1,987654,0,0.2,90,0,0,0" L="80" H="10" X="1200" /><S Y="400" T="1" P="0,0,0,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2400" o="6a7495" X="800" c="4" N="" /></S><D><P Y="365" T="258" X="100" P="1,0" /><P Y="365" T="258" X="900" P="1,0" /><P Y="365" T="258" X="1500" P="1,0" /><P Y="0" T="138" X="0" P="0,0" /><P Y="0" T="138" X="1600" P="0,1" /><P Y="0" T="138" X="1800" P="0,1" /><DS Y="-141" X="365" /></D><O><O Y="140" P="0" X="600" C="12" /><O Y="140" P="0" X="1200" C="12" /></O><L /></Z></C>',
     [2] = customMaps[7][2],
     [3] = 'Ice barrier',
     [4] = '+Mimounaaa#0000',
@@ -1327,23 +1437,23 @@ local customMapsThreeTeamsMode = {
   },
   [3] = {
     [1] =
-    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" F="3" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1600" H="10" X="800" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="455" T="12" P="0,0,0.3,0.2,0,0,0,0" L="800" o="6a7495" X="400" H="10" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4" /><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="600" c="3" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2600" o="6a7495" X="800" c="4" N="" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="600" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="50" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="1200" H="10" /><S Y="137" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="1750" H="10" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
+    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" F="3" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="430" T="9" P="0,0,0,0,0,0,0,0" L="1600" H="10" X="800" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="455" T="12" P="0,0,0.3,0.2,0,0,0,0" L="800" o="6a7495" X="400" H="10" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="4"  m=""/><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="4"  m=""/><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="600" c="3" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" H="120" L="2600" o="6a7495" X="800" c="4" N="" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="239" T="12" m="" P="0,0,0,0,0,0,0,0" H="30" L="10" o="FFF200" X="1200" c="3" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="600" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="50" H="10" /><S Y="140" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="1200" H="10" /><S Y="137" T="13" P="0,0,0.3,0.2,0,0,0,0" L="15" o="324650" X="1750" H="10" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
     [2] = customMaps[2][2],
-    [3] = 'Circle grounds on the sky',
+    [3] = 'Sky circles',
     [4] = 'Refletz#6472',
     [6] = '1955400e807.png'
   },
   [4] = {
     [1] =
-    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" C="" F="0" /><Z><S><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="440" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="440" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="3" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="3" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4" /><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="500" T="12" P="0,0,0.3,0.2,0,0,0,0" H="200" L="2400" o="6a7495" X="800" c="4" N="" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
+    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" C="" F="0" /><Z><S><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="455" c="3" /><S Y="50" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="100" L="10" o="FFF200" X="1345" c="3" /><S Y="440" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="600" /><S Y="440" T="1" P="0,0,0,0.2,0,0,0,0" L="10" H="200" X="1200" /><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" H="100" L="1800" X="900" c="3" N="" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="2000" /><S Y="200" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="2000" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="400" c="3"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="1400" c="3"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" H="105" L="100" o="324650" X="900" c="4"  m=""/><S Y="-5" T="12" m="" P="0,0,0,0,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" H="10" L="1800" o="FFF200" X="900" c="3" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="316" c="3" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" H="200" L="20" o="6a7495" X="407" c="3" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="363" c="3" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" H="100" L="20" o="6a7495" X="360" c="3" /><S Y="500" T="12" P="0,0,0.3,0.2,0,0,0,0" H="200" L="2400" o="6a7495" X="800" c="4" N="" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="600" H="10" /><S Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" L="800" o="FF0000" X="1200" H="10" /><S Y="-800" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /><S Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" L="1840" o="FF0000" X="900" H="20" /></S><D><DS Y="-141" X="365" /></D><O /><L /></Z></C>',
     [2] = customMaps[28][2],
-    [3] = 'Very small ice barrier and mice collision',
+    [3] = 'Ice collision',
     [4] = 'Kralizmox#0000',
     [6] = '1955403fbce.png'
   }, -- @7977012
   [5] = {
     [1] =
-    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" c="3" L="1800" X="900" H="100" N="" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" X="1200" H="200" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" X="600" H="200" /><S Y="330" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FFF200" X="-10" H="200" /><S Y="330" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FFF200" X="1810" H="200" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="400" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="900" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="1400" /><S Y="-5" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" N="" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" N="" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="100" X="455" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="100" X="1345" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="40" X="1200" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="40" X="600" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" L="10" o="FF0000" X="1200" H="800" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" L="10" o="FF0000" X="600" H="800" /><S Y="1190" T="12" m="" P="0,0,0,0,0,0,0,0" c="2" L="1800" o="FF0000" H="20" X="900" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" c="3" L="20" o="6a7495" H="200" X="316" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" c="3" L="20" o="6a7495" H="200" X="407" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" c="3" L="20" o="6a7495" H="100" X="363" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" c="3" L="20" o="6a7495" H="100" X="360" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="2400" o="6a7495" H="120" X="800" N="" /><S Y="-795" T="1" P="0,0,0,0.2,180,0,0,0" L="2150" X="900" H="30" N="" /><S Y="270" T="1" P="0,0,0,0.2,-1,0,0,0" c="4" L="170" X="-85" H="40" /><S Y="270" T="1" P="0,0,0,0.2,1,0,0,0" c="4" L="170" X="1885" H="40" /><S Y="212" T="9" P="0,0,0,0,0,0,0,0" L="120" X="-60" H="80" /><S Y="212" T="9" P="0,0,0,0,0,0,0,0" L="120" X="1860" H="80" /><S Y="-705" T="1" P="0,0,0,0.1,-40,0,0,0" L="250" X="-65" H="10" /><S Y="-705" T="1" P="0,0,0,0.1,40,0,0,0" L="250" X="1865" H="10" /><S Y="-185" T="9" P="0,0,0,0,0,0,0,0" L="80" X="-80" H="760" /><S Y="-185" T="9" P="0,0,0,0,0,0,0,0" L="80" X="1880" H="760" /><S Y="790" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="800" /><S Y="790" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="800" /><S Y="-670" T="9" P="0,0,0,0,0,0,0,0" L="110" X="-90" H="100" /><S Y="-670" T="9" P="0,0,0,0,0,0,0,0" L="110" X="1890" H="100" /><S Y="-595" T="9" P="0,0,0,0,0,0,0,0" L="80" X="-90" H="35" /><S Y="-595" T="9" P="0,0,0,0,0,0,0,0" L="80" X="1890" H="35" /><S Y="-255" T="1" P="0,0,200,0.1,0,0,0,0" c="2" L="60" X="-140" H="1050" N="" /><S Y="-255" T="1" P="0,0,200,0.1,0,0,0,0" c="2" L="60" X="1940" H="1050" N="" /><S Y="-225" T="1" P="0,0,0.2,0.2,0,0,0,0" c="2" L="50" X="-25" H="800" N="" /><S Y="-225" T="1" P="0,0,0.2,0.2,0,0,0,0" c="2" L="50" X="1825" H="800" N="" /><S Y="250" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="40" o="FFF200" H="60" X="-20" N="" /><S Y="250" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="40" o="FFF200" H="60" X="1820" N="" /></S><D><P Y="365" T="10" X="200" P="1,0" /><P Y="365" T="10" X="1600" P="1,1" /><P Y="365" T="10" X="900" P="1,1" /><DS Y="-151" X="360" /></D><O /><L /></Z></C>',
+    '<C><P L="1800" G="0,4" MEDATA=";;;;-0;0:::1-" /><Z><S><S Y="400" T="7" P="0,0,0.1,0.2,0,0,0,0" c="3" L="1800" X="900" H="100" N="" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" X="1200" H="200" /><S Y="350" T="1" P="0,0,0,0.2,0,0,0,0" L="10" X="600" H="200" /><S Y="330" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FFF200" X="-10" H="200" /><S Y="330" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FFF200" X="1810" H="200" /><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="400"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="900"  m=""/><S Y="45" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="100" o="324650" H="105" X="1400"  m=""/><S Y="-5" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" N="" /><S Y="95" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" N="" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="100" X="455" /><S Y="50" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="100" X="1345" /><S Y="225" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" c="3" L="1800" o="FFF200" H="10" X="900" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="40" X="1200" /><S Y="240" T="12" m="" P="0,0,0,0,0,0,0,0" c="3" L="10" o="FFF200" H="40" X="600" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" L="10" o="FF0000" X="1200" H="800" /><S Y="790" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" L="10" o="FF0000" X="600" H="800" /><S Y="1190" T="12" m="" P="0,0,0,0,0,0,0,0" c="2" L="1800" o="FF0000" H="20" X="900" /><S Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" c="3" L="20" o="6a7495" H="200" X="316" /><S Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" c="3" L="20" o="6a7495" H="200" X="407" /><S Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" c="3" L="20" o="6a7495" H="100" X="363" /><S Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" c="3" L="20" o="6a7495" H="100" X="360" /><S Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" c="4" L="2400" o="6a7495" H="120" X="800" N="" /><S Y="-795" T="1" P="0,0,0,0.2,180,0,0,0" L="2150" X="900" H="30" N="" /><S Y="270" T="1" P="0,0,0,0.2,-1,0,0,0" c="4" L="170" X="-85" H="40" /><S Y="270" T="1" P="0,0,0,0.2,1,0,0,0" c="4" L="170" X="1885" H="40" /><S Y="212" T="9" P="0,0,0,0,0,0,0,0" L="120" X="-60" H="80" /><S Y="212" T="9" P="0,0,0,0,0,0,0,0" L="120" X="1860" H="80" /><S Y="-705" T="1" P="0,0,0,0.1,-40,0,0,0" L="250" X="-65" H="10" /><S Y="-705" T="1" P="0,0,0,0.1,40,0,0,0" L="250" X="1865" H="10" /><S Y="-185" T="9" P="0,0,0,0,0,0,0,0" L="80" X="-80" H="760" /><S Y="-185" T="9" P="0,0,0,0,0,0,0,0" L="80" X="1880" H="760" /><S Y="790" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="-10" H="800" /><S Y="790" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" L="20" o="FF0000" X="1810" H="800" /><S Y="-670" T="9" P="0,0,0,0,0,0,0,0" L="110" X="-90" H="100" /><S Y="-670" T="9" P="0,0,0,0,0,0,0,0" L="110" X="1890" H="100" /><S Y="-595" T="9" P="0,0,0,0,0,0,0,0" L="80" X="-90" H="35" /><S Y="-595" T="9" P="0,0,0,0,0,0,0,0" L="80" X="1890" H="35" /><S Y="-255" T="1" P="0,0,200,0.1,0,0,0,0" c="2" L="60" X="-140" H="1050" N="" /><S Y="-255" T="1" P="0,0,200,0.1,0,0,0,0" c="2" L="60" X="1940" H="1050" N="" /><S Y="-225" T="1" P="0,0,0.2,0.2,0,0,0,0" c="2" L="50" X="-25" H="800" N="" /><S Y="-225" T="1" P="0,0,0.2,0.2,0,0,0,0" c="2" L="50" X="1825" H="800" N="" /><S Y="250" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="40" o="FFF200" H="60" X="-20" N="" /><S Y="250" T="12" m="" P="0,0,0,0.2,0,0,0,0" c="3" L="40" o="FFF200" H="60" X="1820" N="" /></S><D><P Y="365" T="10" X="200" P="1,0" /><P Y="365" T="10" X="1600" P="1,1" /><P Y="365" T="10" X="900" P="1,1" /><DS Y="-151" X="360" /></D><O /><L /></Z></C>',
     [2] = customMaps[5][2],
     [3] = 'Water cannon',
     [4] = 'Refletz#6472',
@@ -1353,7 +1463,7 @@ local customMapsThreeTeamsMode = {
     [1] =
     '<C><P MEDATA="30,1;;;;-0;0:::1-" F="4" L="1800" G="0,4" /><Z><S><S c="3" L="1800" H="100" X="900" N="" Y="400" T="19" P="0,0,0.1,0.2,0,0,0,0" /><S L="1600" H="10" X="800" Y="430" T="9" P="0,0,0,0,0,0,0,0" /><S L="10" H="200" X="600" Y="350" T="1" P="0,0,0,0.2,0,0,0,0" /><S L="800" o="6a7495" H="10" X="400" Y="455" T="12" P="0,0,0.3,0.2,0,0,0,0" /><S L="20" o="FF0000" H="1520" X="-10" Y="440" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" /><S c="4" L="100" tint="3C2F9A" H="105" X="900" Y="45" T="1" P="0,0,0.3,0.2,0,0,0,0" /><S c="4" L="100" H="105" X="1400" Y="45" T="19" P="0,0,0.3,0.2,0,0,0,0" /><S L="20" o="FF0000" H="1505" X="1810" Y="448" T="12" m="" P="0,0,0.2,0.2,0,0,0,0" /><S c="4" L="100" tint="AF2020" H="105" X="400" Y="45" T="3" P="0,0,0.3,0.2,0,0,0,0" /><S c="3" L="895" H="10" X="900" Y="-5" T="3" m="" P="0,0,0,0,0,0,0,0" /><S c="3" L="894" H="10" X="896" Y="95" T="3" m="" P="0,0,0.3,0.2,0,0,0,0" /><S c="3" L="10" H="100" X="455" Y="47" T="3" m="" P="0,0,0.3,0.2,0,0,0,0" /><S c="3" L="10" H="105" X="1345" Y="48" T="3" m="" P="0,0,0.3,0.2,0,0,0,0" /><S c="3" L="1800" o="FFF200" H="10" X="895" Y="105" T="12" m="" P="0,0,0.3,0.2,0,0,0,0" /><S c="3" L="10" H="147" X="600" Y="181" T="0" m="" P="0,0,0,0,0,0,0,0" /><S L="800" o="FF0000" H="10" X="600" Y="791" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" /><S c="3" L="20" o="6a7495" H="200" X="316" Y="-129" T="12" P="0,0,0.2,0.2,0,0,0,0" /><S c="3" L="20" o="6a7495" H="200" X="407" Y="-133" T="12" P="0,0,0.2,0.2,0,0,0,0" /><S c="3" L="20" o="6a7495" H="100" X="363" Y="-92" T="12" P="0,0,0.2,0.2,90,0,0,0" /><S c="3" L="20" o="6a7495" H="100" X="360" Y="-206" T="12" P="0,0,0.2,0.2,90,0,0,0" /><S c="4" L="2600" o="6a7495" H="120" X="800" N="" Y="460" T="12" P="0,0,0.3,0.2,0,0,0,0" /><S L="1840" o="FF0000" H="20" X="902" Y="-303" T="12" m="" P="0,0,0,0.2,0,0,0,0" /><S L="1800" o="FF0000" H="20" X="900" Y="1190" T="12" m="" P="0,0,0,0.2,0,0,0,0" /><S L="10" H="200" X="1200" Y="350" T="1" P="0,0,0,0.2,0,0,0,0" /><S c="3" L="10" H="132" X="1200" Y="175" T="0" m="" P="0,0,0,0,0,0,0,0" /><S L="800" o="FF0000" H="10" X="1200" Y="790" T="12" m="" P="0,0,0.3,0.2,90,0,0,0" /><S c="3" L="117" tint="FF0000" H="45" X="300" Y="342" T="20" P="0,0,0.3,0,0,0,0,0" /><S c="3" L="117" tint="0071FF" H="45" X="900" Y="342" T="20" P="0,0,0.3,0,0,0,0,0" /><S c="3" L="117" tint="00FF0E" H="45" X="1500" Y="342" T="20" P="0,0,0.3,0,0,0,0,0" /><S archMax="0.6" archAcc="2" L="37" tint="E5EF42" H="259" X="600" Y="128" T="9" P="0,0,0,0,0,0,0,0" /><S archMax="0.6" archAcc="2" L="37" tint="E5EF42" H="259" X="1200" Y="128" T="9" P="0,0,0,0,0,0,0,0" /></S><D><P C="DC4233,DC6E56" Y="350" T="119" P="0,1" X="120" /><P C="DC4233,DC6E56" Y="350" T="119" P="0,0" X="475" /><P C="3F68BB,31A7CF" Y="350" T="119" P="0,1" X="720" /><P C="3F68BB,31A7CF" Y="350" T="119" P="0,0" X="1080" /><P C="33B052,86CF32" Y="350" T="119" P="0,1" X="1320" /><P C="33B052,86CF32" Y="350" T="119" P="0,0" X="1680" /><P P="0,0" Y="87" T="178" X="481" /><P P="0,0" Y="87" T="178" X="521" /><P P="0,0" Y="87" T="178" X="561" /><P P="0,0" Y="87" T="178" X="601" /><P P="0,0" Y="87" T="178" X="641" /><P P="0,0" Y="87" T="178" X="681" /><P P="0,0" Y="87" T="178" X="721" /><P P="0,0" Y="87" T="178" X="761" /><P P="0,0" Y="87" T="178" X="801" /><P P="0,0" Y="87" T="178" X="841" /><P P="0,0" Y="87" T="178" X="881" /><P P="0,0" Y="87" T="178" X="921" /><P P="0,0" Y="87" T="178" X="961" /><P P="0,0" Y="87" T="178" X="1001" /><P P="0,0" Y="87" T="178" X="1041" /><P P="0,0" Y="87" T="178" X="1081" /><P P="0,0" Y="87" T="178" X="1121" /><P P="0,0" Y="87" T="178" X="1161" /><P P="0,0" Y="87" T="178" X="1201" /><P P="0,0" Y="87" T="178" X="1241" /><P P="0,0" Y="87" T="178" X="1281" /><P P="0,0" Y="87" T="178" X="1321" /><DS Y="50" X="796" /></D><O><O C="67" Y="-97" P="0" X="600" /><O C="67" Y="-97" P="0" X="1200" /><O Mp="60" X="600" C="12" Y="-97" Mv="60" P="0" /><O Mp="60" X="1200" C="12" Y="-97" Mv="60" P="0" /></O><L /></Z></C>',
     [2] = '@7983217',
-    [3] = 'Hello again friends and family 1',
+    [3] = 'Friends & family',
     [4] = 'Randomkani#4870',
     [6] = '19fa04a1b6d.png'
   }
@@ -1379,7 +1489,7 @@ local customMapsFourTeamsMode = {
   [3] = {
     [1] = '@7976292',
     [2] = '@7976293',
-    [3] = 'Circle grounds on the sky',
+    [3] = 'Sky circles',
     [4] = 'Refletz#6472',
     [5] = customMaps[2][1],
     [6] = '1955400e807.png'
@@ -1387,7 +1497,7 @@ local customMapsFourTeamsMode = {
   [4] = {
     [1] = '@7976294',
     [2] = '@7976295',
-    [3] = 'Trambolines in the sky',
+    [3] = 'Sky trampolines',
     [4] = 'Kralizmox#0000',
     [5] = customMaps[13][1],
     [6] = '19554036f23.png'
@@ -1395,7 +1505,7 @@ local customMapsFourTeamsMode = {
   [5] = {
     [1] = '@7976296',
     [2] = '@7976297',
-    [3] = 'Trampoline rhombuses',
+    [3] = 'Bounce diamonds',
     [4] = 'Ppoppohaejuseyo#2315',
     [5] = customMaps[20][1],
     [6] = '19554038694.png'
@@ -1443,7 +1553,7 @@ local customMapsFourTeamsMode = {
   [11] = {
     [1] = '@7976309',
     [2] = '@7976311',
-    [3] = 'Rotating trampolines',
+    [3] = 'Spin trampolines',
     [4] = 'Artgir#0000',
     [5] = customMaps[14][1],
     [6] = '19554029c25.png'
@@ -1459,7 +1569,7 @@ local customMapsFourTeamsMode = {
   [13] = {
     [1] = '@7976314',
     [2] = '@7976315',
-    [3] = 'Black water with chocolate floor',
+    [3] = 'Choco waters',
     [4] = 'Asdfghjkkk#8564',
     [5] = customMaps[19][1],
     [6] = '1955400a1b1.png'
@@ -1467,7 +1577,7 @@ local customMapsFourTeamsMode = {
   [14] = {
     [1] = '@7976316',
     [2] = '@7976317',
-    [3] = 'Two trambolines at bottom',
+    [3] = 'Twin trampolines',
     [4] = 'Kralizmox#0000',
     [5] = '@7976318',
     [6] = '1955403cceb.png'
@@ -1475,7 +1585,7 @@ local customMapsFourTeamsMode = {
   [15] = {
     [1] = '@7976319',
     [2] = '@7976320',
-    [3] = 'Black water (small)',
+    [3] = 'Black pond',
     [4] = 'Asdfghjkkk#8564',
     [5] = customMaps[22][1],
     [6] = '19554008a40.png'
@@ -1523,7 +1633,7 @@ local customMapsFourTeamsMode = {
   [21] = {
     [1] = '@7976332',
     [2] = '@7976333',
-    [3] = 'Halloween No Jump',
+    [3] = 'Spooky no-jump',
     [4] = 'Ppoppohaejuseyo#2315',
     [5] = '@7976334',
     [6] = '19554015d3f.png'
@@ -1547,7 +1657,7 @@ local customMapsFourTeamsMode = {
   [24] = {
     [1] = '@7976340',
     [2] = '@7976341',
-    [3] = 'Very small ice barrier and mice collision',
+    [3] = 'Ice collision',
     [4] = 'Kralizmox#0000',
     [5] = customMaps[28][1],
     [6] = '1955403fbce.png'
@@ -1555,7 +1665,7 @@ local customMapsFourTeamsMode = {
   [25] = {
     [1] = '@7976342',
     [2] = '@7976343',
-    [3] = 'Ice barrier booster',
+    [3] = 'Ice booster',
     [4] = 'Kralizmox#0000',
     [5] = customMaps[31][1],
     [6] = '1955401bb06.png'
@@ -1563,7 +1673,7 @@ local customMapsFourTeamsMode = {
   [26] = {
     [1] = '@7976344',
     [2] = '@7976345',
-    [3] = 'Lightness and darkness',
+    [3] = 'Light & Dark',
     [4] = 'Kralizmox#0000',
     [5] = customMaps[32][1],
     [6] = '19554026d42.png'
@@ -1587,7 +1697,7 @@ local customMapsFourTeamsMode = {
   [29] = {
     [1] = '@7976350',
     [2] = '@7976351',
-    [3] = 'The floor is kralizmox',
+    [3] = 'Kralizmox',
     [4] = 'Sfjoud#8638',
     [5] = customMaps[37][1],
     [6] = '1955403115e.png'
@@ -1602,7 +1712,7 @@ local customMapsFourTeamsMode = {
   },
   [31] = {
     [1] =
-    '<C><P L="1600" F="7" G="0,4"/><Z><S><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="1" X="400" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="1" X="1200" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="1" X="800" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="12" X="1610" Y="200" L="20" H="2000" P="0,0,0.2,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="12" X="800" Y="1190" L="1640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="12" X="250" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="3"/><S T="12" X="800" Y="-5" L="1600" H="10" P="0,0,0,0.2,0,0,0,0" o="FFF200" c="3" N="" m=""/><S T="12" X="800" Y="95" L="1600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" N="" m=""/><S T="12" X="400" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1200" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="800" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="400" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="1200" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="800" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="800" Y="460" L="2400" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1350" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="3"/><S T="12" X="600" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="12" X="1000" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="12" X="800" Y="-790" L="1640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="10" X="400" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1200" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="800" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="400" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1200" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="800" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="320" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1120" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="720" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="480" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1280" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="880" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="355" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1155" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="755" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="445" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1245" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="845" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="50" Y="210" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1550" Y="210" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="25" Y="180" L="50" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1575" Y="180" L="50" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="285" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1085" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="685" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="515" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1315" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="915" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="190" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1410" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="600" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1010" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="190" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1410" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="600" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1010" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="255" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1345" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="945" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="535" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="125" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1475" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="665" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1075" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="55" Y="300" L="110" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1545" Y="300" L="110" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="75" Y="240" L="60" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1525" Y="240" L="60" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="105" Y="270" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1495" Y="270" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/></S><D><T X="335" Y="251" spawn="2"/><T X="1135" Y="251" spawn="2"/><T X="735" Y="251" spawn="2"/><T X="465" Y="251" spawn="2"/><T X="1265" Y="251" spawn="2"/><T X="865" Y="251" spawn="2"/><T X="190" Y="366" spawn="1"/><T X="1410" Y="366" spawn="1"/><T X="600" Y="366" spawn="1"/><T X="1011" Y="366" spawn="1"/><T X="41" Y="281" spawn="3"/><T X="1559" Y="281" spawn="3"/><DS X="360" Y="-151"/></D><O/><L/></Z></C>',
+    '<C><P L="1600" F="7" G="0,4"/><Z><S><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="1" X="400" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="1" X="1200" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="1" X="800" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0" N=""/><S T="12" X="1610" Y="200" L="20" H="2000" P="0,0,0.2,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="12" X="800" Y="1190" L="1640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="12" X="250" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="3" m=""/><S T="12" X="800" Y="-5" L="1600" H="10" P="0,0,0,0.2,0,0,0,0" o="FFF200" c="3" N="" m=""/><S T="12" X="800" Y="95" L="1600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" N="" m=""/><S T="12" X="400" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1200" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="800" Y="175" L="10" H="170" P="0,0,0.2,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="400" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="1200" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="800" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="800" Y="460" L="2400" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1350" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="3" m=""/><S T="12" X="600" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="12" X="1000" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="12" X="800" Y="-790" L="1640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" N="" m=""/><S T="10" X="400" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1200" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="800" Y="265" L="230" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="400" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1200" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="800" Y="155" L="100" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="320" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1120" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="720" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="480" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1280" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="880" Y="214" L="80" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="355" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1155" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="755" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="445" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1245" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="845" Y="185" L="10" H="65" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="50" Y="210" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1550" Y="210" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="25" Y="180" L="50" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1575" Y="180" L="50" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="285" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1085" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="685" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="515" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1315" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="915" Y="240" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="190" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1410" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="600" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1010" Y="380" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="190" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1410" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="600" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1010" Y="325" L="140" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="255" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1345" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="945" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="535" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="125" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1475" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="665" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1075" Y="355" L="10" H="60" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="55" Y="300" L="110" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1545" Y="300" L="110" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="75" Y="240" L="60" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1525" Y="240" L="60" H="10" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="105" Y="270" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/><S T="10" X="1495" Y="270" L="10" H="70" P="0,0,0.1,0.2,0,0,0,0" c="3"/></S><D><T X="335" Y="251" spawn="2"/><T X="1135" Y="251" spawn="2"/><T X="735" Y="251" spawn="2"/><T X="465" Y="251" spawn="2"/><T X="1265" Y="251" spawn="2"/><T X="865" Y="251" spawn="2"/><T X="190" Y="366" spawn="1"/><T X="1410" Y="366" spawn="1"/><T X="600" Y="366" spawn="1"/><T X="1011" Y="366" spawn="1"/><T X="41" Y="281" spawn="3"/><T X="1559" Y="281" spawn="3"/><DS X="360" Y="-151"/></D><O/><L/></Z></C>',
     [2] = '@7976355',
     [3] = 'Platforms',
     [4] = 'Refletz#6472',
@@ -1620,7 +1730,7 @@ local customMapsFourTeamsMode = {
   [33] = {
     [1] = '@7976357',
     [2] = '@7976358',
-    [3] = 'Quad water cannon',
+    [3] = 'Quad cannons',
     [4] = 'Tanarchosl#4785 and K1ng#7286',
     [5] = customMaps[44][1],
     [6] = '1984ac73e2e.png'
@@ -1661,7 +1771,7 @@ local customMapsFourTeamsMode = {
   [38] = {
     [1] = '@7977045',
     [2] = '@7976368',
-    [3] = 'The morning of departure',
+    [3] = 'Departure',
     [4] = 'Lacoste#8972',
     [5] = '@7976369',
     [6] = '19ad0d34e62.png'
@@ -1685,7 +1795,7 @@ local customMapsFourTeamsMode = {
   [41] = {
     [1] = '@7983214',
     [2] = '@7983215',
-    [3] = 'Yes hello friends 1',
+    [3] = 'Hello friends 1',
     [4] = 'Randomkani#4870',
     [5] = '@7983216',
     [6] = '19fa04a1b6d.png'
@@ -1721,6 +1831,14 @@ local customMapsFourTeamsMode = {
     [4] = 'Playfun24#9322 and Sabiro#0000',
     [5] = '@7983232',
     [6] = '19fa049ec7e.png'
+  },
+  [46] = {
+    [1] = '@7984263',
+    [2] = '@7984264',
+    [3] = "Lava Bumpers",
+    [4] = 'Ppoppohaejuseyo#2315',
+    [5] = '@7984265',
+    [6] = '1a0871585f1.png'
   }
   -- [99] =
   -- {
@@ -1815,7 +1933,7 @@ end
 
 local HELP_TEXTS = {
   { "<bl>commands <n2> = commands",    "<bl>c <n2> = commands",   "<bl>join <n2> = join",              "<bl>j <n2> = join",        "<bl>leave <n2> = leave",        "<bl>l <n2> = leave",       "<bl>lang <n2> = lang",          "<bl>la <n2> = lang",       "<bl>admins <n2> = admins",              "<bl>ads <n2> = admins",       "<bl>balls <n2> = balls",  "<bl>ba <n2> = balls", "<bl>votemap <n2> = votemap",   "<bl>vm <n2> = votemap",  "<bl>crown <n2> = crown",       "<bl>cr <n2> = crown",           "<bl>profile <n2> = profile",   "<bl>pr <n2> = profile",         "<bl>discord <n2> = discord", "<bl>dc <n2> = discord",       "<bl>maps <n2> = maps",   "<bl>m <n2> = maps" },
-  { "<d>resettimer <n2> = resettimer", "<d>re <n2> = resettimer", "<d>setduration <n2> = setduration", "<d>sd <n2> = setduration", "<d>skiptimer <n2> = skiptimer", "<d>skip <n2> = skiptimer", "<d>stoptimer <n2> = stoptimer", "<d>stop <n2> = stoptimer", "<d>setmaxplayers <n2> = setmaxplayers", "<d>smp <n2> = setmaxplayers", "<d>setmap <n2> = setmap", "<d>sm <n2> = setmap", "<d>winscore <n2> = winscore",  "<d>w <n2> = winscore",   "<d>pw <n2> = pw",              "<d>randommap <n2> = randommap", "<d>ra <n2> = randommap",       "<d>custommap <n2> = custommap", "<d>cm <n2> = custommap",     "<d>setscore <n2> = setscore", "<d>ssc <n2> = setscore", "<d>4teamsmode <n2> = 4teamsmode", "<d>fom <n2> = 4teamsmode", "<d>2teamsmode <n2> = 2teamsmode", "<d>twm <n2> = 2teamsmode", "<d>3teamsmode <n2> = 3teamsmode", "<d>thm <n2> = 3teamsmode", "<d>realmode <n2> = realmode", "<d>rm <n2> = realmode", "<d>admin <n2> = admin", "<d>a <n2> = admin", "<d>unadmin <n2> = unadmin", "<d>ua <n2> = unadmin", "<d>randomball <n2> = randomball", "<d>rb <n2> = randomball", "<d>customball <n2> = customball", "<d>cb <n2> = customball", "<d>lobby <n2> = lobby", "<d>lo <n2> = lobby", "<d>autosyncsys <n2> = autosyncsystem", "<d>asy <n2> = autosyncsystem", "<d>sync <n2> = sync", "<d>sy <n2> = sync", "<d>setsync <n2> = setsync", "<d>ssy <n2> = setsync", "<d>synctfm <n2> = synctfm", "<d>syt <n2> = synctfm", "<d>setplayerforce <n2> = setplayerforce", "<d>spf <n2> = setplayerforce", "<d>np <n2> = np", "<d>test <n2> = test", "<d>t <n2> = test", "<d>twoballs <n2> = twoballs", "<d>twb <n2> = twoballs", "<d>threeballs <n2> = threeballs", "<d>thb <n2> = threeballs", "<d>consumables <n2> = consumables", "<d>co <n2> = consumables", "<d>settings <n2> = settings", "<d>se <n2> = settings" },
+  { "<d>resettimer <n2> = resettimer", "<d>re <n2> = resettimer", "<d>setduration <n2> = setduration", "<d>sd <n2> = setduration", "<d>skiptimer <n2> = skiptimer", "<d>skip <n2> = skiptimer", "<d>stoptimer <n2> = stoptimer", "<d>stop <n2> = stoptimer", "<d>setmaxplayers <n2> = setmaxplayers", "<d>smp <n2> = setmaxplayers", "<d>setmap <n2> = setmap", "<d>sm <n2> = setmap", "<d>winscore <n2> = winscore",  "<d>w <n2> = winscore",   "<d>password <n2> = password", "<d>pw <n2> = password",              "<d>randommap <n2> = randommap", "<d>ra <n2> = randommap",       "<d>custommap <n2> = custommap", "<d>cm <n2> = custommap",     "<d>setscore <n2> = setscore", "<d>ssc <n2> = setscore", "<d>4teamsmode <n2> = 4teamsmode", "<d>fom <n2> = 4teamsmode", "<d>2teamsmode <n2> = 2teamsmode", "<d>twm <n2> = 2teamsmode", "<d>3teamsmode <n2> = 3teamsmode", "<d>thm <n2> = 3teamsmode", "<d>realmode <n2> = realmode", "<d>rm <n2> = realmode", "<d>admin <n2> = admin", "<d>a <n2> = admin", "<d>unadmin <n2> = unadmin", "<d>ua <n2> = unadmin", "<d>randomball <n2> = randomball", "<d>rb <n2> = randomball", "<d>customball <n2> = customball", "<d>cb <n2> = customball", "<d>lobby <n2> = lobby", "<d>lo <n2> = lobby", "<d>autosyncsys <n2> = autosyncsystem", "<d>asy <n2> = autosyncsystem", "<d>sync <n2> = sync", "<d>sy <n2> = sync", "<d>setsync <n2> = setsync", "<d>ssy <n2> = setsync", "<d>synctfm <n2> = synctfm", "<d>syt <n2> = synctfm", "<d>setplayerforce <n2> = setplayerforce", "<d>spf <n2> = setplayerforce", "<d>np <n2> = np", "<d>test <n2> = test", "<d>t <n2> = test", "<d>twoballs <n2> = twoballs", "<d>twb <n2> = twoballs", "<d>threeballs <n2> = threeballs", "<d>thb <n2> = threeballs", "<d>consumables <n2> = consumables", "<d>co <n2> = consumables", "<d>settings <n2> = settings", "<d>se <n2> = settings" },
   { "<vi>padmin <n2> = padmin",        "<vi>pa <n2> = padmin",    "<vi>pause <n2> = pause",            "<vi>p <n2> = pause",       "<vi>kick <n2> = kick",          "<vi>ki <n2> = kick",       "<vi>fleave <n2> = fleave",      "<vi>fl <n2> = fleave",     "<vi>ban <n2> = ban",                    "<vi>b <n2> = ban",            "<vi>unban <n2> = unban",  "<vi>ub <n2> = unban", "<vi>killspec <n2> = killspec", "<vi>ks <n2> = killspec", "<vi>teleport <n2> = teleport", "<vi>tp <n2> = teleport",        "<vi>listsync <n2> = listsync", "<vi>lsy <n2> = listsync", "<vi>setlifes <n2> = setlifes", "<vi>sl <n2> = sl" }
 }
 
@@ -1957,6 +2075,7 @@ local function cmdLang(args)
 
   if translations[langCode] then
     playerLanguage[name].tr = translations[langCode]
+    clubhouse.refresh(name)
   end
 end
 
@@ -1967,7 +2086,7 @@ local function cmdAdmins(args)
   local buffer_regular = {}
 
   for admin, permission in pairs(USER_PERMISSIONS) do
-    if permission == 2 then
+    if permission == 2 and admin ~= roomCreator.name then
       buffer_regular[#buffer_regular + 1] = admin
     end
     if permission == 3 then
@@ -1979,6 +2098,11 @@ local function cmdAdmins(args)
   end
 
   local lines = {}
+
+  if roomCreator.name then
+    local status = (USER_PERMISSIONS[roomCreator.name] or 1) < 2 and " (admin removed)" or ""
+    lines[#lines + 1] = " <vp>> Room Creator:\n" .. roomCreator.name .. status
+  end
 
   if #buffer_permas > 0 then
     lines[#lines + 1] = " <vi>> Permanent Admins:\n" ..
@@ -2111,26 +2235,17 @@ end
 
 local function cmdProfile(args)
   local name = args[1]
-  local target = args[2]
-
-  -- Update the Buttons with the id variable later,
-  -- not a magical number. @Vit0rg
-  closeRankingUI(name)
-  removeButtons(25, name)
-  removeButtons(26, name)
-  removeUITrophies(name)
-
+  -- The dispatcher appends the command/alias as the last argument.
+  local query = #args > 2 and args[2] or name
+  local target, reason = resolveProfileTarget(query)
   if not target then
-    profileUI(name, name)
+    tfm.exec.chatMessage("<rose>" .. getProfileText(name)[reason] .. "<n>", name)
     return
   end
-
-  for n, _ in pairs(playerAchievements) do
-    if string.lower(n) == string.lower(target) then
-      profileUI(name, n)
-      break
-    end
-  end
+  if profileKeyTime[name] and os.time() - profileKeyTime[name] < 2000 then return end
+  profileKeyTime[name] = os.time()
+  closeAllWindows(name)
+  profileUI(name, target)
 end
 
 local function cmdDiscord(args)
@@ -2308,10 +2423,8 @@ local function cmdSkipTimer(args)
   local name = args[1]
   if mode ~= "startGame" then return end
 
-  initGame = os.time() + 10000
+  initGame = os.time() + 5000
   tfm.exec.chatMessage(" <bv>skiptimer enabled by " .. name .. " <n> ", nil)
-  tfm.exec.chatMessage(
-    "<vi>Yes, now it is 10s, fix your dopamine addiction and let the script load in peace.")
 end
 
 local function cmdSetDuration(args)
@@ -2494,70 +2607,67 @@ local function cmdPassword(args)
     " by " .. name .. " <n> ", nil)
 end
 
+local function resolveAdminTarget(target)
+  if not target then return end
+  local lowerTarget = string.lower(target)
+  for player in pairs(tfm.get.room.playerList) do
+    if string.lower(player) == lowerTarget then return player end
+  end
+  for player in pairs(USER_PERMISSIONS) do
+    if string.lower(player) == lowerTarget then return player end
+  end
+end
+
 local function cmdAdmin(args)
   local name = args[1]
-  local target = args[2]
+  local target = resolveAdminTarget(args[2])
 
-  local permission = USER_PERMISSIONS[target] or 1
+  if not target or not tfm.get.room.playerList[target] or target:find("*", 1, true)
+    or (USER_PERMISSIONS[target] or 1) > 1 then return end
 
-  if not target or permission > 1 then return end
-
-  if string.match(target, "%*") then
-    return
+  USER_PERMISSIONS[target] = 2
+  if target == roomCreator.name then
+    roomCreator.adminRevoked = false
   end
-
-  -- This loop approach will be outdated when
-  -- we are sure that the playerList is
-  -- always updated on join and leave events.
-  -- @Vit0rg
-  for n, _ in pairs(tfm.get.room.playerList) do
-    if string.lower(n) == string.lower(target) then
-      USER_PERMISSIONS[n] = 2
-      tfm.exec.chatMessage("<bv>" .. n .. " made admin by " .. name ..
-        " <n> ", nil)
-      break
-    end
-  end
+  tfm.exec.chatMessage("<bv>" .. target .. " made admin by " .. name .. " <n> ", nil)
 end
 
 local function cmdUnadmin(args)
   local name = args[1]
   local target = args[2]
+  local userLevel = USER_PERMISSIONS[name] or 1
 
   if not target then return end
-  if USER_PERMISSIONS[target] > 2 then return end
-
-  if string.match(target, "%*") then
+  if string.lower(target) == "all" then
+    if userLevel < 3 then return end
+    for admin, permission in pairs(USER_PERMISSIONS) do
+      if permission == 2 then
+        USER_PERMISSIONS[admin] = 1
+        if admin == roomCreator.name then
+          roomCreator.adminRevoked = true
+        end
+        closeWindow(31, admin)
+      end
+    end
+    tfm.exec.chatMessage("<rose>Admin list reset by " .. name .. " <n> ", nil)
     return
   end
 
-  -- Unadmin All (Perm Admin only)
-  if USER_PERMISSIONS[name] > 2 then
-    if target == "all" then
-      for admin, _ in pairs(USER_PERMISSIONS) do
-        if USER_PERMISSIONS[admin] == 2 then
-          USER_PERMISSIONS[admin] = 1
-        end
-      end
-
-      tfm.exec.chatMessage(
-        "<rose>Admin list reset by " .. name .. " <n> ", nil)
-      return
-    end
-
-    if USER_PERMISSIONS[target] < 4 then
-      USER_PERMISSIONS[target] = 1
-      tfm.exec.chatMessage(
-        "<vi>" .. target .. " removed from admin by " .. name .. " <n> ",
-        nil)
-    end
+  target = resolveAdminTarget(target)
+  if not target or target:find("*", 1, true) or (USER_PERMISSIONS[target] or 1) ~= 2 then
+    return
+  end
+  if target == roomCreator.name and userLevel < 3 then
+    tfm.exec.chatMessage("<rose>Only temporary permanent and permanent admins can remove the Room Creator's admin rights.<n>", name)
+    return
   end
 
-  if USER_PERMISSIONS[target] < 3 then
-    USER_PERMISSIONS[target] = 1
-    tfm.exec.chatMessage("<vi>" .. target .. " removed from admin by " ..
-      name .. " <n> ", nil)
+  USER_PERMISSIONS[target] = 1
+  if target == roomCreator.name then
+    roomCreator.adminRevoked = true
   end
+  closeWindow(31, target)
+  tfm.exec.chatMessage("<vi>" .. target .. " removed from admin by " .. name .. " <n> ", nil)
 end
 
 local function cmdRandomMap(args)
@@ -2694,8 +2804,8 @@ local function cmdCustomMap(args)
 end
 
 local function cmdCustomBall(args)
-  local name = 1
-  local index = math.abs(math.floor(args[2]))
+  local name = args[1]
+  local index = tonumber(args[2])
 
   if mode ~= "startGame" then return end
 
@@ -2704,6 +2814,8 @@ local function cmdCustomBall(args)
       name)
     return
   end
+
+  index = math.floor(index)
 
   -- One interesting optimization is to use a
   -- single function to handle custommap and randommap,
@@ -2794,6 +2906,11 @@ end
 local function cmdSetTeamMode(args)
   local name = args[1]
   local toggle = args[2]
+
+  if mode ~= "startGame" then
+    tfm.exec.chatMessage('<bv>You can only change the game mode in the lobby<n>', name)
+    return
+  end
 
   if toggle ~= 'true' and toggle ~= 'false' then
     tfm.exec.chatMessage(
@@ -2890,8 +3007,7 @@ end
 local function cmdSettings(args)
   local name = args[1]
 
-  closeRankingUI(name)
-  removeUITrophies(name)
+  closeAllWindows(name)
   settings[name] = true
   updateSettingsUI(name)
 end
@@ -2899,19 +3015,13 @@ end
 -- PERMANENT ADMIN COMMANDS
 local function cmdBroadcast(args)
   local name = args[1]
-  if #args > 2 then
-    local categories =
-    {
-      ['a'] = '<vi>',
-      ['t'] = '<v>',
-      ['w'] = '<j>'
-    }
 
-    local category = categories[args[2]] or categories['general']
-    local message = "\n" .. category .. args[3]
-  end
+  -- args[1] = player name, args[#args] = command name, message = args[2..#args-1]
+  if #args < 3 then return end
 
-  local message = "<vi>[Announcement]\n" .. args[2]
+  local text = table.concat(args, " ", 2, #args - 1)
+
+  local message = "<vi>[#Volley Announcement]: " .. text
 
   if USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 2 then
     tfm.exec.chatMessage(message, nil)
@@ -3213,6 +3323,7 @@ COMMANDS = {
     ["sm"] = cmdSetMap,
     ["winscore"] = cmdWinScore,
     ["w"] = cmdWinScore,
+    ["password"] = cmdPassword,
     ["pw"] = cmdPassword,
     ["randommap"] = cmdRandomMap,
     ["ra"] = cmdRandomMap,
@@ -3312,7 +3423,7 @@ function eventChatCommand(name, c)
 
 
   local handler = nil
-  for i = 1, max_depth do
+  for i = max_depth, 1, -1 do
     if COMMANDS[i] and COMMANDS[i][cmdName] then
       handler = COMMANDS[i][cmdName]
       break
@@ -3326,6 +3437,9 @@ function eventChatCommand(name, c)
 
 
   args[#args + 1] = cmdName
+  if handler==cmdProfile or handler==cmdLang or handler==cmdSettings or handler==cmdListSync then
+    if not clubhouse.allowInput(name,false) then return end
+  end
   handler(args)
 end
 
@@ -3375,10 +3489,6 @@ local FORCE_CONFIG = {
 ]]
 local function cleanUpUI(name)
   closeAllWindows(name)
-  closeRankingUI(name)
-  removeButtons(25, name)
-  removeButtons(26, name)
-  removeUITrophies(name)
 end
 
 local function handleConsumables(name, key, x, y, offsetX)
@@ -3461,6 +3571,33 @@ local function handleRealMode(name, key, x)
   return true -- Allow execution to continue
 end
 
+local function getPlayerTransformColor(name)
+  -- Remaining teams keep their colors when the court shrinks after elimination.
+  if (gameStats.teamsMode or gameStats.threeTeamsMode)
+    and (gameStats.typeMap == "large3v3" or gameStats.typeMap == "small") then
+    for index, team in ipairs(teamsPlayersOnGame) do
+      for _, player in ipairs(team) do
+        if player.name == name then
+          return getTeamsColorsName[index] or 0x81348A
+        end
+      end
+    end
+  end
+
+  local teams = {
+    { playersRed, 0xEF4444 },
+    { playersBlue, 0x3B82F6 },
+    { playersYellow, 0xF59E0B },
+    { playersGreen, 0x109267 }
+  }
+  for _, team in ipairs(teams) do
+    for _, player in ipairs(team[1]) do
+      if player.name == name then return team[2] end
+    end
+  end
+  return 0x81348A
+end
+
 local function handlePlayerTransform(name, x, y)
   local additionalForce = 0
   playerPressSpace[name] = true
@@ -3522,7 +3659,7 @@ local function handlePlayerTransform(name, x, y)
     height = height,
     restitution = gameStats.physicObjectForce + additionalForce,
     friction = 0,
-    color = 0x81348A,
+    color = getPlayerTransformColor(name),
     miceCollision = false,
     groundCollision = true
   })
@@ -3572,6 +3709,12 @@ function eventKeyboard(name, key, down, x, y, xv, yv)
   -- Shouldn't the player data be memoized?
   local player = tfm.get.room.playerList[name]
   if not player then return end
+  if clubhouse.pageInputKey(name,key,down) then return end
+  if key == KEYS.PROFILE or key == KEYS.RANK then
+    if not down then return end
+    local closing=key==KEYS.PROFILE and isOpenProfile[name] or key==KEYS.RANK and openRank[name]
+    if not clubhouse.allowInput(name,closing) then return end
+  end
 
   -- 1. Movement & Offset Calculation
   local _offsets = { x = players[name].offsets.x, y = players[name].offsets.y }
@@ -3588,12 +3731,18 @@ function eventKeyboard(name, key, down, x, y, xv, yv)
 
   -- 3. Profile Key (P)
   if key == KEYS.PROFILE then
-    cleanUpUI(name)
-    if isOpenProfile[name] then
-      closeWindow(24, name)
-      closeWindow(25, name)
+    -- Capture state BEFORE cleanUpUI (removeUITrophies resets isOpenProfile)
+    local wasOpen = isOpenProfile[name]
+
+    -- Closing is instant; opening has a 2s anti-spam cooldown (spamming crashed the script)
+    if wasOpen then
+      removeUITrophies(name)
       return
     end
+    if profileKeyTime[name] and os.time() - profileKeyTime[name] < 2000 then return end
+    profileKeyTime[name] = os.time()
+
+    cleanUpUI(name)
     profileUI(name, name)
     return
   end
@@ -3601,18 +3750,9 @@ function eventKeyboard(name, key, down, x, y, xv, yv)
   -- 4. Rank Key (L)
   if key == KEYS.RANK then
     if openRank[name] then
-      openRank[name] = false
-      cleanUpUI(name)
-      ui.removeTextArea(99992, name)
-      closeWindow(266, name)
+      closeRankingUI(name)
     else
-      openRank[name] = true
-      ui.addWindow(24, "<p align='center'><font size='16px'>", name, 125, 60, 650, 300, 1, false, true,
-        playerLanguage[name].tr.closeUIText)
-      ui.addTextArea(9999543, "<p align='center'>Room Ranking", name, 17, 168, 100, 20, 0x142b2e, 0x8a583c, 1, true)
-      ui.addTextArea(9999544, "<p align='center'><n2>Global Ranking<n>", name, 17, 268, 100, 18, 0x142b2e, 0x8a583c, 1,
-        true)
-      showMode(playerRankingMode[name], name)
+      openRankingUI(name)
     end
     return
   end
@@ -3653,11 +3793,10 @@ function eventLoop(elapsedTime, remainingTime)
 
   if mode == "startGame" then
     local x = math.ceil((initGame - os.time()) / 1000)
-    local c = string.format("%d", x)
 
     if not gameStats.stopTimer then
       gameStats.initTimer = x
-      ui.addTextArea(7, "<p align='center'>" .. c .. "", nil, 375, 50, 30, 20, 0x161616, 0x161616, 1, false)
+      clubhouse.lobbyTimer()
     end
 
     if x == 0 and not gameStats.stopTimer then
@@ -3799,12 +3938,21 @@ end
 --[[ src/events/eventNewGame.lua ]]--
 
 function eventNewGame()
+  clubhouse.newGame()
   if firstRun then
     print('first run')
     initUsersPermissions()
     lobbyMapConfig()
     print(USER_PERMISSIONS)
     firstRun = false
+    if roomCreator.pendingName then
+      local pendingName = roomCreator.pendingName
+      roomCreator.pendingName = nil
+      assignRoomCreator(pendingName)
+    end
+    if not roomCreator.name then
+      initializeRoomCreator()
+    end
   end
 
   if mode == "gameStart" then
@@ -3909,6 +4057,8 @@ function eventNewPlayer(name)
   selectMapOpen[name] = false
   selectMapPage[name] = 1
   selectMapImages[name] = {}
+  selectBallOpen[name] = false
+  selectBallPage[name] = 1
 
   isOpenProfile[name] = false
   playerTrophyImage[name] = 0
@@ -4021,6 +4171,8 @@ function eventNewPlayer(name)
     tfm.exec.kickPlayer(name)
   end
 
+  assignRoomCreator(name)
+
   if isPlayerDead[name] == nil then
     isPlayerDead[name] = false
   end
@@ -4029,9 +4181,10 @@ function eventNewPlayer(name)
   tfm.exec.chatMessage(playerLanguage[name].tr.welcomeMessage, name)
 
   if mode == "startGame" then
+    clubhouse.lobby(name)
     eventNewGameShowLobbyTexts()
 
-    ui.addWindow(30, "<p align='center'><font size='13px'><a href='event:selectMap'>Select a map", name, 10, 370, 150, 30,
+    ui.addWindow(30, "<p align='center'><font size='13px'><a href='event:selectMap'>Select a map/ball", name, 10, 370, 150, 30,
       1, false, false, _)
 
     if USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
@@ -4092,6 +4245,9 @@ end
 --[[ src/events/eventPlayerLeft.lua ]]--
 
 function eventPlayerLeft(name)
+  clubhouse.clearPlayer(name)
+  removeUITrophies(name)
+  closeRankingUI(name)
   playerLeft[name] = true
   playerLastMatchCount[name] = countMatches
   playerCanTransform[name] = true
@@ -4126,10 +4282,49 @@ end
 
 
 
+--[[ src/events/eventPopupAnswer.lua ]]--
+
+-- Page entry now uses owned text areas; ignore answers from obsolete native popups.
+function eventPopupAnswer(id,name,answer)
+end
+
+
+
 --[[ src/events/eventTextAreaCallback.lua ]]--
+
+-- 2s anti-spam cooldown per panel-opening button (closing stays instant)
+local function panelOpenCooldown(name, panel)
+  panelOpenTime[name] = panelOpenTime[name] or {}
+  local lastOpen = panelOpenTime[name][panel]
+  if lastOpen and os.time() - lastOpen < 2000 then
+    return true
+  end
+  panelOpenTime[name][panel] = os.time()
+  return false
+end
 
 function eventTextAreaCallback(id, name, c)
   if playerBan[name] then return end
+  if clubhouse.guardCallback(name,c) then return end
+  if c:sub(1,10)=="pageInput:" then clubhouse.pageInputCallback(name,c);return end
+  local closing=c=="closeWindow" or c=="menuClose" or c=="profileClose" or c=="rankingClose" or c=="ballCategoriesClose"
+  if not clubhouse.allowInput(name,closing) then return end
+  if c=="ballCategoriesOpen" or c=="ballCategoriesClose" or c:match("^ballCategory:") then clubhouse.ballCategoryCallback(name,c);return end
+  if c:sub(1,11)=="choosePage:" then clubhouse.choosePage(name,c:sub(12));return end
+  if c:sub(1, 7) == "ranking" and c ~= "ranking" then
+    rankingCallback(name, c)
+    return
+  end
+  if c == "profileClose" then
+    if profileState[name] then removeUITrophies(name) end
+    return
+  elseif c:sub(1, 11) == "profileMode" then
+    updateProfileMode(name, tonumber(c:sub(12)))
+    return
+  elseif c == "profileEquipTrophy" then
+    equipProfileTrophy(name)
+    return
+  end
   if gameStats.initTimer > 2 and gameStats.canJoin then
     if string.sub(c, 1, 11) == "joinTeamRed" and playerInGame[name] == false and playersRed[tonumber(string.sub(c, 12))].name == '' then
       local isPlayerBanned = messagePlayerIsBanned(name)
@@ -4142,7 +4337,7 @@ function eventTextAreaCallback(id, name, c)
       playersRed[index].name = name
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index],
+        clubhouse.joinArea(threeTeamsMode.id[index],
           "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. index .. "'>" .. name .. "", nil,
           threeTeamsMode.x[index], threeTeamsMode.y[index], 150, 40, 0x871F1F, 0x871F1F, 1, false)
 
@@ -4150,11 +4345,11 @@ function eventTextAreaCallback(id, name, c)
       end
 
       if index > 3 then
-        ui.addTextArea(index + 4,
+        clubhouse.joinArea(index + 4,
           "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. index .. "'>" .. name .. "", nil,
           x[index + 3], y[index + 3], 150, 40, 0x871F1F, 0x871F1F, 1, false)
       else
-        ui.addTextArea(index, "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. index ..
+        clubhouse.joinArea(index, "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. index ..
           "'>" .. name .. "", nil, x[index], y[index], 150, 40, 0x871F1F, 0x871F1F, 1, false)
       end
     elseif string.sub(c, 1, 12) == "leaveTeamRed" and playersRed[tonumber(string.sub(c, 13))].name == name then
@@ -4168,7 +4363,7 @@ function eventTextAreaCallback(id, name, c)
       playersRed[index].name = ''
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index],
+        clubhouse.joinArea(threeTeamsMode.id[index],
           "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. index .. "'>Join", nil,
           threeTeamsMode.x[index], threeTeamsMode.y[index], 150, 40, 0xE14747, 0xE14747, 1, false)
 
@@ -4176,10 +4371,10 @@ function eventTextAreaCallback(id, name, c)
       end
 
       if index > 3 then
-        ui.addTextArea(index + 4, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. index .. "'>Join",
+        clubhouse.joinArea(index + 4, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. index .. "'>Join",
           nil, x[index + 3], y[index + 3], 150, 40, 0xE14747, 0xE14747, 1, false)
       else
-        ui.addTextArea(index, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. index .. "'>Join", nil,
+        clubhouse.joinArea(index, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. index .. "'>Join", nil,
           x[index], y[index], 150, 40, 0xE14747, 0xE14747, 1, false)
       end
     elseif string.sub(c, 1, 12) == "joinTeamBlue" and playerInGame[name] == false and playersBlue[teamBlueIndex(tonumber(string.sub(c, 13)))].name == '' then
@@ -4193,7 +4388,7 @@ function eventTextAreaCallback(id, name, c)
       playersBlue[index].name = name
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index + 4],
+        clubhouse.joinArea(threeTeamsMode.id[index + 4],
           "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" .. (index) .. "'>" .. name .. "", nil,
           threeTeamsMode.x[index + 4], threeTeamsMode.y[index + 4], 150, 40, 0x0B3356, 0x0B3356, 1, false)
 
@@ -4201,11 +4396,11 @@ function eventTextAreaCallback(id, name, c)
       end
 
       if index > 3 then
-        ui.addTextArea(index + 7,
+        clubhouse.joinArea(index + 7,
           "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" .. (index + 3) .. "'>" .. name .. "", nil,
           x[index + 6], y[index + 6], 150, 40, 0x0B3356, 0x0B3356, 1, false)
       else
-        ui.addTextArea(index + 3,
+        clubhouse.joinArea(index + 3,
           "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" .. (index + 3) .. "'>" .. name .. "", nil,
           x[index + 3], y[index + 3], 150, 40, 0x0B3356, 0x0B3356, 1, false)
       end
@@ -4220,7 +4415,7 @@ function eventTextAreaCallback(id, name, c)
       playersBlue[index].name = ''
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index + 4],
+        clubhouse.joinArea(threeTeamsMode.id[index + 4],
           "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (index) .. "'>Join", nil,
           threeTeamsMode.x[index + 4], threeTeamsMode.y[index + 4], 150, 40, 0x184F81, 0x184F81, 1, false)
 
@@ -4228,11 +4423,11 @@ function eventTextAreaCallback(id, name, c)
       end
 
       if index > 3 then
-        ui.addTextArea(index + 7,
+        clubhouse.joinArea(index + 7,
           "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (index + 3) .. "'>Join", nil, x
           [index + 6], y[index + 6], 150, 40, 0x184F81, 0x184F81, 1, false)
       else
-        ui.addTextArea(index + 3,
+        clubhouse.joinArea(index + 3,
           "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (index + 3) .. "'>Join", nil, x
           [index + 3], y[index + 3], 150, 40, 0x184F81, 0x184F81, 1, false)
       end
@@ -4246,7 +4441,7 @@ function eventTextAreaCallback(id, name, c)
       playerInGame[name] = true
       playersYellow[index].name = name
 
-      ui.addTextArea(index + 7,
+      clubhouse.joinArea(index + 7,
         "<p align='center'><font size='14px'><a href='event:leaveTeamYellow" .. index .. "'>" .. name .. "", nil,
         x[index + 6], y[index + 6], 150, 40, 0xB57200, 0xB57200, 1, false)
     elseif string.sub(c, 1, 15) == "leaveTeamYellow" and playersYellow[tonumber(string.sub(c, 16))].name == name then
@@ -4259,7 +4454,7 @@ function eventTextAreaCallback(id, name, c)
       playerInGame[name] = false
       playersYellow[index].name = ''
 
-      ui.addTextArea(index + 7, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. index .. "'>Join",
+      clubhouse.joinArea(index + 7, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. index .. "'>Join",
         nil, x[index + 6], y[index + 6], 150, 40, 0xF59E0B, 0xF59E0B, 1, false)
     elseif string.sub(c, 1, 13) == "joinTeamGreen" and playerInGame[name] == false and playersGreen[tonumber(string.sub(c, 14))].name == '' then
       local isPlayerBanned = messagePlayerIsBanned(name)
@@ -4272,14 +4467,14 @@ function eventTextAreaCallback(id, name, c)
       playersGreen[index].name = name
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index + 8],
+        clubhouse.joinArea(threeTeamsMode.id[index + 8],
           "<p align='center'><font size='14px'><a href='event:leaveTeamGreen" .. index .. "'>" .. name .. "", nil,
           threeTeamsMode.x[index + 8], threeTeamsMode.y[index + 8], 150, 40, 0x0C6346, 0x0C6346, 1, false)
 
         return
       end
 
-      ui.addTextArea(index + 10,
+      clubhouse.joinArea(index + 10,
         "<p align='center'><font size='14px'><a href='event:leaveTeamGreen" .. index .. "'>" .. name .. "", nil,
         x[index + 9], y[index + 9], 150, 40, 0x0C6346, 0x0C6346, 1, false)
     elseif string.sub(c, 1, 14) == "leaveTeamGreen" and playersGreen[tonumber(string.sub(c, 15))].name == name then
@@ -4293,26 +4488,29 @@ function eventTextAreaCallback(id, name, c)
       playersGreen[index].name = ''
 
       if gameStats.threeTeamsMode then
-        ui.addTextArea(threeTeamsMode.id[index + 8],
+        clubhouse.joinArea(threeTeamsMode.id[index + 8],
           "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. index .. "'>Join", nil,
           threeTeamsMode.x[index + 8], threeTeamsMode.y[index + 8], 150, 40, 0x109267, 0x109267, 1, false)
 
         return
       end
 
-      ui.addTextArea(index + 10, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. index .. "'>Join",
+      clubhouse.joinArea(index + 10, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. index .. "'>Join",
         nil, x[index + 9], y[index + 9], 150, 40, 0x109267, 0x109267, 1, false)
     end
   end
 
   if c == "menuOpen" then
-    ui.addWindow(23,
-      "<p align='center'><font size='13px'><a href='event:menuClose'>Menu</a>" .. playerLanguage[name].tr.menuOpenText,
-      name, 5, 15, 200, 120, 0.2, false, false, _)
+    if panelOpenCooldown(name, c) then return end
+    if profileState[name] then removeUITrophies(name) end
+    closeRankingUI(name)
+    clubhouse.menu(name)
   elseif c == "menuClose" then
-    ui.addWindow(23, "<p align='center'><font size='13px'><a href='event:menuOpen'>Menu", name, 5, 15, 100, 30, 0.2,
-      false, false, _)
+    clubhouse.clear(name,"menu")
+    clubhouse.launcher(name,23)
+    clubhouse.restoreLobbyControls(name)
   elseif c == "howToPlay" then
+    if panelOpenCooldown(name, c) then return end
     removeUITrophies(name)
     openRank[name] = false
     closeRankingUI(name)
@@ -4328,12 +4526,13 @@ function eventTextAreaCallback(id, name, c)
     windowForHelp(name, pagesList[name].helpPage, playerLanguage[name].tr.nextMessage,
       playerLanguage[name].tr.previousMessage)
   elseif c == "credits" then
+    if panelOpenCooldown(name, c) then return end
     removeUITrophies(name)
     openRank[name] = false
     closeRankingUI(name)
-    ui.addWindow(24, "" .. playerLanguage[name].tr.creditsTitle .. "" .. playerLanguage[name].tr.creditsText .. "", name,
-      125, 60, 650, 300, 1, false, true, playerLanguage[name].tr.closeUIText)
+    clubhouse.document(name,"credits")
   elseif c == "realmode" then
+    if panelOpenCooldown(name, c) then return end
     removeUITrophies(name)
     openRank[name] = false
     closeRankingUI(name)
@@ -4341,17 +4540,6 @@ function eventTextAreaCallback(id, name, c)
       playerLanguage[name].tr.closeUIText)
   elseif c == "closeWindow" then
     closeAllWindows(name)
-  elseif c == "getAdmin" then
-    if USER_PERMISSIONS[name] < 2 then
-      -- Failsafe so a permanent admin
-      -- doesn't click the button and decrease
-      -- the permissions of itself.
-      -- Yes, I know someone will do it.
-      -- @Vit0rg
-      USER_PERMISSIONS[name] = 2
-    end
-    messageLog("<j>" .. name .. " was faster to click and is now an admin!<n>")
-    closeWindow(20, nil)
   elseif c == "roomadmin" then
     tfm.exec.chatMessage("<rose>/room *#volley0" .. name .. "<n>", name)
   elseif string.sub(c, 1, 4) == "sync" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 2 then
@@ -4359,8 +4547,8 @@ function eventTextAreaCallback(id, name, c)
 
     print(playerLeft[name])
 
-    if playerLeft[playerSync] then
-      tfm.exec.chatMessage("<bv>Player not found, choose another player<n>", name)
+    if not tfm.get.room.playerList[playerSync] or playerSync:find("*",1,true) then
+      tfm.exec.chatMessage("<bv>" .. clubhouse.escape(clubhouse.text(name,"sync.missing")) .. "<n>", name)
       windowUISync({ name })
     else
       closeWindow(24, name)
@@ -4369,24 +4557,19 @@ function eventTextAreaCallback(id, name, c)
     end
   elseif c == "openMode" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
     settingsMode[name] = true
-    local modes = getActionsModes()
-    local str = ''
-    for i = 1, #modes do
-      str = "" .. str .. "" .. modes[i] .. "<br>"
-    end
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:closeMode'>Select a mode</a><br><br>" .. str ..
-      "", name, 665, 100, 100, 110, 1, false, false)
+    clubhouse.settings(name)
   elseif c:sub(1, 7) == "setMode" then
     local modes = getModesText()
     local index = tonumber(c:sub(8))
 
+    if not index or not modes[index] then return end
+    settingsMode[name] = false
     globalSettings.mode = modes[index]
     messageLog("<bv>The room has been set to " .. modes[index] .. ", selected by the admin " .. name .. "<n>")
     updateSettingsUI()
   elseif c == "closeMode" then
     settingsMode[name] = false
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMode'>Select a mode</a>", name, 665, 100,
-      100, 30, 1, false, false)
+    clubhouse.settings(name)
   elseif c == "twoballs" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
     if globalSettings.twoBalls then
       globalSettings.twoBalls = false
@@ -4422,115 +4605,75 @@ function eventTextAreaCallback(id, name, c)
     updateSettingsUI()
   elseif c == "openMapType" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
     settingsMode[name] = true
-    local modes = getMapTypesActions()
-    local str = ''
-    for i = 1, #modes do
-      str = "" .. str .. "" .. modes[i] .. "<br>"
-    end
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:closeMapType'>Select map</a><br><br>" .. str ..
-      "", name, 665, 100, 100, 100, 1, false, false)
+    clubhouse.settings(name)
   elseif c:sub(1, 10) == "setMapType" and not gameStats.teamsMode and not gameStats.twoTeamsMode and not gameStats.realMode then
     local modes = getMapTypesText()
     local index = tonumber(c:sub(11))
 
+    if not index or not modes[index] then return end
+    settingsMode[name] = false
     globalSettings.mapType = string.lower(modes[index])
     messageLog("<bv>The map size in normal mode was set by " .. modes[index] .. " by the admin " .. name .. "<n>")
     updateSettingsUI()
   elseif c == "closeMapType" then
     settingsMode[name] = false
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMapType'>Select map</a>", name, 665, 100,
-      100, 30, 1, false, false)
+    clubhouse.settings(name)
   elseif string.sub(c, 1, 12) == 'nextSettings' then
     local page = tonumber(string.sub(c, 13))
+    if page ~= 1 and page ~= 2 then return end
+    settingsMode[name] = false
     pagePlayerSettings[name] = page
 
     updateSettingsUI(name)
   elseif string.sub(c, 1, 12) == 'prevSettings' then
     local page = tonumber(string.sub(c, 13))
+    if page ~= 1 and page ~= 2 then return end
+    settingsMode[name] = false
     pagePlayerSettings[name] = page
 
     updateSettingsUI(name)
   elseif c == "ranking" then
-    removeUITrophies(name)
-    openRank[name] = true
-    ui.addWindow(24, "<p align='center'><font size='16px'>", name, 125, 60, 650, 300, 1, false, true,
-      playerLanguage[name].tr.closeUIText)
-    ui.addTextArea(9999543, "<p align='center'>Room Ranking", name, 17, 168, 100, 20, 0x142b2e, 0x8a583c, 1, true)
-    ui.addTextArea(9999544, "<p align='center'><n2>Global Ranking<n>", name, 17, 268, 100, 18, 0x142b2e, 0x8a583c, 1,
-      true)
-    showMode(playerRankingMode[name], name)
-  elseif c == "Normal mode" then
-    playerRankingMode[name] = "Normal mode"
-
-    showMode(playerRankingMode[name], name)
-  elseif c == "4 teams mode" then
-    playerRankingMode[name] = "4 teams mode"
-
-    showMode(playerRankingMode[name], name)
-  elseif c == "3 teams mode" then
-    playerRankingMode[name] = "3 teams mode"
-
-    showMode(playerRankingMode[name], name)
-  elseif c == "2 teams mode" then
-    playerRankingMode[name] = "2 teams mode"
-
-    showMode(playerRankingMode[name], name)
-  elseif c == "Real mode" then
-    playerRankingMode[name] = "Real mode"
-
-    showMode(playerRankingMode[name], name)
-  elseif string.sub(c, 1, 8) == "prevRank" then
-    local index = tonumber(string.sub(c, 9))
-
-    if playerRankingMode[name] == "Normal mode" then
-      pageNormalMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "4 teams mode" then
-      pageFourTeamsMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "2 teams mode" then
-      pageTwoTeamsMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "Real mode" then
-      pageRealMode[name] = index
-      showMode(playerRankingMode[name], name)
-    end
-  elseif string.sub(c, 1, 8) == "nextRank" then
-    local index = tonumber(string.sub(c, 9))
-
-    if playerRankingMode[name] == "Normal mode" then
-      pageNormalMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "4 teams mode" then
-      pageFourTeamsMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "2 teams mode" then
-      pageTwoTeamsMode[name] = index
-      showMode(playerRankingMode[name], name)
-    elseif playerRankingMode[name] == "Real mode" then
-      pageRealMode[name] = index
-      showMode(playerRankingMode[name], name)
-    end
+    openRankingUI(name)
   elseif string.sub(c, 1, 7) == "trophie" then
     local index = tonumber(string.sub(c, 8))
-
-    tfm.exec.chatMessage("<ce>" .. playerLanguage[name].tr.msgsTrophies[index] .. "<n>", name)
-    print("<ce>" .. playerLanguage[name].tr.msgsTrophies[index] .. "<n>")
-
-    if playerAchievements[name][index].quantity >= 1 then
-      removePlayerTrophy(name)
-      closeAllWindows(name)
-      playerTrophyImage[name] = tfm.exec.addImage(playerAchievements[name][index].image, "$" .. name, -20, -105, nil)
-      tfm.exec.playEmote(name, 0)
-      removePlayerTrophyImage(name)
-    end
+    showProfileTrophy(name, index)
   elseif c == "selectMap" then
+    if panelOpenCooldown(name, c) then return end
     closeAllWindows(name)
-    ui.addWindow(24, "<p align='center'><font size='16px'>" .. playerLanguage[name].tr.mapSelect .. "", name, 125, 60,
-      650, 300, 1, false, true, playerLanguage[name].tr.closeUIText)
     selectMapOpen[name] = true
+    selectBallOpen[name] = false
     selectMapPage[name] = 1
     selectMapUI(name)
+  elseif c == "selectBall" then
+    if panelOpenCooldown(name, c) then return end
+    closeAllWindows(name)
+    selectBallOpen[name] = true
+    selectMapOpen[name] = false
+    local category=clubhouse.ballCategory(name)
+    selectBallPage[name] = category.pages[category.selected] or 1
+    selectBallUI(name)
+  elseif string.sub(c, 1, 14) == "nextSelectBall" or string.sub(c, 1, 14) == "prevSelectBall" then
+    local index = tonumber(string.sub(c, 15))
+    selectBallPage[name] = index
+    selectBallUI(name)
+  elseif string.sub(c, 1, 7) == "setball" and customMapCommand[name] and not gameStats.realMode and mode == "startGame" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
+    local index = tonumber(string.sub(c, 8))
+
+    if index and balls[index] then
+      clubhouse.selectionCooldown(name)
+
+      gameStats.customBall = true
+      gameStats.customBallId = index
+
+      tfm.exec.chatMessage(" <bv>Ball: " .. balls[index].name ..
+        " selected by " .. name .. " <n> ", nil)
+
+      for name1, data in pairs(tfm.get.room.playerList) do
+        if selectBallOpen[name1] then
+          selectBallUI(name1)
+        end
+      end
+    end
   elseif string.sub(c, 1, 13) == "nextSelectMap" or string.sub(c, 1, 13) == "prevSelectMap" then
     local index = tonumber(string.sub(c, 14))
     selectMapPage[name] = index
@@ -4541,6 +4684,7 @@ function eventTextAreaCallback(id, name, c)
     local index = tonumber(string.sub(c, 8))
     local maps = configSelectMap()
 
+    if not index or not maps[index] then return end
     if mapsVotes[index] == nil then
       mapsVotes[index] = 0
     end
@@ -4591,14 +4735,9 @@ function eventTextAreaCallback(id, name, c)
   elseif string.sub(c, 1, 6) == "setmap" and customMapCommand[name] and not gameStats.realMode and mode == "startGame" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
     local index = tonumber(string.sub(c, 7))
     local maps = configSelectMap()
+    if not index or not maps[index] then return end
 
-    customMapCommand[name] = false
-
-    customMapCommandDelay = addTimer(function(i)
-      if i == 1 then
-        customMapCommand[name] = true
-      end
-    end, 2000, 1, "customMapCommandDelay")
+    clubhouse.selectionCooldown(name)
 
     gameStats.isCustomMap = true
     gameStats.customMapIndex = index
@@ -4617,8 +4756,10 @@ function eventTextAreaCallback(id, name, c)
       end
     end
   elseif c == "settings" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 1 then
+    if panelOpenCooldown(name, c) then return end
     closeRankingUI(name)
     removeUITrophies(name)
+    closeAllWindows(name)
     settings[name] = true
 
     updateSettingsUI(name)
@@ -4720,39 +4861,6 @@ function afkSystem()
       end
     end
   end
-end
-
-
-
---[[ src/functions/game/checkRoomAdmins.lua ]]--
-
-function spawnGetAdminButton()
-  -- ui.addWindow(20, "<p align='center'><font size='13px'><a href='event:getAdmin'>Get Admin", name, 600, 370, 120, 30, 1, false, false, _)
-  local id = 20
-  local text = "<p align='center'><font size='13px'><a href='event:getAdmin'>Get Admin"
-  local player = name
-
-  local x = 670
-  local y = 370
-  local width = 120
-  local height = 30
-  local alpha = 1
-
-  id = tostring(id)
-  ui.addTextArea(id .. "0", "", player, x + 1, y + 1, width - 2, height - 2, 0x8a583c, 0x8a583c, alpha, true)
-  ui.addTextArea(id .. "00", "", player, x + 3, y + 3, width - 6, height - 6, 0x2b1f19, 0x2b1f19, alpha, true)
-  ui.addTextArea(id .. "000", "", player, x + 4, y + 4, width - 8, height - 8, 0xc191c, 0xc191c, alpha, true)
-  ui.addTextArea(id .. "0000", "", player, x + 5, y + 5, width - 10, height - 10, 0x2d5a61, 0x2d5a61, alpha, true)
-  ui.addTextArea(id .. "00000", text, player, x + 5, y + 6, width - 10, height - 12, 0x142b2e, 0x142b2e, alpha, true)
-end
-
-function checkRoomkAdmins()
-  for name, data in pairs(tfm.get.room.playerList) do
-    if USER_PERMISSIONS[data.playerName] and USER_PERMISSIONS[data.playerName] > 1 then
-      return true
-    end
-  end
-  return false
 end
 
 
@@ -7394,6 +7502,54 @@ end
 
 
 
+--[[ src/functions/game/roomCreator.lua ]]--
+
+local function canBecomeRoomCreator(name)
+  local data = tfm.get.room.playerList[name]
+  return data ~= nil and not name:find("*", 1, true) and not playerBan[name]
+    and (timestamp == 0 or (data.registrationDate or 0) <= timestamp)
+end
+
+function assignRoomCreator(name)
+  if roomCreator.name or roomCreator.selectionClosed or not canBecomeRoomCreator(name) then
+    return
+  end
+
+  -- Remember the first arrival while the initial map loads staff and bans.
+  if firstRun then
+    roomCreator.pendingName = roomCreator.pendingName or name
+    return
+  end
+
+  roomCreator.name = name
+  USER_PERMISSIONS[name] = math.max(USER_PERMISSIONS[name] or 1, 2)
+  tfm.exec.chatMessage("<vp>" .. name .. " is the Room Creator.<n>", nil)
+  if mode == "startGame" then
+    ui.addWindow(31, "<p align='center'><font size='13px'><a href='event:settings'>Room settings", name,
+      180, 370, 150, 30, 1, false, false)
+  end
+end
+
+function initializeRoomCreator()
+  local candidate
+  for name in pairs(tfm.get.room.playerList) do
+    if canBecomeRoomCreator(name) then
+      if candidate then
+        -- A script loaded into an occupied room has no arrival history.
+        -- Do not choose an arbitrary owner from an unordered player list.
+        roomCreator.selectionClosed = true
+        return
+      end
+      candidate = name
+    end
+  end
+  if candidate then
+    assignRoomCreator(candidate)
+  end
+end
+
+
+
 --[[ src/functions/game/selectMap.lua ]]--
 
 function selectMap()
@@ -7401,12 +7557,12 @@ function selectMap()
     [1] = customMaps[6][1],
     [2] = customMaps[6][2],
     [3] =
-    '<C><P L="1800" F="0" G="0,4" MEDATA="13,1;;;;-0;0:::1-"/><Z><S><S T="7" X="900" Y="400" L="1800" H="100" P="0,0,0.1,0.2,0,0,0,0" c="3" N=""/><S T="9" X="600" Y="430" L="1200" H="10" P="0,0,0,0,0,0,0,0"/><S T="1" X="901" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0"/><S T="12" X="400" Y="455" L="800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="6a7495"/><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="12" X="1810" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="13" X="300" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="13" X="1500" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="12" X="250" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="1" X="900" Y="-5" L="1800" H="10" P="0,0,0,0.2,0,0,0,0" c="3"/><S T="12" X="900" Y="95" L="1800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="305" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1495" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="225" L="1800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="240" L="10" H="40" P="0,0,0,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="791" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="900" Y="460" L="2600" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1550" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="12" X="900" Y="-800" L="1840" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="900" Y="1190" L="1840" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/></S><D><P X="1499" Y="365" T="10" P="1,0"/><P X="299" Y="365" T="10" P="1,0"/><DS X="365" Y="-141"/></D><O/><L/></Z></C>'
+    '<C><P L="1800" F="0" G="0,4" MEDATA="13,1;;;;-0;0:::1-"/><Z><S><S T="7" X="900" Y="400" L="1800" H="100" P="0,0,0.1,0.2,0,0,0,0" c="3" N=""/><S T="9" X="600" Y="430" L="1200" H="10" P="0,0,0,0,0,0,0,0"/><S T="1" X="901" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0"/><S T="12" X="400" Y="455" L="800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="6a7495"/><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="12" X="1810" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="13" X="300" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="13" X="1500" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="12" X="250" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="1" X="900" Y="-5" L="1800" H="10" P="0,0,0,0.2,0,0,0,0" c="3"/><S T="12" X="900" Y="95" L="1800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="305" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1495" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="225" L="1800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="240" L="10" H="40" P="0,0,0,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="900" Y="791" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" m=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="900" Y="460" L="2600" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1550" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="12" X="900" Y="-800" L="1840" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="900" Y="1190" L="1840" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/></S><D><P X="1499" Y="365" T="10" P="1,0"/><P X="299" Y="365" T="10" P="1,0"/><DS X="365" Y="-141"/></D><O/><L/></Z></C>'
   }
 
   if gameStats.realMode then
     tfm.exec.newGame(
-      '<C><P L="2600" F="0" G="0,4" MEDATA=";0,1;;;-0;0:::1-"/><Z><S><S T="7" X="1300" Y="400" L="2600" H="100" P="0,0,0.1,0.2,0,0,0,0" c="3" N=""/><S T="9" X="600" Y="430" L="1200" H="10" P="0,0,0,0,0,0,0,0"/><S T="1" X="1300" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0"/><S T="12" X="400" Y="455" L="800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="6a7495"/><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="12" X="2610" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="13" X="700" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="13" X="1900" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="1" X="1300" Y="-5" L="2600" H="10" P="0,0,0,0.2,0,0,0,0" c="3"/><S T="12" X="1300" Y="95" L="2600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="305" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="2295" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1200" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="12" X="1300" Y="225" L="2600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1300" Y="240" L="10" H="40" P="0,0,0,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1300" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" N="" m=""/><S T="12" X="600" Y="770" L="10" H="840" P="0,0,0.3,0.2,0,0,0,0" o="FFFFFF" N=""/><S T="12" X="2000" Y="770" L="10" H="840" P="0,0,0.3,0.2,0,0,0,0" o="FFFFFF" N=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="1300" Y="460" L="3400" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1400" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4"/><S T="12" X="1300" Y="-800" L="2640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="1300" Y="1190" L="2640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="600" Y="355" L="10" H="10" P="0,0,20,0.2,45,0,0,0" o="FFFFFF" c="2"/><S T="12" X="2000" Y="355" L="10" H="10" P="0,0,20,0.2,45,0,0,0" o="FFFFFF" c="2"/></S><D><P X="1900" Y="365" T="10" P="1,0"/><P X="700" Y="365" T="10" P="1,0"/><DS X="365" Y="-141"/></D><O/><L/></Z></C>')
+      '<C><P L="2600" F="0" G="0,4" MEDATA=";0,1;;;-0;0:::1-"/><Z><S><S T="7" X="1300" Y="400" L="2600" H="100" P="0,0,0.1,0.2,0,0,0,0" c="3" N=""/><S T="9" X="600" Y="430" L="1200" H="10" P="0,0,0,0,0,0,0,0"/><S T="1" X="1300" Y="350" L="10" H="200" P="0,0,0,0.2,0,0,0,0"/><S T="12" X="400" Y="455" L="800" H="10" P="0,0,0.3,0.2,0,0,0,0" o="6a7495"/><S T="12" X="-10" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="12" X="2610" Y="200" L="20" H="2000" P="0,0,0.2,0,0,0,0,0" o="FF0000" m=""/><S T="13" X="700" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="13" X="1900" Y="359" L="10" P="0,0,0,0,0,0,0,0" o="324650" c="4"/><S T="1" X="1300" Y="-5" L="2600" H="10" P="0,0,0,0.2,0,0,0,0" c="3"/><S T="12" X="1300" Y="95" L="2600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="305" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="2295" Y="48" L="10" H="100" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1200" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="12" X="1300" Y="225" L="2600" H="10" P="0,0,0.3,0.2,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1300" Y="240" L="10" H="40" P="0,0,0,0,0,0,0,0" o="FFF200" c="3" m=""/><S T="12" X="1300" Y="790" L="800" H="10" P="0,0,0.3,0.2,90,0,0,0" o="FF0000" N="" m=""/><S T="12" X="600" Y="770" L="10" H="840" P="0,0,0.3,0.2,0,0,0,0" o="FFFFFF" N=""/><S T="12" X="2000" Y="770" L="10" H="840" P="0,0,0.3,0.2,0,0,0,0" o="FFFFFF" N=""/><S T="12" X="316" Y="-129" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="407" Y="-133" L="20" H="200" P="0,0,0.2,0.2,0,0,0,0" o="6a7495" c="3"/><S T="12" X="363" Y="-92" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="360" Y="-206" L="20" H="100" P="0,0,0.2,0.2,90,0,0,0" o="6a7495" c="3"/><S T="12" X="1300" Y="460" L="3400" H="120" P="0,0,0.3,0.2,0,0,0,0" o="6a7495" c="4" N=""/><S T="12" X="1400" Y="45" L="100" H="105" P="0,0,0.3,0.2,0,0,0,0" o="324650" c="4" m=""/><S T="12" X="1300" Y="-800" L="2640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="1300" Y="1190" L="2640" H="20" P="0,0,0,0.2,0,0,0,0" o="FF0000" m=""/><S T="12" X="600" Y="355" L="10" H="10" P="0,0,20,0.2,45,0,0,0" o="FFFFFF" c="2"/><S T="12" X="2000" Y="355" L="10" H="10" P="0,0,20,0.2,45,0,0,0" o="FFFFFF" c="2"/></S><D><P X="1900" Y="365" T="10" P="1,0"/><P X="700" Y="365" T="10" P="1,0"/><DS X="365" Y="-141"/></D><O/><L/></Z></C>')
     return
   end
 
@@ -7975,9 +8131,7 @@ function spawnBall(x, index, y)
     if gameStats.customBall then
       ball_id = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, ballSpawnX, ballSpawnY, 0, 0, -5, true)
 
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id)
 
       ballOnGame = true
       updateTwoBallOnGame()
@@ -7998,9 +8152,7 @@ function spawnBall(x, index, y)
     if gameStats.customBall then
       ball_id2 = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, ballSpawnX, ballSpawnY, 0, 0, -5, true)
 
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id2, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id2)
       ballOnGame2 = true
       updateTwoBallOnGame()
       return
@@ -8020,9 +8172,7 @@ function spawnBall(x, index, y)
     if gameStats.customBall then
       ball_id3 = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, ballSpawnX, ballSpawnY, 0, 0, -5, true)
 
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id3, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id3)
       ballOnGame3 = true
       updateTwoBallOnGame()
       return
@@ -8053,18 +8203,14 @@ function spawnBallConfig(spawnBalls, x)
   ball_id = tfm.exec.addShamanObject(customBallId, ballPlaces[1].x, ballPlaces[1].y, 0, 0, -5, true)
 
   if gameStats.customBall then
-    if balls[gameStats.customBallId].isImage then
-      tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-    end
+    addBallSkin(ball_id)
   end
 
   if gameStats.twoBalls or gameStats.threeBalls then
     ball_id2 = tfm.exec.addShamanObject(customBallId, ballPlaces[2].x, ballPlaces[2].y, 0, 0, -5, true)
 
     if gameStats.customBall then
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id2, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id2)
     end
     ballOnGame2 = true
   end
@@ -8073,9 +8219,7 @@ function spawnBallConfig(spawnBalls, x)
     ball_id3 = tfm.exec.addShamanObject(customBallId, ballPlaces[3].x, ballPlaces[3].y, 0, 0, -5, true)
 
     if gameStats.customBall then
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id3, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id3)
     end
     ballOnGame3 = true
   end
@@ -8099,9 +8243,7 @@ function spawnBallRealMode(team)
 
     if gameStats.customBall then
       ball_id = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, 700, 50, 0, 0, -5, true)
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id)
     else
       ball_id = tfm.exec.addShamanObject(6, 700, 50, 0, 0, -5, true)
     end
@@ -8118,9 +8260,7 @@ function spawnBallRealMode(team)
     gameStats.blueServe = true
     if gameStats.customBall then
       ball_id = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, 1900, 50, 0, 0, -5, true)
-      if balls[gameStats.customBallId].isImage then
-        tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-      end
+      addBallSkin(ball_id)
     else
       ball_id = tfm.exec.addShamanObject(6, 1900, 50, 0, 0, -5, true)
     end
@@ -8196,9 +8336,7 @@ function spawnInitialBall()
         if i == 1 then
           if gameStats.customBall then
             ball_id = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, 700, 50, 0, 0, -5, true)
-            if balls[gameStats.customBallId].isImage then
-              tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-            end
+            addBallSkin(ball_id)
           else
             ball_id = tfm.exec.addShamanObject(6, 700, 50, 0, 0, -5, true)
           end
@@ -8211,9 +8349,7 @@ function spawnInitialBall()
         if i == 1 then
           if gameStats.customBall then
             ball_id = tfm.exec.addShamanObject(balls[gameStats.customBallId].id, 1900, 50, 0, 0, -5, true)
-            if balls[gameStats.customBallId].isImage then
-              tfm.exec.addImage(balls[gameStats.customBallId].image, "#" .. ball_id, -15, -15, nil, 1, 1, _, 10)
-            end
+            addBallSkin(ball_id)
           else
             ball_id = tfm.exec.addShamanObject(6, 1900, 50, 0, 0, -5, true)
           end
@@ -10952,151 +11088,137 @@ end
 
 --[[ src/functions/ranking/showMode.lua ]]--
 
+local rankingModes = { "Normal mode", "2 teams mode", "3 teams mode", "4 teams mode", "Real mode" }
+
+local function rankingArea(id, text, name, x, y, width, height, background, border)
+  clubhouse.area(name, "ranking", id, text, x, y, width, height, background, true,
+    border, background and not clubhouse.images[clubhouse.interiors.ranking] and 1 or 0)
+end
+
+local function rankingText(text, color, size)
+  return "<font size='" .. (size or 11) .. "' color='" .. (color or "#F2E5CD") .. "'>" .. text .. "</font>"
+end
+
+local function rankingSetPage(name, index, page)
+  local pages = { pageNormalMode, pageTwoTeamsMode, pageThreeTeamsMode, pageFourTeamsMode, pageRealMode }
+  pages[index][name] = page
+end
+
 function showMode(mode, name)
-  removeUITrophies(name)
-  if mode ~= "4 teams mode" then
-    ui.removeTextArea(9999564, name)
-    ui.removeTextArea(9999565, name)
-  end
-
+  local state = rankingState[name]
+  if not state or not openRank[name] then return end
+  local selected
+  for i, value in ipairs(rankingModes) do if value == mode then selected = i; break end end
+  if not selected then return end
+  local updaters = { updateRankingNormalMode, updateRankingTwoTeamsMode, updateRankingThreeTeamsMode, updateRankingFourTeamsMode, updateRankingRealMode }
+  updaters[selected]()
   local rank = rankMode(mode)
-  local page = rankPageMode(mode, name)
+  local pages = math.max(1, math.ceil(#rank / 8))
+  local page = math.max(1, math.min(pages, rankPageMode(mode, name) or 1))
+  rankingSetPage(name, selected, page)
+  playerRankingMode[name] = mode
+  state.mode, state.page, state.pages, state.targets = selected, page, pages, {}
+  local language = playerLanguage[name].tr
+  local text = language.ranking or lang.en.ranking
+  local profile = getProfileText(name)
+  local ownPosition
+  for position, player in ipairs(rank) do if player.name == name then ownPosition = position; break end end
+  state.ownPosition = ownPosition
 
-  local y = 137
-  local colorBackground = 0x2d5a61
-  local indexPositions = positionsString(page)
-  local namesRank = ""
-  local matchesRank = ""
-  local winsRank = ""
-  local winRatioRank = ""
-  local winsRed = ""
-  local winsBlue = ""
-  local winsYellow = ""
-  local winsGreen = ""
+  clubhouse.panel(name, "ranking")
+  clubhouse.closeLabel(name, "ranking", "rankingClose")
+  rankingArea(8806, rankingText(profile.session, "#ADAB94", 9), name, 50, 61, 650, 15)
+  for i, label in ipairs(profile.modes) do
+    if i == selected then label = "<b>" .. label .. "</b>" end
+    rankingArea(8810 + i - 1, "<p align='center'>" .. rankingText("<a href='event:rankingMode" .. i .. "'>" .. label .. "</a>", i == selected and "#F2E5CD" or "#ADAB94"),
+      name, 50 + (i - 1) * 142, 87, 131, 22, i == selected and 0x29352A or 0x102323, i == selected and 0xB58A46 or 0x4C4834)
+  end
+  rankingArea(8815, rankingText(text.you .. "  " .. (ownPosition and ("#" .. ownPosition) or profile.unranked), "#DEC18A"), name, 50, 117, 380, 21)
+  rankingArea(8816, "<p align='right'>" .. rankingText(string.format(text.players, #rank), "#ADAB94", 10), name, 433, 117, 317, 21)
 
-  for i = 9999554, 9999563 do
-    local index = (i - 9999553) + (10 * (page - 1))
-
-    if rank[index] ~= nil then
-      local winRatioString = tostring(rank[index].winRatio)
-
-      ui.addTextArea(i, "", name, 135, y, 630, 6, colorBackground, colorBackground, 1, true)
-
-      if page == 1 and index == 1 then
-        namesRank = "" ..
-            namesRank ..
-            "<br>" ..
-            indexPositions[(i - 9999553)] ..
-            " <cs>" ..
-            string.sub(rank[index].name, 1, #rank[index].name - 5) ..
-            "<n><bl>" .. string.sub(rank[index].name, #rank[index].name - 4) .. "<n>"
-      else
-        namesRank = "" ..
-            namesRank ..
-            "<br>" ..
-            indexPositions[(i - 9999553)] ..
-            " " ..
-            string.sub(rank[index].name, 1, #rank[index].name - 5) ..
-            "<bl>" .. string.sub(rank[index].name, #rank[index].name - 4) .. "<n>"
+  local columns = { 55, 86, 315, 383, 455, 550, 602, 654, 706 }
+  local widths = { 26, 222, 63, 67, 80, 43, 43, 43, 43 }
+  local colors = { "#ADAB94", "#F2E5CD", "#ADAB94", "#F2E5CD", "#ADAB94", "#EF7777", "#75A8FA", "#F5C264", "#69C4A0" }
+  local labels = { "#", text.player, text.matches, profile.wins, text.rate, text.teams[1], text.teams[2], text.teams[3], text.teams[4] }
+  rankingArea(8834, "", name, 48, 142, 704, 20, 0x202D26, 0x665135)
+  for col, label in ipairs(labels) do
+    rankingArea(8820 + col - 1, (col > 2 and "<p align='center'>" or "") .. rankingText(label, colors[col], 10), name, columns[col], 143, widths[col], 20)
+  end
+  for row = 1, 8 do
+    local position = (page - 1) * 8 + row
+    local player = rank[position]
+    if player then
+      state.targets[row] = player.name
+      local y, id = 166 + (row - 1) * 21, 8840 + (row - 1) * 10
+      local own = player.name == name
+      rankingArea(id, "", name, 48, y, 704, 19, own and 0x2B3528 or (row % 2 == 1 and 0x142825 or 0x0D2021), own and 0xA37A3D or 0x263B32)
+      local escaped = clubhouse.shorten(player.name, 25):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+      local values = { position, "<a href='event:rankingPlayer" .. row .. "'>" .. escaped .. "</a>", player.matches, player.wins,
+        player.matches > 0 and (math.floor(player.wins * 100 / player.matches + 0.5) .. "%") or "—",
+        player.winsRed or 0, player.winsBlue or 0,
+        selected == 4 and (player.winsYellow or 0) or "—",
+        (selected == 3 or selected == 4) and (player.winsGreen or 0) or "—" }
+      for col, value in ipairs(values) do
+        local medal = position <= 3 and ({"#F7D99A", "#D6DDD8", "#D3A077"})[position]
+        local color = col == 1 and medal or (own and col == 2 and "#F7D99A" or colors[col])
+        local content = rankingText(value, color, col == 2 and 10 or 11)
+        if own and col == 2 then content = "<b>" .. content .. "</b>" end
+        if col == 1 then content = "<font face='Georgia' size='12' color='" .. color .. "'><b>" .. value .. "</b></font>" end
+        rankingArea(id + col, (col ~= 2 and "<p align='center'>" or "") .. content,
+          name, columns[col] - (col == 1 and 1 or 0), y - (col == 1 and 1 or 0), widths[col], 19, col == 1 and (medal and 0x3A3526 or 0x1B3029) or nil)
       end
-      matchesRank = "" .. matchesRank .. "<br>" .. rank[index].matches .. ""
-      winsRank = "" .. winsRank .. "<br>" .. rank[index].wins .. ""
-      winRatioRank = "" .. winRatioRank .. "<br>" .. string.sub(winRatioString, 1, 4) .. "%"
-      winsRed = "" .. winsRed .. "<br>" .. rank[index].winsRed .. ""
-      winsBlue = "" .. winsBlue .. "<br>" .. rank[index].winsBlue .. ""
-
-      if mode == "4 teams mode" then
-        winsYellow = "" .. winsYellow .. "<br>" .. rank[index].winsYellow .. ""
-        winsGreen = "" .. winsGreen .. "<br>" .. rank[index].winsGreen .. ""
-      elseif mode == "3 teams mode" then
-        winsGreen = "" .. winsGreen .. "<br>" .. rank[index].winsGreen .. ""
-      end
-
-      if colorBackground == 0x2d5a61 then
-        colorBackground = 0x142b2e
-      else
-        colorBackground = 0x2d5a61
-      end
-    else
-      ui.addTextArea(i, "", name, 135, y, 630, 6, colorBackground, colorBackground, 0, true)
     end
-
-    y = y + 16
   end
+  local previousLabel = language.previousMessage:gsub("<[^>]+>", "")
+  local nextLabel = language.nextMessage:gsub("<[^>]+>", "")
+  local previous = page > 1 and ("<a href='event:rankingPage" .. (page - 1) .. "'>‹ " .. previousLabel .. "</a>") or ("‹ " .. previousLabel)
+  local nextPage = page < pages and ("<a href='event:rankingPage" .. (page + 1) .. "'>" .. nextLabel .. " ›</a>") or (nextLabel .. " ›")
+  rankingArea(8830, "<p align='center'>" .. rankingText(previous, page > 1 and "#F2E5CD" or "#777D70"), name, 54, 342, 127, 19, 0x102323, 0x665135)
+  clubhouse.state(name,"ranking").navigation={page=page,pages=pages}
+  local pageLabel=page .. " / " .. pages
+  if pages>2 then pageLabel="<a href='event:choosePage:ranking'>"..pageLabel.."</a>" end
+  rankingArea(8831, "<p align='center'>" .. rankingText(pageLabel, pages>2 and "#DEC18A" or "#ADAB94"), name, 190, 342, 75, 19, 0x102323, 0x665135)
+  rankingArea(8832, "<p align='center'>" .. rankingText(ownPosition and ("<a href='event:rankingMe'>" .. text.findMe .. "</a>") or profile.unranked, ownPosition and "#DEC18A" or "#777D70"), name, 280, 342, 230, 19, 0x102323, ownPosition and 0xA37A3D or 0x665135)
+  rankingArea(8833, "<p align='center'>" .. rankingText(nextPage, page < pages and "#F2E5CD" or "#777D70"), name, 604, 342, 142, 19, 0x102323, 0x665135)
+  clubhouse.endUpdate(name, "ranking")
+end
 
-  local findNextIndexValue = 1 + (10 * (page))
+function openRankingUI(name)
+  if rankKeyTime[name] and os.time() - rankKeyTime[name] < 2000 then return end
+  rankKeyTime[name] = os.time()
+  closeAllWindows(name)
+  openRank[name] = true
+  rankingState[name] = {}
+  showMode(playerRankingMode[name] or "Normal mode", name)
+end
 
-  ui.addTextArea(9999545, "<p align='center'><font size='11px'>" .. playerRankingMode[name] .. "", name, 390, 85, 120, 20,
-    0x161616, 0x161616, 0, true)
-  if mode == "Normal mode" then
-    ui.addTextArea(9999546, "<p align='center'><font size='13px'><n2>«<n>", name, 350, 86, 30, 18, 0x142b2e, 0x8a583c, 1,
-      true)
-    ui.addTextArea(9999547, "<p align='center'><font size='13px'><a href='event:4 teams mode'>»</a>", name, 520, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-  elseif mode == "4 teams mode" then
-    ui.addTextArea(9999546, "<p align='center'><font size='13px'><a href='event:Normal mode'>«</a>", name, 350, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-    ui.addTextArea(9999547, "<p align='center'><font size='13px'><a href='event:3 teams mode'>»</a>", name, 520, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-  elseif mode == "3 teams mode" then
-    ui.addTextArea(9999546, "<p align='center'><font size='13px'><a href='event:4 teams mode'>«</a>", name, 350, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-    ui.addTextArea(9999547, "<p align='center'><font size='13px'><a href='event:2 teams mode'>»</a>", name, 520, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-  elseif mode == "2 teams mode" then
-    ui.addTextArea(9999546, "<p align='center'><font size='13px'><a href='event:3 teams mode'>«</a>", name, 350, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-    ui.addTextArea(9999547, "<p align='center'><font size='13px'><a href='event:Real mode'>»</a>", name, 520, 86, 30, 18,
-      0x142b2e, 0x8a583c, 1, true)
-  elseif mode == "Real mode" then
-    ui.addTextArea(9999546, "<p align='center'><font size='13px'><a href='event:2 teams mode'>«</a>", name, 350, 86, 30,
-      18, 0x142b2e, 0x8a583c, 1, true)
-    ui.addTextArea(9999547, "<p align='center'><font size='13px'><n2>»</n>", name, 520, 86, 30, 18, 0x142b2e, 0x8a583c, 1,
-      true)
-  end
-  ui.addTextArea(9999548, "<textformat leading='3px'><j>Name<n>" .. namesRank .. "", name, 135, 115, 185, 185, 0x161616,
-    0x161616, 0, true)
-  ui.addTextArea(9999549, "<textformat leading='3px'><j>Matches<n>" .. matchesRank .. "", name, 335, 115, 50, 185,
-    0x161616, 0x161616, 0, true)
-  ui.addTextArea(9999550, "<textformat leading='3px'><j>Wins<n>" .. winsRank .. "", name, 400, 115, 50, 185, 0x161616,
-    0x161616, 0, true)
-  ui.addTextArea(9999551, "<textformat leading='3px'><j>Win rate<n>" .. winRatioRank .. "", name, 465, 115, 55, 185,
-    0x161616, 0x161616, 0, true)
-  if mode == "4 teams mode" then
-    ui.addTextArea(9999552, "<textformat leading='3px'><r>WR<n>" .. winsRed .. "", name, 535, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999553, "<textformat leading='3px'><bv>WB<n>" .. winsBlue .. "", name, 597, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999564, "<textformat leading='3px'><j>WY<n>" .. winsYellow .. "", name, 659, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999565, "<textformat leading='3px'><vp>WG<n>" .. winsGreen .. "", name, 721, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-  elseif mode == "3 teams mode" then
-    ui.addTextArea(9999552, "<textformat leading='3px'><r>WR<n>" .. winsRed .. "", name, 597, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999553, "<textformat leading='3px'><bv>WB<n>" .. winsBlue .. "", name, 659, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999565, "<textformat leading='3px'><vp>WG<n>" .. winsGreen .. "", name, 721, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-  else
-    ui.addTextArea(9999552, "<textformat leading='3px'><r>WR<n>" .. winsRed .. "", name, 650, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-    ui.addTextArea(9999553, "<textformat leading='3px'><bv>WB<n>" .. winsBlue .. "", name, 715, 115, 50, 185, 0x161616,
-      0x161616, 0, true)
-  end
-
-  if page == 1 then
-    buttonNextOrPrev(26, name, 135, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.previousMessage .. "</n>")
-  else
-    buttonNextOrPrev(26, name, 135, 300, 200, 30, 1,
-      "<a href='event:prevRank" .. tostring(page - 1) .. "'>" .. playerLanguage[name].tr.previousMessage .. "</a>")
-  end
-
-  if rank[findNextIndexValue] == nil or findNextIndexValue > 30 then
-    buttonNextOrPrev(25, name, 560, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.nextMessage .. "</n>")
-  else
-    buttonNextOrPrev(25, name, 560, 300, 200, 30, 1,
-      "<a href='event:nextRank" .. tostring(page + 1) .. "'>" .. playerLanguage[name].tr.nextMessage .. "</a>")
+function rankingCallback(name, callback)
+  local state = rankingState[name]
+  if not state or not openRank[name] then return end
+  if callback == "rankingClose" then closeRankingUI(name); return end
+  if callback:sub(1, 11) == "rankingMode" then
+    local index = tonumber(callback:sub(12))
+    if index and rankingModes[index] then showMode(rankingModes[index], name) end
+  elseif callback:sub(1, 11) == "rankingPage" then
+    local page = tonumber(callback:sub(12))
+    if page and page % 1 == 0 and page >= 1 and page <= state.pages then
+      rankingSetPage(name, state.mode, page)
+      showMode(rankingModes[state.mode], name)
+    end
+  elseif callback == "rankingMe" then
+    showMode(rankingModes[state.mode], name)
+    if state.ownPosition then
+      rankingSetPage(name, state.mode, math.ceil(state.ownPosition / 8))
+      showMode(rankingModes[state.mode], name)
+    end
+  elseif callback:sub(1, 13) == "rankingPlayer" then
+    local row = tonumber(callback:sub(14))
+    local target = row and state.targets[row]
+    if not target or not playerAchievements[target] then return end
+    if profileKeyTime[name] and os.time() - profileKeyTime[name] < 2000 then return end
+    profileKeyTime[name] = os.time()
+    closeAllWindows(name)
+    profileUI(name, target)
   end
 end
 
@@ -11366,7 +11488,8 @@ function showCrownToAllPlayers()
             if rankCrown[i].name == player then
               for name1, data in pairs(tfm.get.room.playerList) do
                 if showCrownImages[name1] then
-                  tfm.exec.addImage(crowns[j][i], "$" .. player, -20, -135, name1)
+                  -- Keep the lower edge at y=-65 with the 40x28 crown artwork.
+                  tfm.exec.addImage(crowns[j][i], "$" .. player, -20, -93, name1)
                 end
               end
               break
@@ -11396,7 +11519,8 @@ function setCrownToPlayer(playerName)
             if rankCrown[i].name == player then
               for name1, data in pairs(tfm.get.room.playerList) do
                 if showCrownImages[name1] then
-                  tfm.exec.addImage(crowns[j][i], "$" .. player, -20, -135, name1)
+                  -- Keep the lower edge at y=-65 with the 40x28 crown artwork.
+                  tfm.exec.addImage(crowns[j][i], "$" .. player, -20, -93, name1)
                 end
               end
               break
@@ -11812,7 +11936,7 @@ end
 
 --[[ src/functions/utils/setBadgeWinner.lua ]]--
 
-function setBadgeWinner(badge, badgeGrayscale, playersWinner)
+function setBadgeWinner(badge, badgeGrayscale, playersWinner, badgeIndex)
   local playersBadgeWinners = { "Jenji#1475", "Ramasevosaff#0000", "Rex#2654", "Raidensnd#0000", "Mulan#5042",
     "Basker#2338", "Ppoppohaejuseyo#2315", "Djadja#5590", "Lightning#7523", "Nkmk#3180", "Sfjoud#8638", "Raf02#4942",
     "Axeldoton#0000", "Badmice9#0000", "Sonne#6356", "Awitro#7867" }
@@ -11822,8 +11946,7 @@ function setBadgeWinner(badge, badgeGrayscale, playersWinner)
       playerAchievements[playersWinner[i].player] = {}
     end
 
-    local arrayLength = #playerAchievements[playersWinner[i].player]
-    playerAchievements[playersWinner[i].player][arrayLength + 1] = { image = badge, quantity = playersWinner[i].quantity }
+    playerAchievements[playersWinner[i].player][badgeIndex] = { image = badge, quantity = playersWinner[i].quantity }
 
     for j = 1, #playersBadgeWinners do
       if playersWinner[i].player == playersBadgeWinners[j] then
@@ -11839,23 +11962,22 @@ function setBadgeWinner(badge, badgeGrayscale, playersWinner)
       playerAchievements[playersBadgeWinners[i]] = {}
     end
 
-    local arrayLength = #playerAchievements[playersBadgeWinners[i]]
-    playerAchievements[playersBadgeWinners[i]][arrayLength + 1] = { image = badgeGrayscale, quantity = 0 }
+    playerAchievements[playersBadgeWinners[i]][badgeIndex] = { image = badgeGrayscale, quantity = 0 }
   end
 end
 
 setBadgeWinner("img@193d675bca7", "img@193d6763c82",
-  { { player = "Jenji#1475", quantity = 1 }, { player = "Ramasevosaff#0000", quantity = 1 }, { player = "Rex#2654", quantity = 1 }, { player = "Raidensnd#0000", quantity = 1 }, { player = "Mulan#5042", quantity = 1 }, { player = "Basker#2338", quantity = 1 }, { player = "Axeldoton#0000", quantity = 1 }, { player = "Badmice9#0000", quantity = 1 }, { player = "Sonne#6356", quantity = 1 } })
+  { { player = "Jenji#1475", quantity = 1 }, { player = "Ramasevosaff#0000", quantity = 1 }, { player = "Rex#2654", quantity = 1 }, { player = "Raidensnd#0000", quantity = 1 }, { player = "Mulan#5042", quantity = 1 }, { player = "Basker#2338", quantity = 1 }, { player = "Axeldoton#0000", quantity = 1 }, { player = "Badmice9#0000", quantity = 1 }, { player = "Sonne#6356", quantity = 1 } }, 1)
 setBadgeWinner("19636905a3c.png", "19636907e9e.png",
-  { { player = "Mulan#5042", quantity = 1 }, { player = "Ppoppohaejuseyo#2315", quantity = 1 }, { player = "Djadja#5590", quantity = 1 } })
+  { { player = "Mulan#5042", quantity = 1 }, { player = "Ppoppohaejuseyo#2315", quantity = 1 }, { player = "Djadja#5590", quantity = 1 } }, 2)
 setBadgeWinner("197d9274460.png", "197d9272515.png",
-  { { player = "Jenji#1475", quantity = 1 }, { player = "Ramasevosaff#0000", quantity = 1 }, { player = "Lightning#7523", quantity = 1 }, { player = "Nkmk#3180", quantity = 1 } })
+  { { player = "Jenji#1475", quantity = 1 }, { player = "Ramasevosaff#0000", quantity = 1 }, { player = "Lightning#7523", quantity = 1 }, { player = "Nkmk#3180", quantity = 1 } }, 3)
 setBadgeWinner("1984ac7a614.png", "1984ac78d52.png",
-  { { player = "Sfjoud#8638", quantity = 1 }, { player = "Raf02#4942", quantity = 1 } })
+  { { player = "Sfjoud#8638", quantity = 1 }, { player = "Raf02#4942", quantity = 1 } }, 4)
 setBadgeWinner("1984ac7c1ac.png", "1984ac773d3.png",
-  { { player = "Sfjoud#8638", quantity = 1 }, { player = "Raf02#4942", quantity = 1 } })
+  { { player = "Sfjoud#8638", quantity = 1 }, { player = "Raf02#4942", quantity = 1 } }, 5)
 setBadgeWinner("19fa0497746.png", "19fa0498eb4.png",
-  { { player = "Axeldoton#0000", quantity = 1 }, { player = "Mulan#5042", quantity = 1 }, { player = "Awitro#7867", quantity = 1 } })
+  { { player = "Axeldoton#0000", quantity = 1 }, { player = "Mulan#5042", quantity = 1 }, { player = "Awitro#7867", quantity = 1 } }, 6)
 
 
 
@@ -11977,24 +12099,28 @@ end
 --[[ src/ui/addWindow/addTrophie.lua ]]--
 
 function ui.addTrophie(id, event, player, playerTarget, x, y, width, height, alpha)
-  local indexImage = tonumber(string.sub(event, 8))
+  local index = tonumber(event:sub(8))
+  local trophy = playerAchievements[playerTarget] and playerAchievements[playerTarget][index]
+  if not trophy then return end
   id = tostring(id)
-  ui.addTextArea(id .. "0", "", player, x + 1, y + 1, width - 2, height - 2, 0x8a583c, 0x8a583c, alpha, true)
-  ui.addTextArea(id .. "00", "", player, x + 3, y + 3, width - 6, height - 6, 0x2b1f19, 0x2b1f19, alpha, true)
-  ui.addTextArea(id .. "000", "", player, x + 4, y + 4, width - 8, height - 8, 0xc191c, 0xc191c, alpha, true)
-  ui.addTextArea(id .. "0000", "", player, x + 5, y + 5, width - 10, height - 10, 0x2d5a61, 0x2d5a61, alpha, true)
-  ui.addTextArea(id .. "0000000", "", player, x + 5, y + 6, width - 10, height - 12, 0x142b2e, 0x142b2e, alpha, true)
-  table.insert(playerAchievementsImages[player],
-    tfm.exec.addImage(playerAchievements[playerTarget][indexImage].image, "~" .. id .. "0000000", x + 5, y + 7, player))
-  ui.addTextArea(id .. "00000",
-    "<p align='right'><font size='10px'><font color='#000000'>x" ..
-    playerAchievements[playerTarget][indexImage].quantity .. "", player, x + 33, y + height - 16, 20, 15, 0x161616,
-    0x161616, 0, true)
-  ui.addTextArea(id .. "000000",
-    "<p align='right'><font size='10px'>x" .. playerAchievements[playerTarget][indexImage].quantity .. "", player, x + 32,
-    y + height - 17, 20, 15, 0x161616, 0x161616, 0, true)
-  ui.addTextArea(id .. "00000000", "<a href='event:" .. event .. "'><font size='20px'><br> <br> </a>", player, x + 5, y +
-    6, width, height, 0x142b2e, 0x142b2e, 0, true)
+  if clubhouse.images[clubhouse.interiors.profile] then alpha = 0 end
+  local quantity = trophy.quantity or 0
+  local border = quantity > 0 and 0xA37A3D or 0x4C4834
+  local background = quantity > 0 and 0x182B27 or 0x0C1C1E
+  clubhouse.area(player,"profile",id .. "0", "", x, y, width, height, background, true, border, alpha)
+  clubhouse.area(player,"profile",id .. "0000000", "", x + 1, y + 1, width - 2, height - 2, background, true, background, alpha)
+  if trophy.image then
+    -- Profile thumbnails only: leave the trophy equipped above a player unchanged.
+    local scale = 0.8
+    local size = 40 * scale
+    local lift = (index == 1 or index == 3 or index == 5 or index == 6) and 3 or 0
+    clubhouse.imageId(player,"profile",trophy.image,x + (width - size) / 2,y + (height - size) / 2 - lift,
+      "trophy_"..index,"~" .. id .. "0000000",scale,scale)
+  end
+  local color = quantity > 0 and "#DEC18A" or "#8F9588"
+  clubhouse.area(player,"profile",id .. "00000", "<p align='right'><font size='10' color='" .. color .. "'><a href='event:" .. event .. "'>×" .. quantity .. "</a></font></p>",
+    x + width - 32, y + height - 23, 25, 16, 0, true, 0, 0)
+  clubhouse.area(player,"profile",id .. "00000000", "<a href='event:" .. event .. "'><font size='20'><br> <br> </font></a>", x, y, width, height, 0, true, 0, 0)
 end
 
 
@@ -12002,6 +12128,14 @@ end
 --[[ src/ui/addWindow/addWindow.lua ]]--
 
 function ui.addWindow(id, text, player, x, y, width, height, alpha, corners, closeButton, buttonText, showCornerImage)
+  local numericId = tonumber(id)
+  if numericId == 23 or numericId == 30 or numericId == 31 then
+    clubhouse.launcher(player, numericId)
+    return {}
+  elseif numericId == 266 then
+    clubhouse.each(player, function(name) clubhouse.document(name, "real_rules") end)
+    return {}
+  end
   id = tostring(id)
   ui.addTextArea(id .. "0", "", player, x + 1, y + 1, width - 2, height - 2, 0x8a583c, 0x8a583c, alpha, true)
   ui.addTextArea(id .. "00", "", player, x + 3, y + 3, width - 6, height - 6, 0x2b1f19, 0x2b1f19, alpha, true)
@@ -12064,11 +12198,11 @@ function eventNewGameShowLobbyTexts()
   if gameStats.threeTeamsMode then
     for i = 1, 4 do
       if playersRed[i].name == "" then
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, threeTeamsMode.x[i],
           threeTeamsMode.y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
       else
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. i .. "'>" .. playersRed[i].name .. "", nil,
           threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x871F1F, 0x871F1F, 1, false)
       end
@@ -12076,11 +12210,11 @@ function eventNewGameShowLobbyTexts()
 
     for i = 5, 8 do
       if playersBlue[i - 4].name == "" then
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
           threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
       else
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" ..
           (i - 4) .. "'>" .. playersBlue[i - 4].name .. "", nil, threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40,
           0x0B3356, 0x0B3356, 1, false)
@@ -12089,11 +12223,11 @@ function eventNewGameShowLobbyTexts()
 
     for i = 9, 12 do
       if playersGreen[i - 8].name == "" then
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 8) .. "'>Join", nil,
           threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x109267, 0x109267, 1, false)
       else
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:leaveTeamGreen" ..
           (i - 8) .. "'>" .. playersGreen[i - 8].name .. "", nil, threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40,
           0x0C6346, 0x0C6346, 1, false)
@@ -12105,20 +12239,20 @@ function eventNewGameShowLobbyTexts()
 
   for i = 1, 3 do
     if playersRed[i].name == "" then
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
         y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
     else
-      ui.addTextArea(i,
+      clubhouse.joinArea(i,
         "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. i .. "'>" .. playersRed[i].name .. "", nil,
         x[i], y[i], 150, 40, 0x871F1F, 0x871F1F, 1, false)
     end
   end
   for i = 4, 6 do
     if playersBlue[i - 3].name == "" then
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
         y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
     else
-      ui.addTextArea(i,
+      clubhouse.joinArea(i,
         "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" .. i .. "'>" .. playersBlue[i - 3].name .. "",
         nil, x[i], y[i], 150, 40, 0x0B3356, 0x0B3356, 1, false)
     end
@@ -12126,20 +12260,20 @@ function eventNewGameShowLobbyTexts()
   if not gameStats.teamsMode then
     for i = 8, 10 do
       if playersRed[i - 4].name == "" then
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0xE14747, 0xE14747, 1, false)
       else
-        ui.addTextArea(i,
+        clubhouse.joinArea(i,
           "<p align='center'><font size='14px'><a href='event:leaveTeamRed" .. (i - 4) ..
           "'>" .. playersRed[i - 4].name .. "", nil, x[i - 1], y[i - 1], 150, 40, 0x871F1F, 0x871F1F, 1, false)
       end
     end
     for i = 11, 13 do
       if playersBlue[i - 7].name == "" then
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0x184F81, 0x184F81, 1, false)
       else
-        ui.addTextArea(i,
+        clubhouse.joinArea(i,
           "<p align='center'><font size='14px'><a href='event:leaveTeamBlue" ..
           (i - 4) .. "'>" .. playersBlue[i - 7].name .. "", nil, x[i - 1], y[i - 1], 150, 40, 0x0B3356, 0x0B3356, 1,
           false)
@@ -12150,10 +12284,10 @@ function eventNewGameShowLobbyTexts()
   end
   for i = 8, 10 do
     if playersYellow[i - 7].name == "" then
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0xF59E0B, 0xF59E0B, 1, false)
     else
-      ui.addTextArea(i,
+      clubhouse.joinArea(i,
         "<p align='center'><font size='14px'><a href='event:leaveTeamYellow" ..
         (i - 7) .. "'>" .. playersYellow[i - 7].name .. "", nil, x[i - 1], y[i - 1], 150, 40, 0xB57200, 0xB57200, 1,
         false)
@@ -12162,10 +12296,10 @@ function eventNewGameShowLobbyTexts()
 
   for i = 11, 13 do
     if playersGreen[i - 10].name == "" then
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0x109267, 0x109267, 1, false)
     else
-      ui.addTextArea(i,
+      clubhouse.joinArea(i,
         "<p align='center'><font size='14px'><a href='event:leaveTeamGreen" ..
         (i - 10) .. "'>" .. playersGreen[i - 10].name .. "", nil, x[i - 1], y[i - 1], 150, 40, 0x0C6346, 0x0C6346, 1,
         false)
@@ -12210,22 +12344,22 @@ function updateLobbyTextAreas()
     toggleTeams = addTimer(function(i)
       if i == 1 then
         for i = 1, 3 do
-          ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
+          clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
             y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
         end
 
         for i = 4, 6 do
-          ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x
+          clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x
             [i], y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
         end
 
         for i = 8, 10 do
-          ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join",
+          clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join",
             nil, x[i - 1], y[i - 1], 150, 40, 0xF59E0B, 0xF59E0B, 1, false)
         end
 
         for i = 11, 13 do
-          ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join",
+          clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join",
             nil, x[i - 1], y[i - 1], 150, 40, 0x109267, 0x109267, 1, false)
         end
       end
@@ -12265,19 +12399,19 @@ function updateLobbyTextAreas()
     toggleTeams = addTimer(function(i)
       if i == 1 then
         for i = 1, 4 do
-          ui.addTextArea(threeTeamsMode.id[i],
+          clubhouse.joinArea(threeTeamsMode.id[i],
             "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, threeTeamsMode.x[i],
             threeTeamsMode.y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
         end
 
         for i = 5, 8 do
-          ui.addTextArea(threeTeamsMode.id[i],
+          clubhouse.joinArea(threeTeamsMode.id[i],
             "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
             threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
         end
 
         for i = 9, 12 do
-          ui.addTextArea(threeTeamsMode.id[i],
+          clubhouse.joinArea(threeTeamsMode.id[i],
             "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 8) .. "'>Join", nil,
             threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x109267, 0x109267, 1, false)
         end
@@ -12316,22 +12450,22 @@ function updateLobbyTextAreas()
   toggleTeams = addTimer(function(i)
     if i == 1 then
       for i = 1, 3 do
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
           y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
       end
 
       for i = 4, 6 do
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
           y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
       end
 
       for i = 8, 10 do
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0xE14747, 0xE14747, 1, false)
       end
 
       for i = 11, 13 do
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0x184F81, 0x184F81, 1, false)
       end
     end
@@ -12354,7 +12488,7 @@ function updateLobbyTexts(name)
       if playersRed[i].name == name then
         playersRed[i].name = ''
 
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, threeTeamsMode.x[i],
           threeTeamsMode.y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
 
@@ -12366,7 +12500,7 @@ function updateLobbyTexts(name)
       if playersBlue[i - 4].name == name then
         playersBlue[i - 4].name = ''
 
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
           threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
 
@@ -12378,7 +12512,7 @@ function updateLobbyTexts(name)
       if playersGreen[i - 8].name == name then
         playersGreen[i - 8].name = ''
 
-        ui.addTextArea(threeTeamsMode.id[i],
+        clubhouse.joinArea(threeTeamsMode.id[i],
           "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 8) .. "'>Join", nil,
           threeTeamsMode.x[i], threeTeamsMode.y[i], 150, 40, 0x109267, 0x109267, 1, false)
 
@@ -12393,12 +12527,12 @@ function updateLobbyTexts(name)
   for i = 1, 3 do
     if playersRed[i].name == name then
       playersRed[i].name = ''
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
         y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
     end
     if playersBlue[i].name == name then
       playersBlue[i].name = ''
-      ui.addTextArea(i + 3, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i + 3) .. "'>Join", nil,
+      clubhouse.joinArea(i + 3, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i + 3) .. "'>Join", nil,
         x[i + 3], y[i + 3], 150, 40, 0x184F81, 0x184F81, 1, false)
     end
   end
@@ -12406,14 +12540,14 @@ function updateLobbyTexts(name)
     for i = 8, 10 do
       if playersRed[i - 4].name == name then
         playersRed[i - 4].name = ''
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0xE14747, 0xE14747, 1, false)
       end
     end
     for i = 11, 13 do
       if playersBlue[i - 7].name == name then
         playersBlue[i - 7].name = ''
-        ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
+        clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
           x[i - 1], y[i - 1], 150, 40, 0x184F81, 0x184F81, 1, false)
       end
     end
@@ -12422,7 +12556,7 @@ function updateLobbyTexts(name)
   for i = 8, 10 do
     if playersYellow[i - 7].name == name then
       playersYellow[i - 7].name = ''
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamYellow" .. (i - 7) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0xF59E0B, 0xF59E0B, 1, false)
     end
   end
@@ -12430,7 +12564,7 @@ function updateLobbyTexts(name)
   for i = 11, 13 do
     if playersGreen[i - 10].name == name then
       playersGreen[i - 10].name = ''
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamGreen" .. (i - 10) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0x109267, 0x109267, 1, false)
     end
   end
@@ -12440,26 +12574,147 @@ end
 
 --[[ src/ui/addWindow/profileUi.lua ]]--
 
-function profileUI(name, playerTarget)
-  isOpenProfile[name] = true
-  local images3 = ui.addWindow(26, "<textformat leading='55'><br>" .. playerLanguage[name].tr.msgAchievements .. "", name,
-    217, 120, 470, 240, 1, true, true, playerLanguage[name].tr.closeUIText, { true, false, true, false })
-  local images1 = ui.addWindow(24,
-    "<p align='center'><font size='16px'><textformat leading='-10'><br><v>" ..
-    string.sub(playerTarget, 1, #playerTarget - 5) .. "<n><bl>" .. string.sub(playerTarget, #playerTarget - 4) .. "<n>",
-    name, 300, 105, 400, 50, 1, true, false, "", { false, false, true, true })
-  local images2 = ui.addWindow(25, "<p align='center'><font size='30px'><textformat leading='-10'><br><j>#1<n>", name,
-    200, 80, 100, 100, 1, true, false, "", { true, true, true, true })
-  ui.addTrophie(27, "trophie1", name, playerTarget, 230, 230, 50, 50, 1)
-  ui.addTrophie(28, "trophie2", name, playerTarget, 295, 230, 50, 50, 1)
-  ui.addTrophie(29, "trophie3", name, playerTarget, 355, 230, 50, 50, 1)
-  ui.addTrophie(32, "trophie4", name, playerTarget, 420, 230, 50, 50, 1)
-  ui.addTrophie(33, "trophie5", name, playerTarget, 485, 230, 50, 50, 1)
-  ui.addTrophie(34, "trophie6", name, playerTarget, 550, 230, 50, 50, 1)
+local function profileEscape(text)
+  return tostring(text):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+end
 
-  appendAchievementsImages(name, images1)
-  appendAchievementsImages(name, images2)
-  appendAchievementsImages(name, images3)
+function getProfileText(name)
+  local language = playerLanguage[name] and playerLanguage[name].tr
+  return (language and language.profile) or lang.en.profile
+end
+
+function resolveProfileTarget(query)
+  if type(query) ~= "string" then return nil, "notFound" end
+  local lower = query:lower()
+  local candidate, count = nil, 0
+  for target in pairs(playerAchievements) do
+    if target:lower() == lower then return target end
+    if not query:find("#", 1, true) and target:gsub("#%d+$", ""):lower() == lower then
+      candidate, count = target, count + 1
+    end
+  end
+  if count == 1 then return candidate end
+  return nil, count > 1 and "ambiguous" or "notFound"
+end
+
+local function profileArea(id, text, name, x, y, width, height, color, alpha, border)
+  if clubhouse.images[clubhouse.interiors.profile] then alpha = 0 end
+  clubhouse.area(name, "profile", id, text, x, y, width, height, color, true, border, alpha or 0)
+end
+
+function updateProfileMode(name, index)
+  local state = profileState[name]
+  if not state or not isOpenProfile[name] or not index or index % 1 ~= 0 or index < 1 or index > 5 then return end
+  state.mode = index
+  local text = getProfileText(name)
+  local sources = { playersNormalMode, playersTwoTeamsMode, playersThreeTeamsMode, playersFourTeamsMode, playersRealMode }
+  local updaters = { updateRankingNormalMode, updateRankingTwoTeamsMode, updateRankingThreeTeamsMode, updateRankingFourTeamsMode, updateRankingRealMode }
+  local modeNames = { "Normal mode", "2 teams mode", "3 teams mode", "4 teams mode", "Real mode" }
+  local stats = sources[index][state.target] or {}
+  local matches, wins = stats.matches or 0, stats.wins or 0
+  local position = "—"
+  updaters[index]()
+  if matches > 0 then
+    for rank, player in ipairs(rankMode(modeNames[index])) do
+      if player.name == state.target then position = "#" .. rank; break end
+    end
+  end
+  profileArea(8707, "", name, 550, 68, 132, 54, 0x102323, 1, 0x795D36)
+  profileArea(8705, "<p align='center'><font face='Georgia' size='26' color='#DEC18A'>" .. position .. "</font></p>", name, 556, 68, 120, 33)
+  profileArea(8706, "<p align='center'><font size='10' color='#ADAB94'>" .. (matches > 0 and text.rank or text.unranked) .. "</font></p>", name, 556, 100, 120, 17)
+  for i, label in ipairs(text.modes) do
+    local selected = index == i
+    if selected then label = "<b>" .. label .. "</b>" end
+    profileArea(8709 + i, "<p align='center'><font size='11' color='" .. (selected and "#F7D99A" or "#C4BAA2") .. "'><a href='event:profileMode" .. i .. "'>" .. label .. "</a></font></p>",
+      name, 94 + (i - 1) * 123, 136, 114, 21, selected and 0x29352A or 0x102323, 1, selected and 0xB58A46 or 0x4C4834)
+  end
+  local labels = { text.matches, text.wins, text.rate }
+  local values = { matches, wins, matches > 0 and (math.floor(wins * 100 / matches + 0.5) .. "%") or "—" }
+  for i = 1, 3 do
+    -- Position the caption and value independently of mixed-font line metrics.
+    local x = 100 + (i - 1) * 211
+    profileArea(8714 + i, "<p align='center'><font size='10' color='#C4BAA2'>" .. labels[i] .. "</font></p>",
+      name, x, 174, 178, 18)
+    profileArea(8699 + i, "<p align='center'><font face='Georgia' size='23' color='#F2E5CD'>" .. values[i] .. "</font></p>",
+      name, x, 185, 178, 32)
+  end
+end
+
+function showProfileTrophy(name, index)
+  local state = profileState[name]
+  if not state or not isOpenProfile[name] or not index or index % 1 ~= 0 or index < 1 or index > 6 then return end
+  local trophy = playerAchievements[state.target] and playerAchievements[state.target][index]
+  if not trophy then return end
+  state.trophy = index
+  local text = getProfileText(name)
+  local description = playerLanguage[name].tr.msgsTrophies[index]
+  if not description or description == "" then description = text.trophy .. " " .. index end
+  local quantity = trophy.quantity or 0
+  local detail = quantity > 0 and string.format(text.quantity, quantity) or text.locked
+  profileArea(8719, "<font size='10' color='#F2E5CD'>" .. profileEscape(clubhouse.shorten(description, 65)) .. "</font>", name, 103, 306, 456, 17)
+  profileArea(8721, "<font size='9' color='#ADAB94'>" .. detail .. "</font>", name, 103, 318, 456, 15)
+  if state.target == name and quantity > 0 then
+    profileArea(8722, "<p align='center'><font size='11' color='#DEC18A'><a href='event:profileEquipTrophy'>" .. text.show .. "</a></font></p>", name, 589, 312, 112, 24)
+  else clubhouse.hideArea(name,"profile",8722) end
+end
+
+function equipProfileTrophy(name)
+  local state = profileState[name]
+  if not state or state.target ~= name or not state.trophy then return end
+  local trophy = playerAchievements[name] and playerAchievements[name][state.trophy]
+  if not trophy or (trophy.quantity or 0) < 1 then return end
+  removePlayerTrophy(name)
+  closeAllWindows(name)
+  playerTrophyImage[name] = tfm.exec.addImage(trophy.image, "$" .. name, -20, -105, nil)
+  tfm.exec.playEmote(name, 0)
+  removePlayerTrophyImage(name)
+end
+
+function profileUI(name, playerTarget)
+  if not playerAchievements[playerTarget] then return end
+  local previous = profileState[name]
+  local refresh = previous and previous.target==playerTarget and clubhouse.views[name] and clubhouse.views[name].profile
+  if not refresh then removeUITrophies(name) end
+  isOpenProfile[name] = true
+  profileState[name] = refresh and previous or { target = playerTarget }
+  local text = getProfileText(name)
+  clubhouse.panel(name, "profile")
+  clubhouse.closeLabel(name, "profile", "profileClose")
+  local nick, tag = playerTarget:match("^(.-)(#%d+)$")
+  profileArea(8703, "<font face='Georgia' size='23' color='#F2E5CD'>" .. profileEscape(clubhouse.shorten(nick or playerTarget, 28)) .. "</font><font size='11' color='#ADAB94'>" .. profileEscape(tag or "") .. "</font>", name, 94, 68, 430, 30)
+  local level = USER_PERMISSIONS[playerTarget] or 1
+  local role = text.roles[level] or text.roles[1]
+  local roleColors = tfm.exec.chatMessage_colors
+  local roleTag = ({[2]="ch", [3]="j", [4]="vi", [5]="vi"})[level] or "n"
+  local roleLabel = "<font size='10' color='" .. roleColors[roleTag] .. "'>" .. role .. "</font>"
+  if roomCreator.name == playerTarget then
+    roleLabel = "<font size='10' color='" .. roleColors.vp .. "'>Room Creator · </font>" .. roleLabel
+  end
+  if playerTarget == "Myzk#5789" or playerTarget == "Tanarchosl#4785" or playerTarget == "Refletz#6472" then
+    local developerKey = playerTarget == "Refletz#6472" and "profile.developer_main" or "profile.developer_second"
+    roleLabel = "<font size='10' color='#000000'>" .. clubhouse.escape(clubhouse.text(name, developerKey)) .. "</font>"
+  end
+  profileArea(8704, roleLabel, name, 94, 102, 435, 19)
+  local collected = 0
+  local ids = { 27, 28, 29, 32, 33, 34 }
+  for i = 1, 6 do
+    if (playerAchievements[playerTarget][i].quantity or 0) > 0 then collected = collected + 1 end
+    ui.addTrophie(ids[i], "trophie" .. i, name, playerTarget, 94 + (i - 1) * 106, 250, 82, 50, 1)
+  end
+  profileArea(8718, "<font face='Georgia' size='11' color='#DEC18A'>" .. text.trophies .. "</font><font size='10' color='#ADAB94'>   " .. collected .. "/6</font>", name, 109, 228, 576, 18)
+  profileArea(8720, "<font size='10' color='#ADAB94'>" .. text.session .. "</font>", name, 94, 333, 610, 18)
+  local index = gameStats.twoTeamsMode and 2 or gameStats.threeTeamsMode and 3 or gameStats.teamsMode and 4 or gameStats.realMode and 5 or 1
+  updateProfileMode(name, refresh and previous.mode or index)
+  showProfileTrophy(name, refresh and previous.trophy or 1)
+  clubhouse.endUpdate(name, "profile")
+end
+
+
+
+--[[ src/ui/addWindow/selectBall/selectBallUi.lua ]]--
+
+function selectBallUI(name)
+  clubhouse.selector(name, true)
 end
 
 
@@ -12485,65 +12740,7 @@ end
 --[[ src/ui/addWindow/selectMap/selectMapUi.lua ]]--
 
 function selectMapUI(name)
-  removeSelectUI(name)
-  local maps = configSelectMap()
-  local maxPage = getMaxPageMap(maps)
-  local page = selectMapPage[name]
-  local userLevel = USER_PERMISSIONS[name] or 1
-
-  for i = 1, 5 do
-    local index = i + ((page - 1) * 5)
-
-    if maps[index] ~= nil then
-      local textSelect = "<a href='event:setmap" .. index .. "'>Select map</a>"
-      local voteText = "<a href='event:votemap" .. index .. "'>Vote map (" .. showMapVotes(maps, index) .. ")</a>"
-
-      if index == gameStats.customMapIndex then
-        textSelect = "<j>Selected map<n>"
-      elseif userLevel == 1 then
-        textSelect = "<n2>Select map<n>"
-      end
-
-      if not canVote[name] then
-        voteText = "<n2>Vote map<n> (" .. showMapVotes(maps, index) .. ")"
-      end
-
-      ui.addTextArea("" .. tostring(99999) .. "" .. tostring(i) .. "", "", name, (142 + ((i - 1) * 125)), 115, 110, 140,
-        0x142b2e, 0x8a583c, 1, true)
-      ui.addTextArea("" .. tostring(999999) .. "" .. tostring(i) .. "", "", name, (147 + ((i - 1) * 125)), 120, 100, 43,
-        0x142b2e, 0x2d5a61, 1, true)
-      ui.addTextArea("" .. tostring(9999999) .. "" .. tostring(i) .. "",
-        "<p align='center'><font size='12px'><a href='event:map" ..
-        maps[index][3] .. "'>" .. formatMapName(maps[index][3]) .. "</a>", name, (147 + ((i - 1) * 125)), 165, 100, 20,
-        0x142b2e, 0x2d5a61, 0, true)
-
-      ui.addTextArea("" .. tostring(99999999) .. "" .. tostring(i) .. "",
-        "<p align='center'><font size='12px'>" .. textSelect .. "", name, (147 + ((i - 1) * 125)), 190, 100, 20, 0x142b2e,
-        0x2d5a61, 1, true)
-      ui.addTextArea("" .. tostring(999999999) .. "" .. tostring(i) .. "",
-        "<p align='center'><font size='12px'>" .. voteText .. "", name, (147 + ((i - 1) * 125)), 225, 100, 20, 0x142b2e,
-        0x2d5a61, 1, true)
-
-      table.insert(selectMapImages[name],
-        tfm.exec.addImage(maps[index][6], "~999999" .. i .. "", (147 + ((i - 1) * 125)), 118, name))
-    end
-  end
-
-  selectMapPointersNavigation(name, page, maxPage)
-
-  if page == 1 then
-    buttonNextOrPrev(26, name, 135, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.previousMessage .. "</n>")
-  else
-    buttonNextOrPrev(26, name, 135, 300, 200, 30, 1,
-      "<a href='event:prevSelectMap" .. tostring(page - 1) .. "'>" .. playerLanguage[name].tr.previousMessage .. "</a>")
-  end
-
-  if page >= maxPage then
-    buttonNextOrPrev(25, name, 560, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.nextMessage .. "</n>")
-  else
-    buttonNextOrPrev(25, name, 560, 300, 200, 30, 1,
-      "<a href='event:nextSelectMap" .. tostring(page + 1) .. "'>" .. playerLanguage[name].tr.nextMessage .. "</a>")
-  end
+  clubhouse.selector(name, false)
 end
 
 
@@ -12551,50 +12748,7 @@ end
 --[[ src/ui/addWindow/settings/pages/settingsPageOne.lua ]]--
 
 function settingsPageOne(name)
-  ui.addTextArea(99992, "" .. playerLanguage[name].tr.textSettings .. "", name, 150, 110, 500, 200, 0x161616, 0x161616, 0,
-    true)
-
-  if settingsMode[name] then
-    local modes = getActionsModes()
-    local str = ''
-
-    for i = 1, #modes do
-      str = "" .. str .. "" .. modes[i] .. "<br>"
-    end
-
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:closeMode'>Select a mode</a><br><br>" .. str ..
-      "", name, 665, 100, 100, 100, 1, false, false)
-  else
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMode'>Select a mode</a>", name, 665, 100,
-      100, 30, 1, false, false)
-  end
-
-  ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMode'>Select a mode</a>", name, 665, 100, 100,
-    30, 1, false, false)
-
-  if globalSettings.randomBall then
-    ui.addWindow(21, "<p align='center'><font size='11px'><a href='event:randomball'>Enabled</a>", name, 665, 150, 100,
-      30, 1, false, false)
-  else
-    ui.addWindow(21, "<p align='center'><font size='11px'><a href='event:randomball'>Disabled</a>", name, 665, 150, 100,
-      30, 1, false, false)
-  end
-
-  if globalSettings.randomMap then
-    ui.addWindow(22, "<p align='center'><font size='11px'><a href='event:randommap'>Enabled</a>", name, 665, 200, 100, 30,
-      1, false, false)
-  else
-    ui.addWindow(22, "<p align='center'><font size='11px'><a href='event:randommap'>Disabled</a>", name, 665, 200, 100,
-      30, 1, false, false)
-  end
-
-  if globalSettings.twoBalls then
-    ui.addWindow(44, "<p align='center'><font size='11px'><a href='event:twoballs'>Enabled</a>", name, 665, 250, 100, 30,
-      1, false, false)
-  else
-    ui.addWindow(44, "<p align='center'><font size='11px'><a href='event:twoballs'>Disabled</a>", name, 665, 250, 100, 30,
-      1, false, false)
-  end
+  clubhouse.settings(name)
 end
 
 
@@ -12602,116 +12756,15 @@ end
 --[[ src/ui/addWindow/settings/pages/settingsPageTwo.lua ]]--
 
 function settingsPageTwo(name)
-  ui.addTextArea(99992, "" .. playerLanguage[name].tr.textSettings2 .. "", name, 150, 110, 500, 200, 0x161616, 0x161616,
-    0, true)
-
-  if settingsMode[name] then
-    local modes = getMapTypesActions()
-    local str = ''
-
-    for i = 1, #modes do
-      str = "" .. str .. "" .. modes[i] .. "<br>"
-    end
-
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:closeMapType'>Select map</a><br><br>" .. str ..
-      "", name, 665, 100, 100, 100, 1, false, false)
-  else
-    ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMapType'>Select map</a>", name, 665, 100,
-      100, 30, 1, false, false)
-  end
-
-  ui.addWindow(25, "<p align='center'><font size='11px'><a href='event:openMapType'>Select map</a>", name, 665, 100, 100,
-    30, 1, false, false)
-
-  if globalSettings.consumables then
-    ui.addWindow(21, "<p align='center'><font size='11px'><a href='event:consumables'>Enabled</a>", name, 665, 150, 100,
-      30, 1, false, false)
-  else
-    ui.addWindow(21, "<p align='center'><font size='11px'><a href='event:consumables'>Disabled</a>", name, 665, 150, 100,
-      30, 1, false, false)
-  end
-
-  if globalSettings.threeBalls then
-    ui.addWindow(44, "<p align='center'><font size='11px'><a href='event:threeballs'>Enabled</a>", name, 665, 200, 100,
-      30, 1, false, false)
-  else
-    ui.addWindow(44, "<p align='center'><font size='11px'><a href='event:threeballs'>Disabled</a>", name, 665, 200, 100,
-      30, 1, false, false)
-  end
-
-  if globalSettings.minimalist then
-    ui.addWindow(22, "<p align='center'><font size='11px'><a href='event:minimalist'>Enabled</a>", name, 665, 250, 100, 30, 1, false, false)
-  else
-    ui.addWindow(22, "<p align='center'><font size='11px'><a href='event:minimalist'>Disabled</a>", name, 665, 250, 100, 30, 1, false, false)
-  end
+  clubhouse.settings(name)
 end
 
 
 
 --[[ src/ui/addWindow/settings/updateSettingsUi.lua ]]--
 
-function updateSettingsUI(playerName)
-  if playerName ~= nil then
-    local name = playerName
-
-    if settings[name] then
-      ui.addWindow(24, "" .. playerLanguage[name].tr.titleSettings .. "", name, 125, 60, 650, 300, 1, false, true,
-        playerLanguage[name].tr.closeUIText)
-      if pagePlayerSettings[name] == 1 then
-        settingsPageOne(name)
-      elseif pagePlayerSettings[name] == 2 then
-        settingsPageTwo(name)
-      end
-
-      if pagePlayerSettings[name] == 1 then
-        buttonNextOrPrev(26, name, 125, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.previousMessage .. "</n>")
-      else
-        buttonNextOrPrev(26, name, 125, 300, 200, 30, 1,
-          "<a href='event:prevSettings" ..
-          tostring(pagePlayerSettings[name] - 1) .. "'>" .. playerLanguage[name].tr.previousMessage .. "</a>")
-      end
-
-      if pagePlayerSettings[name] == maxPageSettings then
-        buttonNextOrPrev(27, name, 575, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.nextMessage .. "</n>")
-      else
-        buttonNextOrPrev(27, name, 575, 300, 200, 30, 1,
-          "<a href='event:nextSettings" ..
-          tostring(pagePlayerSettings[name] + 1) .. "'>" .. playerLanguage[name].tr.nextMessage .. "</a>")
-      end
-    end
-
-    return
-  end
-
-  for name, data in pairs(tfm.get.room.playerList) do
-    if settings[name] then
-      ui.addWindow(24, "" .. playerLanguage[name].tr.titleSettings .. "", name, 125, 60, 650, 300, 1, false, true,
-        playerLanguage[name].tr.closeUIText)
-      ui.addTextArea(99992, "" .. playerLanguage[name].tr.textSettings .. "", name, 150, 110, 500, 200, 0x161616,
-        0x161616, 0, true)
-      if pagePlayerSettings[name] == 1 then
-        settingsPageOne(name)
-      elseif pagePlayerSettings[name] == 2 then
-        settingsPageTwo(name)
-      end
-
-      if pagePlayerSettings[name] == 1 then
-        buttonNextOrPrev(26, name, 125, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.previousMessage .. "</n>")
-      else
-        buttonNextOrPrev(26, name, 125, 300, 200, 30, 1,
-          "<a href='event:prevSettings" ..
-          tostring(pagePlayerSettings[name] - 1) .. "'>" .. playerLanguage[name].tr.previousMessage .. "</a>")
-      end
-
-      if pagePlayerSettings[name] == maxPageSettings then
-        buttonNextOrPrev(27, name, 575, 300, 200, 30, 1, "<n2>" .. playerLanguage[name].tr.nextMessage .. "</n>")
-      else
-        buttonNextOrPrev(27, name, 575, 300, 200, 30, 1,
-          "<a href='event:nextSettings" ..
-          tostring(pagePlayerSettings[name] + 1) .. "'>" .. playerLanguage[name].tr.nextMessage .. "</a>")
-      end
-    end
-  end
+function updateSettingsUI(name)
+  clubhouse.each(name, function(player) clubhouse.settings(player) end)
 end
 
 
@@ -12719,24 +12772,7 @@ end
 --[[ src/ui/addWindow/showMessageWinner.lua ]]--
 
 function showMessageWinner()
-  if gameStats.teamsMode or gameStats.threeTeamsMode then
-    ui.addTextArea(6, "<p align='center'><font size='30px'><textformat leading='150'><br>" .. messageWinners[1] .. "",
-      nil, 0, 0, 800, 400, 0x161616, 0x161616, 0.8, true)
-    return
-  end
-  if teamsScores['red'] >= gameStats.winscore then
-    for name, data in pairs(tfm.get.room.playerList) do
-      ui.addTextArea(6,
-        "<p align='center'><font size='30px'><textformat leading='150'><br><r>" ..
-        playerLanguage[name].tr.msgRedWinner .. "<n>", nil, 0, 0, 800, 400, 0x161616, 0x161616, 0.8, true)
-    end
-  elseif teamsScores['blue'] >= gameStats.winscore then
-    for name, data in pairs(tfm.get.room.playerList) do
-      ui.addTextArea(6,
-        "<p align='center'><font size='30px'><textformat leading='150'><br><bv>" ..
-        playerLanguage[name].tr.msgBlueWinner .. "<n>", nil, 0, 0, 800, 400, 0x161616, 0x161616, 0.8, true)
-    end
-  end
+  clubhouse.winner()
 end
 
 
@@ -12744,119 +12780,44 @@ end
 --[[ src/ui/addWindow/showTheScore.lua ]]--
 
 function showTheScore()
+  if mode ~= "gameStart" then clubhouse.clear(nil,"score");return end
+  -- Retire the old map-relative score textareas, including Real Mode counters.
+  for _,id in ipairs({0,1,899899,8998991}) do ui.removeTextArea(id) end
+  local colors = {red="#E85A71",blue="#4BA9EF",yellow="#E5CC4B",green="#49CF82"}
+  local tagColors = {["<r>"]=colors.red,["<bv>"]=colors.blue,["<j>"]=colors.yellow,["<vp>"]=colors.green}
+  local entries = {}
+  local function add(value,color,x,detail,detailX)
+    entries[#entries+1] = {value=value,color=color,x=x,detail=detail,detailX=detailX}
+  end
   if gameStats.realMode then
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 1150, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 1350, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(899899,
-      "<p align='center'><font size='20px'><b><r>" .. gameStats.redQuantitySpawn ..
-      "/" .. gameStats.redLimitSpawn .. "<n></b>", nil, 200, 20, 100, 100, 0x161616, 0x161616, 0, true)
-    ui.addTextArea(8998991,
-      "<p align='center'><font size='20px'><b><bv>" ..
-      gameStats.blueQuantitySpawn .. "/" .. gameStats.blueLimitSpawn .. "<n></b>", nil, 600, 20, 100, 100, 0x161616,
-      0x161616, 0, true)
-    return
-  end
-  if gameStats.twoTeamsMode then
-    ui.addTextArea(899899, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 200, 20, 100,
-      100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 550, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 950, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(8998991, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 1300, 20, 100,
-      100, 0x161616, 0x161616, 0, false)
-
-    return
-  end
-  if gameStats.threeTeamsMode and gameStats.typeMap == "large4v4" then
-    -- teamsLifes = { [1] = { red = 5 }, [2] = { blue = 5 }, [3] = { green = 5 } }
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsLifes[2].red .. "<n>", nil, 350, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsLifes[3].blue .. "<n>", nil, 850, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(8998991, "<p align='center'><font size='40px'><vp>" .. teamsLifes[4].green .. "<n>", nil, 1350, 20,
-      100, 100, 0x161616, 0x161616, 0, false)
-
-    return
-  elseif gameStats.threeTeamsMode and gameStats.typeMap == "large3v3" then
-    if getTeamsLifes[1] == nil or getTeamsLifes[2] == nil then
-      return
+    add(teamsScores.red,colors.red,1150,gameStats.redQuantitySpawn.."/"..gameStats.redLimitSpawn,200)
+    add(teamsScores.blue,colors.blue,1350,gameStats.blueQuantitySpawn.."/"..gameStats.blueLimitSpawn,600)
+  elseif gameStats.twoTeamsMode then
+    -- Preserve the original score position in each of the four courts.
+    add(teamsScores.blue,colors.blue,200)
+    add(teamsScores.red,colors.red,550)
+    add(teamsScores.blue,colors.blue,950)
+    add(teamsScores.red,colors.red,1300)
+  elseif gameStats.threeTeamsMode or gameStats.teamsMode then
+    if gameStats.typeMap == "large4v4" then
+      if gameStats.teamsMode then add(teamsLifes[1].yellow,colors.yellow,200) end
+      add(teamsLifes[2].red,colors.red,gameStats.teamsMode and 550 or 350)
+      add(teamsLifes[3].blue,colors.blue,gameStats.teamsMode and 950 or 850)
+      add(teamsLifes[4].green,colors.green,gameStats.teamsMode and 1300 or 1350)
+    else
+      local count = gameStats.teamsMode and gameStats.typeMap == "large3v3" and 3 or 2
+      local positions = gameStats.typeMap == "small" and {0,700} or count == 3 and {200,550,900} or {200,900}
+      for i=1,count do
+        if getTeamsLifes[i] == nil or getTeamsColors[i] == nil then clubhouse.clear(nil,"score");return end
+        add(getTeamsLifes[i],tagColors[getTeamsColors[i]] or "#E3ECE7",positions[i])
+      end
     end
-    if getTeamsColors[1] == nil or getTeamsColors[2] == nil then
-      return
-    end
-
-    ui.removeTextArea(1)
-    ui.removeTextArea(8998991)
-
-    ui.addTextArea(899899, "<p align='center'><font size='40px'>" .. getTeamsColors[1] .. "" .. getTeamsLifes[1] .. "<n>",
-      nil, 200, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(0, "<p align='center'><font size='40px'>" .. getTeamsColors[2] .. "" .. getTeamsLifes[2] .. "<n>", nil,
-      900, 20, 100, 100, 0x161616, 0x161616, 0, false)
-
-    return
-  end
-
-  if gameStats.teamsMode and gameStats.typeMap == "large4v4" then
-    ui.addTextArea(899899, "<p align='center'><font size='40px'><j>" .. teamsLifes[1].yellow .. "<n>", nil, 200, 20, 100,
-      100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsLifes[2].red .. "<n>", nil, 550, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsLifes[3].blue .. "<n>", nil, 950, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(8998991, "<p align='center'><font size='40px'><vp>" .. teamsLifes[4].green .. "<n>", nil, 1300, 20,
-      100, 100, 0x161616, 0x161616, 0, false)
-    return
-  end
-
-  if gameStats.teamsMode and gameStats.typeMap == "large3v3" then
-    if getTeamsLifes[1] == nil or getTeamsLifes[2] == nil or getTeamsLifes[3] == nil then
-      return
-    end
-    if getTeamsColors[1] == nil or getTeamsColors[2] == nil or getTeamsColors[3] == nil then
-      return
-    end
-    ui.addTextArea(899899, "<p align='center'><font size='40px'>" .. getTeamsColors[1] .. "" .. getTeamsLifes[1] .. "<n>",
-      nil, 200, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(0, "<p align='center'><font size='40px'>" .. getTeamsColors[2] .. "" .. getTeamsLifes[2] .. "<n>", nil,
-      550, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'>" .. getTeamsColors[3] .. "" .. getTeamsLifes[3] .. "<n>", nil,
-      900, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    return
-  end
-
-  if gameStats.teamsMode and gameStats.typeMap == "small" then
-    if getTeamsLifes[1] == nil or getTeamsLifes[2] == nil then
-      return
-    end
-    if getTeamsColors[1] == nil or getTeamsColors[2] == nil then
-      return
-    end
-    ui.addTextArea(0, "<p align='center'><font size='40px'>" .. getTeamsColors[1] .. "" .. getTeamsLifes[1] .. "<n>", nil,
-      0, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'>" .. getTeamsColors[2] .. "" .. getTeamsLifes[2] .. "<n>", nil,
-      700, 20, 100, 100, 0x161616, 0x161616, 0, false)
-    return
-  end
-
-  if gameStats.gameMode == "3v3" then
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 0, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 700, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-  elseif gameStats.gameMode == "4v4" then
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 200, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 900, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
   else
-    ui.addTextArea(0, "<p align='center'><font size='40px'><r>" .. teamsScores['red'] .. "<n>", nil, 200, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
-    ui.addTextArea(1, "<p align='center'><font size='40px'><bv>" .. teamsScores['blue'] .. "<n>", nil, 1500, 20, 100, 100,
-      0x161616, 0x161616, 0, false)
+    local positions = gameStats.gameMode == "3v3" and {0,700} or gameStats.gameMode == "4v4" and {200,900} or {200,1500}
+    add(teamsScores.red,colors.red,positions[1])
+    add(teamsScores.blue,colors.blue,positions[2])
   end
+  clubhouse.drawScores(entries)
 end
 
 
@@ -12975,7 +12936,7 @@ local function buildUI(playerName)
   lines[3] = "<br/><p align='center'><a href='event:refresh'><font color='" ..
       CONFIG.COLORS.accent ..
       "'>[⟳ Refresh]</font></a> | <a href='event:close'><font color='" ..
-      toHex(CONFIG.COLORS.error) .. "'>[✕ Close]</font></a></p>"
+      toHex(CONFIG.COLORS.error) .. "'>[×]</font></a></p>"
 
   ui.addTextArea(CONFIG.TEXT_AREA_ID,
     table.concat(lines),
@@ -12993,26 +12954,8 @@ end
 
 --[[ src/ui/addWindow/windowForHelp.lua ]]--
 
-function windowForHelp(name, pageOfPlayer, textNext, textPrev)
-  removeUITrophies(name)
-  local pageList = #trad.helpText
-  ui.addWindow(24, "" .. playerLanguage[name].tr.helpTitle .. "" ..
-    playerLanguage[name].tr.helpText[pageOfPlayer].text .. "", name, 125, 60, 650, 300, 1, false, true,
-    playerLanguage[name].tr.closeUIText)
-  if pageOfPlayer >= 1 and pageOfPlayer < pageList then
-    local page = pageOfPlayer + 1
-    buttonNextOrPrev(25, name, 540, 300, 200, 30, 1, "<a href='event:nextHelp" .. tostring(page) ..
-      "'>" .. textNext .. "</a>")
-  else
-    buttonNextOrPrev(25, name, 540, 300, 200, 30, 1, "<n2>" .. textNext .. "")
-  end
-  if pageOfPlayer > 1 then
-    local page = pageOfPlayer - 1
-    buttonNextOrPrev(26, name, 160, 300, 200, 30, 1, "<a href='event:prevHelp" .. tostring(page) ..
-      "'>" .. textPrev .. "</a>")
-  else
-    buttonNextOrPrev(26, name, 160, 300, 200, 30, 1, "<n2>" .. textPrev .. "")
-  end
+function windowForHelp(name, pageOfPlayer)
+  clubhouse.document(name, "help", pageOfPlayer)
 end
 
 
@@ -13020,44 +12963,1096 @@ end
 --[[ src/ui/addWindow/windowUISync.lua ]]--
 
 function windowUISync(args)
-  local name = args[1]
-  closeRankingUI(name)
-  openRank[name] = false
+  if (USER_PERMISSIONS[args[1]] or 1) > 2 then clubhouse.sync(args[1]) end
+end
 
-  -- Another useless loop if the global copy of playersSync state is updated
-  -- on the right times: @Vit0rg
-  local playersSync = {}
-  local list = tfm.get.room.playerList
-  for player, data in pairs(list) do
-    if not string.match(player, "%*") then
-      local latency = data.averageLatency
-      playersSync[#playersSync + 1] = { name = player, sync = latency, status = getSyncGrade(latency) }
+
+
+--[[ src/ui/clubhouse.lua ]]--
+
+-- Presentation state is owned per player and panel; gameplay callbacks remain in their original handlers.
+clubhouse.interiors = {
+  profile = "06-profile-interieur-v3-660x330.png",
+  ranking = "02-leaderboard-interieur-740x350.png"
+}
+clubhouse.images[clubhouse.interiors.profile] = "img@1a0802469b1"
+clubhouse.images[clubhouse.interiors.ranking] = "1a077f1595d.png"
+clubhouse.images["01-changement-page-compact-267x87.png"] = "1a077f12583.png"
+-- Module Team image references are passed verbatim, including their img@ prefix.
+clubhouse.images["01-help-v3-650x300.png"] = "img@1a08021daa1"
+clubhouse.screens.help.file = "01-help-v3-650x300.png"
+clubhouse.images["02-credits-real-mode-v3-650x300.png"] = "img@1a08022017f"
+clubhouse.screens.credits.file = "02-credits-real-mode-v3-650x300.png"
+clubhouse.screens.real_rules.file = "02-credits-real-mode-v3-650x300.png"
+clubhouse.images["03-profile-v3-660x330.png"] = "img@1a080223096"
+clubhouse.screens.profile.file = "03-profile-v3-660x330.png"
+clubhouse.images["04-ranking-v3-740x350.png"] = "img@1a08023b49f"
+clubhouse.screens.ranking.file = "04-ranking-v3-740x350.png"
+clubhouse.images["05-sync-v3-400x250.png"] = "img@1a08023e460"
+clubhouse.screens.sync.file = "05-sync-v3-400x250.png"
+clubhouse.inputAt = {}
+clubhouse.selectionTimers = {}
+clubhouse.strings["lobby.selector"]={en="Maps / Balls",fr="Cartes / Ballons",br="Mapas / Bolas",pl="Mapy / Piłki",ar="الخرائط / الكرات"}
+clubhouse.ballCategoryState = {}
+clubhouse.ballCategoryKeys = {"collection", "classic", "worldcup"}
+clubhouse.strings["ball.category.label"]={en="Category",fr="Catégorie",br="Categoria",pl="Kategoria",ar="الفئة"}
+clubhouse.strings["ball.category.classic"]={en="Classics",fr="Classiques",br="Clássicos",pl="Klasyczne",ar="كلاسيكية"}
+clubhouse.strings["ball.category.collection"]={en="Collection",fr="Collection",br="Coleção",pl="Kolekcja",ar="المجموعة"}
+clubhouse.strings["ball.category.worldcup"]={en="World Cup",fr="Coupe du monde",br="Copa do Mundo",pl="Puchar Świata",ar="كأس العالم"}
+clubhouse.strings["ball.category.empty"]={en="No balls yet",fr="Aucun ballon",br="Nenhuma bola",pl="Brak piłek",ar="لا توجد كرات"}
+clubhouse.pageRequests = {}
+clubhouse.nextPageRequest = 1000000
+clubhouse.strings["navigation.prompt"]={en="Enter a page number (1–{pages}).",fr="Saisis un numéro de page (1–{pages}).",br="Digite o número da página (1–{pages}).",pl="Wpisz numer strony (1–{pages}).",ar="أدخل رقم الصفحة (1–{pages})."}
+clubhouse.strings["navigation.invalid"]={en="Invalid page. Enter a whole number from 1 to {pages}.",fr="Page invalide. Saisis un nombre entier entre 1 et {pages}.",br="Página inválida. Digite um número inteiro entre 1 e {pages}.",pl="Nieprawidłowa strona. Wpisz liczbę całkowitą od 1 do {pages}.",ar="صفحة غير صالحة. أدخل عدداً صحيحاً من 1 إلى {pages}."}
+clubhouse.strings["navigation.cancel"]={en="Cancel",fr="Annuler",br="Cancelar",pl="Anuluj",ar="إلغاء"}
+clubhouse.strings["navigation.confirm"]={en="Go",fr="Valider",br="Ir",pl="Przejdź",ar="انتقل"}
+clubhouse.strings["navigation.invalidCompact"]={en="Invalid page (1–{pages}).",fr="Page invalide (1–{pages}).",br="Página inválida (1–{pages}).",pl="Nieprawidłowa strona (1–{pages}).",ar="صفحة غير صالحة (1–{pages})."}
+clubhouse.strings["navigation.erase"]={en="Erase",fr="Effacer",br="Apagar",pl="Usuń",ar="حذف"}
+clubhouse.inputBudget = {tokens=4, at=0}
+
+function clubhouse.allowInput(name, closing)
+  if not tfm.get.room.playerList[name] then return false end
+  local now=os.time()
+  if closing then
+    if not clubhouse.hasPanel(name) then return false end
+    clubhouse.inputAt[name]=now+750
+    return true
+  end
+  if now < (clubhouse.inputAt[name] or 0) then return false end
+  local budget=clubhouse.inputBudget
+  budget.tokens=math.min(4,budget.tokens+math.max(0,now-budget.at)/250)
+  budget.at=now
+  if budget.tokens<1 then return false end
+  budget.tokens=budget.tokens-1
+  clubhouse.inputAt[name]=now+750
+  return true
+end
+
+function clubhouse.language(name)
+  local translation = playerLanguage[name] and playerLanguage[name].tr or trad
+  for _, code in ipairs({"fr", "en", "br", "pl", "ar"}) do
+    if lang[code] == translation then return code end
+  end
+  return "en"
+end
+
+function clubhouse.text(name, key, values)
+  local strings = clubhouse.strings[key]
+  local result = strings and (strings[clubhouse.language(name)] or strings.en) or key
+  return (result:gsub("{(%w+)}", function(token) return tostring(values and values[token] or "—") end))
+end
+
+function clubhouse.escape(text)
+  return tostring(text):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;"):gsub("'", "&#39;")
+end
+
+function clubhouse.shorten(text, limit)
+  local count, result = 0, {}
+  for char in tostring(text):gmatch("[%z\1-\127\194-\244][\128-\191]*") do
+    count = count + 1
+    if count > limit then return table.concat(result) .. "…" end
+    result[#result + 1] = char
+  end
+  return table.concat(result)
+end
+
+function clubhouse.each(name, callback)
+  if name then callback(name) else
+    for player in pairs(tfm.get.room.playerList) do callback(player) end
+  end
+end
+
+function clubhouse.state(name, key)
+  clubhouse.views[name] = clubhouse.views[name] or {}
+  local views = clubhouse.views[name]
+  views[key] = views[key] or {images = {}, areas = {}}
+  return views[key]
+end
+
+function clubhouse.clear(name, key)
+  clubhouse.each(name, function(player)
+    local views = clubhouse.views[player]
+    local state = views and views[key]
+    if not state then return end
+    -- Remove ownership first: cleanup may be invoked by a legacy textarea removal.
+    local request=clubhouse.pageRequests[player]
+    if request and request.view==state then clubhouse.closePageInput(player) end
+    views[key] = nil
+    for _, image in pairs(state.images) do tfm.exec.removeImage(image) end
+    for id in pairs(state.areas) do ui.removeTextArea(id, player) end
+  end)
+end
+
+function clubhouse.beginUpdate(name, key)
+  local state = clubhouse.state(name, key)
+  state.drawnAreas, state.drawnImages = {}, {}
+  return state
+end
+
+function clubhouse.hideArea(name, key, id)
+  local state = clubhouse.views[name] and clubhouse.views[name][key]
+  local area = state and state.areaSpecs and state.areaSpecs[id]
+  if area and area.alpha>0 then clubhouse.removeArea(name,key,id);return end
+  if area and area.text ~= "" then
+    ui.updateTextArea(id, "", name)
+    area.text = ""
+  end
+end
+
+function clubhouse.removeArea(name, key, id)
+  local state = clubhouse.views[name] and clubhouse.views[name][key]
+  ui.removeTextArea(id, name)
+  if state then
+    state.areas[id] = nil
+    if state.areaSpecs then state.areaSpecs[id] = nil end
+  end
+end
+
+function clubhouse.endUpdate(name, key)
+  local state = clubhouse.views[name] and clubhouse.views[name][key]
+  if not state or not state.drawnAreas then return end
+  -- LuaJ cannot continue next() after its current key is deleted.
+  -- Collect obsolete slots first, then mutate the ownership tables.
+  local areas, images = {}, {}
+  for id in pairs(state.areas) do
+    if not state.drawnAreas[id] then areas[#areas+1] = id end
+  end
+  for slot in pairs(state.images) do
+    if not state.drawnImages[slot] then images[#images+1] = slot end
+  end
+  for _,id in ipairs(areas) do clubhouse.hideArea(name, key, id) end
+  for _,slot in ipairs(images) do
+    tfm.exec.removeImage(state.images[slot])
+    state.images[slot] = nil
+    if state.imageSpecs then state.imageSpecs[slot] = nil end
+  end
+  state.drawnAreas, state.drawnImages = nil, nil
+end
+
+function clubhouse.imageId(name, key, image, x, y, slot, target, scaleX, scaleY)
+  local state = clubhouse.state(name, key)
+  if state.drawnImages then state.drawnImages[slot] = true end
+  if not image or image == "" then
+    if state.images[slot] then tfm.exec.removeImage(state.images[slot]) end
+    state.images[slot] = nil
+    if state.imageSpecs then state.imageSpecs[slot] = nil end
+    return nil
+  end
+  target, scaleX, scaleY = target or "&1", scaleX or 1, scaleY or 1
+  local signature = table.concat({image, target, x, y, scaleX, scaleY}, "|")
+  state.imageSpecs = state.imageSpecs or {}
+  if state.images[slot] and state.imageSpecs[slot] == signature then return state.images[slot] end
+  local previous = state.images[slot]
+  local id = tfm.exec.addImage(image, target, x, y, name, scaleX, scaleY)
+  if previous then tfm.exec.removeImage(previous) end
+  state.images[slot] = id
+  state.imageSpecs[slot] = id and signature or nil
+  return id
+end
+
+function clubhouse.image(name, key, file, x, y, slot, target, scaleX, scaleY)
+  return clubhouse.imageId(name, key, clubhouse.images[file], x, y, slot or file, target, scaleX, scaleY)
+end
+
+function clubhouse.area(name, key, id, text, x, y, width, height, background, fixed, border, alpha)
+  local state = clubhouse.state(name, key)
+  if state.drawnAreas then state.drawnAreas[id] = true end
+  if alpha == nil then alpha = background and 1 or 0 end
+  background = background or 0x142B2E
+  border = border or background
+  fixed = fixed ~= false
+  -- Transparent backing colors do not affect the rendered area.
+  local signature = table.concat({x,y,width,height,alpha==0 and 0 or background,alpha==0 and 0 or border,alpha,tostring(fixed)}, "|")
+  state.areaSpecs = state.areaSpecs or {}
+  local previous = state.areaSpecs[id]
+  if state.areas[id] and previous and previous.signature == signature then
+    if previous.text ~= text then ui.updateTextArea(id, text, name);previous.text = text end
+    return
+  end
+  state.areas[id] = true
+  state.areaSpecs[id] = {signature=signature, text=text, alpha=alpha}
+  ui.addTextArea(id, text, name, x, y, width, height, background, border, alpha, fixed)
+end
+
+function clubhouse.panel(name, key)
+  if key ~= "score" and key ~= "lobby" then clubhouse.hideLobbyControls(name) end
+  local request=clubhouse.pageRequests[name]
+  if request and clubhouse.views[name] and request.view==clubhouse.views[name][key] then clubhouse.closePageInput(name) end
+  clubhouse.beginUpdate(name, key)
+  local screen = clubhouse.screens[key]
+  clubhouse.area(name, key, screen.base, "", screen.x, screen.y, screen.width, screen.height)
+  if not clubhouse.image(name, key, screen.file, screen.x, screen.y, "background", "~" .. screen.base) then
+    -- A missing hosted frame is explicit and never substituted with the map selector's different layout.
+    clubhouse.area(name, key, screen.base, "", screen.x, screen.y, screen.width, screen.height, 0x142B2E)
+  end
+  local interior = clubhouse.interiors[key]
+  if interior then clubhouse.image(name, key, interior, screen.x, screen.y, "interior", "~" .. screen.base) end
+  local titles = clubhouse.titles[key]
+  local title = titles and (titles[clubhouse.language(name)] or titles.en)
+  if title then clubhouse.image(name, key, title.file, title.x, title.y, "title", "~" .. screen.base) end
+  return screen
+end
+
+-- Match the hosted close rings, independently of translated text and its typeface.
+clubhouse.closeIcons = {
+  settings = {x=595, y=19, width=32, height=25, font_size=18, align="center"},
+  selector = {x=595, y=19, width=32, height=25, font_size=18, align="center"},
+  selector_balls = {x=595, y=19, width=32, height=25, font_size=18, align="center"},
+  menu = {x=165, y=13, width=20, height=20, font_size=14, align="center"},
+  profile = {x=617, y=15, width=24, height=22, font_size=14, align="center"},
+  ranking = {x=697, y=15, width=24, height=22, font_size=14, align="center"},
+  help = {x=607, y=15, width=24, height=22, font_size=14, align="center"},
+  credits = {x=607, y=16, width=24, height=22, font_size=14, align="center"},
+  real_rules = {x=607, y=16, width=24, height=22, font_size=14, align="center"},
+  sync = {x=357, y=16, width=24, height=22, font_size=14, align="center"}
+}
+
+function clubhouse.label(name, key, region, text, event, color)
+  local screen = clubhouse.screens[key]
+  local r = screen.regions[region]
+  if not r then return end
+  local closeIcon = region == "close" and (clubhouse.closeIcons[key] or r.display == "close_icon")
+  if closeIcon then r = clubhouse.closeIcons[key] or r end
+  if key == "selector" or key == "selector_balls" then
+    local layout={};for field,value in pairs(r) do layout[field]=value end;r=layout
+    -- Allow for the native text field's padding inside the thin hosted buttons.
+    if region:match("^select_") or region:match("^vote_") or region == "previous" or region == "next" or region == "page" then
+      r.y=r.y-4;r.height=20
+    end
+    if region == "page" then r.x=r.x+(r.width-80)/2;r.width=80 end
+    if region == "tab_left" or region == "tab_right" then r.y=r.y+2 end
+    if key == "selector_balls" and region == "tab_right" then
+      r.x=r.x+24;r.width=r.width-48;r.font_size=11
+    end
+    if key == "selector" and region:match("^name_") then r.font_size=10 end
+    if region == "previous" or region == "next" then r.y=r.y+2 end
+  elseif (key == "help" or key == "settings") and (region == "previous" or region == "next") then
+    local layout={};for field,value in pairs(r) do layout[field]=value end;r=layout
+    if key == "help" then
+      r.x=region=="previous" and 33 or 483;r.width=136;r.align="center";r.font_size=10
+      r.y=r.y+3;r.height=20
+    else r.y=r.y-3;r.height=20 end
+  end
+  local state = clubhouse.state(name, key)
+  state.ids = state.ids or {}
+  if not state.ids[region] then state.next = (state.next or screen.base) + 1; state.ids[region] = state.next end
+  local value = clubhouse.escape(text or clubhouse.text(name, r.text_key))
+  if event then value = "<a href='event:" .. clubhouse.escape(event) .. "'>" .. value .. "</a>" end
+  value = "<p align='" .. (closeIcon and "center" or r.align or (clubhouse.language(name) == "ar" and "right" or "left")) .. "'><font face='" ..
+    (not closeIcon and clubhouse.language(name) == "ar" and "Arial" or "Verdana") .. "' size='" .. (r.font_size or 11) .. "' color='" ..
+    (color or r.color or "#E3ECE7") .. "'>" .. value .. "</font></p>"
+  clubhouse.area(name, key, state.ids[region], value, screen.x + r.x, screen.y + r.y, r.width, r.height)
+end
+
+function clubhouse.closeLabel(name, key, event)
+  local r = clubhouse.screens[key].regions.close
+  if r then clubhouse.label(name, key, "close", "×", event or "closeWindow") end
+end
+
+function clubhouse.navigation(name, key, page, pages, previous, following)
+  clubhouse.state(name,key).navigation={page=page,pages=pages}
+  clubhouse.label(name, key, "page", clubhouse.text(name, "action.page", {page=page, pages=pages}),pages>2 and "choosePage:"..key or nil,pages>2 and "#DEC18A" or nil)
+  clubhouse.label(name, key, "previous", clubhouse.text(name, "action.previous"), page > 1 and previous or nil, page > 1 and "#E3ECE7" or "#718B83")
+  clubhouse.label(name, key, "next", clubhouse.text(name, "action.next"), page < pages and following or nil, page < pages and "#E3ECE7" or "#718B83")
+end
+
+function clubhouse.closePageInput(name)
+  clubhouse.pageRequests[name]=nil
+  clubhouse.clear(name,"pageInput")
+end
+
+function clubhouse.pageInputValue(name,invalid)
+  local request=clubhouse.pageRequests[name]
+  if not request then return end
+  clubhouse.area(name,"pageInput",97003,"<p align='center'><font face='Verdana' size='12' color='#DEC18A'>"..(request.digits~="" and request.digits or "—").."</font></p>",281,181,237,21)
+  local message=clubhouse.text(name,invalid and "navigation.invalidCompact" or "navigation.prompt",{pages=request.pages})
+  clubhouse.area(name,"pageInput",97002,"<p align='center'><font face='Verdana' size='10' color='"..(invalid and "#EF7777" or "#A9BCB4").."'>"..clubhouse.escape(message).."</font></p>",281,164,237,17)
+end
+
+function clubhouse.choosePage(name,key)
+  local view=clubhouse.views[name] and clubhouse.views[name][key]
+  local navigation=view and view.navigation
+  if not navigation or navigation.pages<=2 then return end
+  if key=="selector_balls" then clubhouse.closeBallCategories(name) end
+  clubhouse.closePageInput(name)
+  clubhouse.nextPageRequest=clubhouse.nextPageRequest+1
+  local id=clubhouse.nextPageRequest
+  clubhouse.pageRequests[name]={id=id,key=key,view=view,pages=navigation.pages,digits="",inputAt=0}
+  clubhouse.area(name,"pageInput",97000,"",266,156,267,87)
+  clubhouse.image(name,"pageInput","01-changement-page-compact-267x87.png",266,156,"background","~97000")
+  local function button(area,label,action,x)
+    clubhouse.area(name,"pageInput",area,"<p align='center'><font face='Verdana' size='11' color='#E3ECE7'><a href='event:pageInput:"..id..":"..action.."'>"..clubhouse.escape(label).."</a></font></p>",x,210,112,21)
+  end
+  button(97031,clubhouse.text(name,"navigation.cancel"),"cancel",283)
+  button(97032,clubhouse.text(name,"navigation.confirm"),"go",406)
+  -- Bind both number rows. Outside page entry, the existing gameplay handlers
+  -- remain in charge; do not unbind digits used by force or consumables.
+  for digit=0,9 do
+    system.bindKeyboard(name,48+digit,true,true)
+    system.bindKeyboard(name,96+digit,true,true)
+  end
+  for _,key in ipairs({8,13,27}) do system.bindKeyboard(name,key,true,true) end
+  clubhouse.pageInputValue(name)
+end
+
+function clubhouse.pageInputCallback(name,callback,keyboard)
+  local id,action=callback:match("^pageInput:(%d+):(%w+)$")
+  local request=clubhouse.pageRequests[name]
+  if not request or request.id~=tonumber(id) then return end
+  local view=clubhouse.views[name] and clubhouse.views[name][request.key]
+  if view~=request.view or not view.navigation or view.navigation.pages<=2 then clubhouse.closePageInput(name);return end
+  if action=="cancel" then clubhouse.closePageInput(name);return end
+  if action=="go" then
+    if not clubhouse.allowInput(name,false) then return end
+    local page=tonumber(request.digits)
+    if not page or page<1 or page>view.navigation.pages then clubhouse.pageInputValue(name,true);return end
+    local key=request.key
+    clubhouse.closePageInput(name)
+    if page==view.navigation.page then return end
+    if key=="help" then clubhouse.document(name,"help",page)
+    elseif key=="selector" and selectMapOpen[name] then selectMapPage[name]=page;selectMapUI(name)
+    elseif key=="selector_balls" and selectBallOpen[name] then selectBallPage[name]=page;selectBallUI(name)
+    elseif key=="ranking" then rankingCallback(name,"rankingPage"..page) end
+  elseif action=="back" or action:match("^%d$") then
+    -- Editing touches only two text areas; expensive page redraws keep the shared gate.
+    local now=os.time()
+    -- Page numbers such as 11 can be typed faster than the click throttle.
+    -- Growth is bounded by the page count; erase still uses the throttle.
+    if now<request.inputAt and not (keyboard and action:match("^%d$")) then return end
+    request.inputAt=now+150
+    if action=="back" then request.digits=request.digits:sub(1,-2)
+    elseif #request.digits<#tostring(request.pages) then request.digits=request.digits..action
+    else return end
+    clubhouse.pageInputValue(name)
+  end
+end
+
+-- Consume page-entry keys before gameplay, while preserving P/L panel toggles.
+function clubhouse.pageInputKey(name,key,down)
+  local request=clubhouse.pageRequests[name]
+  if not request or key==KEYS.PROFILE or key==KEYS.RANK then return false end
+  if not down then return true end
+  local action
+  if key>=48 and key<=57 then action=tostring(key-48)
+  elseif key>=96 and key<=105 then action=tostring(key-96)
+  elseif key==8 then action="back"
+  elseif key==13 then action="go"
+  elseif key==27 then action="cancel" end
+  if action then clubhouse.pageInputCallback(name,"pageInput:"..request.id..":"..action,true) end
+  return true
+end
+
+function clubhouse.document(name, key, page)
+  if not (clubhouse.views[name] and clubhouse.views[name][key]) then closeAllWindows(name)
+  else clubhouse.closePageInput(name) end
+  clubhouse.panel(name, key)
+  clubhouse.closeLabel(name, key)
+  if key == "help" then
+    local pages = clubhouse.documentPages
+    page = math.max(1, math.min(#pages, math.floor(tonumber(page) or 1)))
+    pagesList[name].helpPage = page
+    clubhouse.helpDocument(name, page)
+    clubhouse.navigation(name, key, page, #pages, "prevHelp" .. (page-1), "nextHelp" .. (page+1))
+  elseif key == "credits" then
+    clubhouse.creditsDocument(name)
+  elseif key == "real_rules" then
+    clubhouse.realDocument(name)
+  end
+  clubhouse.endUpdate(name, key)
+end
+
+function clubhouse.launcher(name, id)
+  clubhouse.each(name, function(player)
+    local index = id == 23 and 1 or id == 30 and 2 or 3
+    local b = clubhouse.launchers[index]
+    local key = "launcher" .. id
+    if (id ~= 23 and clubhouse.hasPanel(player)) or (id == 31 and (USER_PERMISSIONS[player] or 1) < 2) or mode ~= "startGame" then
+      clubhouse.clear(player, key);return
+    end
+    -- Center the label across the complete frame, independently of its icon.
+    local buttonY = id == 23 and 22 or b.y
+    local area = 95500 + id
+    if not clubhouse.state(player,key).areas[area] then clubhouse.area(player,key,area,"",b.x,buttonY,b.width,b.height) end
+    clubhouse.image(player, key, b.file,b.x,buttonY,"background","~" .. area)
+    clubhouse.area(player, key, area, "<p align='center'><font face='Verdana' size='11' color='#E3ECE7'><a href='event:" ..
+      b.event .. "'>" .. clubhouse.escape(clubhouse.text(player,b.text_key)) .. "</a></font></p>",
+      b.x+5,buttonY+6,b.width-10,20)
+  end)
+end
+
+function clubhouse.menu(name)
+  if mode ~= "startGame" then return end
+  if not (clubhouse.views[name] and clubhouse.views[name].menu) then closeAllWindows(name) end
+  clubhouse.clear(name, "launcher23")
+  clubhouse.panel(name, "menu")
+  clubhouse.closeLabel(name, "menu", "menuClose")
+  for i,event in ipairs({"howToPlay","realmode","ranking","credits"}) do clubhouse.label(name,"menu","item_" .. i,nil,event) end
+  clubhouse.endUpdate(name, "menu")
+end
+
+function clubhouse.clearPanels(name)
+  clubhouse.each(name,function(player)
+    for key in pairs(clubhouse.screens) do
+      if key ~= "lobby" and key ~= "score" and key ~= "victory" and key ~= "podium" then clubhouse.clear(player,key) end
+    end
+    clubhouse.launcher(player,23)
+    clubhouse.restoreLobbyControls(player)
+  end)
+end
+
+function clubhouse.lobby(name)
+  if mode ~= "startGame" then return end
+  clubhouse.each(name,function(player)
+    clubhouse.clear(player,"lobby")
+    -- A transparent full-screen textarea still intercepts clicks on the lobby controls.
+    -- Ground-layer images need no textarea; remove the old overlay on every refresh.
+    ui.removeTextArea(92999,player)
+    -- Keep the image origin inside the lobby while retaining the same overscan.
+    -- Center (400,165), scale .75 and anchors .5 produce bounds (-800,-510,2400,1350).
+    -- Ground depth keeps mice and buttons above the backdrop.
+    clubhouse.state(player,"lobby").images.background = tfm.exec.addImage(
+      clubhouse.images["01-lobby-details-v2-3200x1800.png"], "_1000", 400, 165, player,
+      0.75, 0.75, 0, 1, 0.5, 0.5)
+    clubhouse.image(player,"lobby","18-logo-volley.png",165,20,"logo","_1001")
+    clubhouse.image(player,"lobby","19-logo-clubhouse.png",455,24,"clubhouse","_1002")
+  end)
+end
+
+function clubhouse.joinArea(id, text, name, x, y, width, height, background, border, alpha, fixed)
+  local event = tostring(text):match("event:([^'\"]+)")
+  local action, team
+  if event then action, team = event:match("^(%a+)Team(%a+)%d+$") end
+  if width ~= 150 or height ~= 40 or not team then
+    return ui.addTextArea(id,text,name,x,y,width,height,background,border,alpha,fixed)
+  end
+  local occupied = action == "leave"
+  local filename
+  for _, asset in ipairs(clubhouse.joins.assets) do
+    if asset.team == team:lower() and asset.state == (occupied and "occupied" or "free") then filename=asset.file; break end
+  end
+  clubhouse.joinAreas[id] = {text=text,x=x,y=y,width=width,height=height,background=background,border=border,alpha=alpha,fixed=fixed}
+  clubhouse.each(name,function(player)
+    local key="join" .. id
+    if clubhouse.hasPanel(player) then clubhouse.clear(player,key);return end
+    local signature=text..clubhouse.language(player)..x..":"..y
+    local existing=clubhouse.views[player] and clubhouse.views[player][key]
+    if existing and existing.signature==signature then return end
+    local label = occupied and (text:match("'>[^<]*$") or ""):sub(3) or clubhouse.text(player,"action.join")
+    if occupied and label == "" then label = text:gsub("<[^>]*>","") end
+    label = clubhouse.shorten(label,18)
+    local rendered = clubhouse.escape(label)
+    if not occupied or text:find(">" .. player,1,true) then rendered="<a href='event:" .. event .. "'>" .. rendered .. "</a>" end
+    clubhouse.image(player,key,filename,x,y,"background","~" .. id)
+    clubhouse.area(player,key,id,"<p align='center'><font size='" .. (occupied and 10 or 12) .. "' color='#E3ECE7'>" .. rendered .. "</font></p>",x+18,y+9,116,20)
+    clubhouse.state(player,key).signature=signature
+  end)
+end
+
+function clubhouse.hasPanel(name)
+  local views=clubhouse.views[name] or {}
+  for key in pairs(clubhouse.screens) do
+    if key~="lobby" and key~="score" and views[key] then return true end
+  end
+  return false
+end
+
+function clubhouse.lobbyTimer(name)
+  clubhouse.each(name,function(player)
+    if mode~="startGame" or clubhouse.hasPanel(player) then
+      clubhouse.clear(player,"lobbyTimer")
+      return
+    end
+    clubhouse.area(player,"lobbyTimer",7,"<p align='center'><font size='18' color='#E3ECE7'>" .. string.format("%d",gameStats.initTimer) .. "</font></p>",375,65,50,25)
+  end)
+end
+
+function clubhouse.hideLobbyControls(name)
+  clubhouse.clear(name,"lobbyTimer")
+  for id in pairs(clubhouse.joinAreas) do clubhouse.clear(name,"join"..id) end
+  clubhouse.clear(name,"launcher30");clubhouse.clear(name,"launcher31")
+end
+
+function clubhouse.restoreLobbyControls(name)
+  if not tfm.get.room.playerList[name] or mode~="startGame" or clubhouse.hasPanel(name) then return end
+  clubhouse.lobbyTimer(name)
+  for id,r in pairs(clubhouse.joinAreas) do clubhouse.joinArea(id,r.text,name,r.x,r.y,r.width,r.height,r.background,r.border,r.alpha,r.fixed) end
+  clubhouse.launcher(name,30);clubhouse.launcher(name,31)
+end
+
+function clubhouse.removeLobby()
+  clubhouse.each(nil,function(player)
+    clubhouse.clear(player,"launcher23")
+    clubhouse.clear(player,"menu")
+    clubhouse.clear(player,"lobby")
+    clubhouse.clear(player,"lobbyTimer")
+    for id in pairs(clubhouse.joinAreas) do clubhouse.clear(player,"join" .. id) end
+  end)
+  clubhouse.joinAreas = {}
+end
+
+function clubhouse.settings(name)
+  if not settings[name] or (USER_PERMISSIONS[name] or 1) < 2 then return end
+  clubhouse.panel(name,"settings")
+  clubhouse.closeLabel(name,"settings")
+  local page=pagePlayerSettings[name] == 2 and 2 or 1
+  if not settingsMode[name] or page~=1 then clubhouse.clear(name,"dropdown_modes") end
+  if not settingsMode[name] or page~=2 then clubhouse.clear(name,"dropdown_map_sizes") end
+  clubhouse.label(name,"settings","tab_left",nil,"prevSettings1",page==1 and "#DEC18A" or "#A9BCB4")
+  clubhouse.label(name,"settings","tab_right",nil,"nextSettings2",page==2 and "#DEC18A" or "#A9BCB4")
+  local labels=page==1 and {"mode","randomball","randommap","two_balls"} or {"map_size","consumables","three_balls","minimalist"}
+  local options=page==1 and {"mode","randomBall","randomMap","twoBalls"} or {"mapType","consumables","threeBalls","minimalist"}
+  local events=page==1 and {"openMode","randomball","randommap","twoballs"} or {"openMapType","consumables","threeballs","minimalist"}
+  local modeKeys={"mode.normal","mode.four","mode.three","mode.two","mode.real"}
+  local sizeKeys={"size.small","size.large","size.extra_large"}
+  for i=1,4 do
+    clubhouse.label(name,"settings","label_"..i,clubhouse.text(name,"settings."..labels[i]))
+    local value=clubhouse.text(name,globalSettings[options[i]] and "state.enabled" or "state.disabled")
+    if i==1 then
+      local values=page==1 and getModesText() or getMapTypesText()
+      for j,v in ipairs(values) do
+        if tostring(globalSettings[options[i]]):lower()==v:lower() then value=clubhouse.text(name,(page==1 and modeKeys or sizeKeys)[j]) end
+      end
+      if settingsMode[name] then events[i]=page==1 and "closeMode" or "closeMapType" end
+    end
+    local available = not ((i==3 and page==1 and gameStats.realMode) or (i==1 and page==2 and (gameStats.teamsMode or gameStats.twoTeamsMode or gameStats.realMode)))
+    clubhouse.label(name,"settings","action_"..i,value,available and events[i] or nil,available and "#E3ECE7" or "#718B83")
+  end
+  clubhouse.navigation(name,"settings",page,2,"prevSettings1","nextSettings2")
+  if settingsMode[name] then
+    local key=page==1 and "dropdown_modes" or "dropdown_map_sizes"
+    local popup=clubhouse.screens[key]
+    local screen=clubhouse.screens.settings
+    local state=clubhouse.state(name,"settings")
+    for region,id in pairs(state.ids or {}) do
+      local r=screen.regions[region]
+      if screen.x+r.x+r.width>popup.x and screen.x+r.x<popup.x+popup.width and screen.y+r.y+r.height>popup.y and screen.y+r.y<popup.y+popup.height then
+        clubhouse.removeArea(name,"settings",id)
+      end
+    end
+    clubhouse.panel(name,key)
+    for i,k in ipairs(page==1 and modeKeys or sizeKeys) do
+      clubhouse.label(name,key,"option_"..i,clubhouse.text(name,k),(page==1 and "setMode" or "setMapType")..i)
+    end
+    clubhouse.endUpdate(name,key)
+  end
+  clubhouse.endUpdate(name,"settings")
+end
+
+function clubhouse.ballCategory(name)
+  local state=clubhouse.ballCategoryState[name]
+  if not state then
+    state={selected="collection",pages={classic=1,collection=1,worldcup=1}}
+    clubhouse.ballCategoryState[name]=state
+  end
+  return state
+end
+
+function clubhouse.ballItems(name,category)
+  category=category or clubhouse.ballCategory(name).selected
+  local items,indices={},{}
+  for index,ball in ipairs(balls) do
+    if (ball.category or "classic")==category then
+      indices[#indices+1]=index
     end
   end
+  table.sort(indices,function(a,b)
+    local first,second=balls[a].categoryOrder or a,balls[b].categoryOrder or b
+    return first==second and a<b or first<second
+  end)
+  for _,index in ipairs(indices) do items[#items+1]=balls[index] end
+  return items,indices
+end
 
-  table.sort(playersSync, function(a, b) return a.sync < b.sync end)
-
-  local buffer = {}
-  local r = 00
-  local g = 00
-
-  for i = 1, 5 do
-    r = math.min(255, playersSync[i].sync)
-    g = math.max(0, (255 - playersSync[i].sync))
-    local hexColor = string.format("%02x%02x00", r, g)
-
-    buffer[#buffer + 1] = string.format(
-      "<p align='center'><font size='+6' color='#%s'><a href='event:sync%s'>%s</a></p><br>",
-      hexColor,
-      playersSync[i].name,
-      playersSync[i].name
-    )
+function clubhouse.ballCategoryLabel(name)
+  local view=clubhouse.views[name] and clubhouse.views[name].selector_balls
+  if not view then return end
+  local text=clubhouse.text(name,"tab.balls").." · "..clubhouse.text(name,"ball.category.label").." / "..clubhouse.text(name,"ball.category."..clubhouse.ballCategory(name).selected)
+  clubhouse.label(name,"selector_balls","tab_right",text,
+    view.categoryMenu and "ballCategoriesClose" or "ballCategoriesOpen","#DEC18A")
+  local screen=clubhouse.screens.selector_balls
+  local r=screen.regions.tab_right
+  local available=0
+  for _,key in ipairs(clubhouse.ballCategoryKeys) do
+    if #clubhouse.ballItems(name,key)>0 then available=available+1 end
   end
+  for i,direction in ipairs({"previous","next"}) do
+    local arrow=i==1 and "←" or "→"
+    if available>1 then arrow="<a href='event:ballCategory:"..direction.."'>"..arrow.."</a>" end
+    clubhouse.area(name,"selector_balls",97610+i,
+      "<p align='center'><font face='Verdana' size='15' color='"..(available>1 and "#DEC18A" or "#718B83").."'>"..arrow.."</font></p>",
+      screen.x+r.x+(i==1 and -2 or r.width-24),screen.y+r.y-1,26,25)
+  end
+end
 
-  ui.addWindow(24,
-    "<p align='center'> <font size='+6' color = '#babd2f'>Select player sync<br>(click on player name to select the sync)</p><br>" ..
-    table.concat(buffer, ''),
-    name, 300, 70, 400, 250, 0.8, false, true, playerLanguage[name].tr.closeUIText)
+function clubhouse.closeBallCategories(name)
+  local view=clubhouse.views[name] and clubhouse.views[name].selector_balls
+  if not view or not view.categoryMenu then return end
+  view.categoryMenu=nil
+  for id=97600,97603 do clubhouse.removeArea(name,"selector_balls",id) end
+  if view.images.categoryMenu then tfm.exec.removeImage(view.images.categoryMenu);view.images.categoryMenu=nil end
+  clubhouse.ballCategoryLabel(name)
+end
+
+function clubhouse.ballCategoryCallback(name,callback)
+  if not selectBallOpen[name] or not (clubhouse.views[name] and clubhouse.views[name].selector_balls) then return end
+  if callback=="ballCategoriesClose" then clubhouse.closeBallCategories(name);return end
+  if callback=="ballCategoriesOpen" then
+    clubhouse.closePageInput(name)
+    local view=clubhouse.views[name].selector_balls
+    if view.categoryMenu then return end
+    view.categoryMenu=true
+    local screen=clubhouse.screens.selector_balls
+    local x,y=screen.x+435,screen.y+89
+    clubhouse.area(name,"selector_balls",97600,"",x,y,190,98)
+    clubhouse.image(name,"selector_balls","30-dropdown-map-sizes-190x98.png",x,y,"categoryMenu","~97600")
+    for i,key in ipairs(clubhouse.ballCategoryKeys) do
+      local items=clubhouse.ballItems(name,key)
+      local selected=clubhouse.ballCategory(name).selected==key
+      local text=clubhouse.escape(clubhouse.text(name,"ball.category."..key)).." ("..#items..")"
+      local color=#items==0 and "#718B83" or selected and "#DEC18A" or "#E3ECE7"
+      text="<font color='"..color.."'>"..text.."</font>"
+      if #items>0 then text="<a href='event:ballCategory:"..key.."'>"..text.."</a>" end
+      if selected then text="<b>"..text.."</b>" end
+      clubhouse.area(name,"selector_balls",97600+i,
+        "<p align='center'><font face='"..(clubhouse.language(name)=="ar" and "Arial" or "Verdana").."' size='11' color='"..
+        color.."'>"..text.."</font></p>",x+10,y+9+(i-1)*26,170,23)
+    end
+    clubhouse.ballCategoryLabel(name)
+    return
+  end
+  local category=callback:match("^ballCategory:(%a+)$")
+  local state=clubhouse.ballCategory(name)
+  if category=="previous" or category=="next" then
+    local step=category=="previous" and -1 or 1
+    local keys=clubhouse.ballCategoryKeys
+    local current=1
+    for i,key in ipairs(keys) do if key==state.selected then current=i;break end end
+    category=state.selected
+    for offset=1,#keys do
+      local candidate=keys[(current-1+step*offset)%#keys+1]
+      if #clubhouse.ballItems(name,candidate)>0 then category=candidate;break end
+    end
+  end
+  if category~="classic" and category~="collection" and category~="worldcup" then return end
+  if #clubhouse.ballItems(name,category)==0 then return end
+  if state.selected==category then clubhouse.closeBallCategories(name);return end
+  state.pages[state.selected]=selectBallPage[name] or 1
+  state.selected=category
+  selectBallPage[name]=state.pages[category] or 1
+  selectBallUI(name)
+end
+
+-- Update just the five actions when the shared map/ball cooldown expires.
+function clubhouse.selectorActions(name,isBall)
+  local key=isBall and "selector_balls" or "selector"
+  if not (clubhouse.views[name] and clubhouse.views[name][key]) then return end
+  local items,indices
+  if isBall then items,indices=clubhouse.ballItems(name) else items=configSelectMap() end
+  local page=(isBall and selectBallPage or selectMapPage)[name] or 1
+  local enabled=(USER_PERMISSIONS[name] or 1)>1 and customMapCommand[name] and mode=="startGame" and not gameStats.realMode
+  for i=1,5 do
+    local index=(page-1)*5+i
+    if items[index] then
+      local selectedIndex=isBall and indices[index] or index
+      local selected=isBall and gameStats.customBall and gameStats.customBallId==selectedIndex or not isBall and gameStats.isCustomMap and gameStats.customMapIndex==index
+      clubhouse.label(name,key,"select_"..i,clubhouse.text(name,selected and (isBall and "ball.selected" or "map.selected") or "action.select"),
+        not selected and enabled and ((isBall and "setball" or "setmap")..selectedIndex) or nil,selected and "#DEC18A" or enabled and "#E3ECE7" or "#718B83")
+    end
+  end
+end
+
+function clubhouse.selectionCooldown(name)
+  customMapCommand[name]=false
+  if clubhouse.selectionTimers[name] then removeTimer(clubhouse.selectionTimers[name]) end
+  clubhouse.selectionTimers[name]=addTimer(function()
+    clubhouse.selectionTimers[name]=nil
+    if not tfm.get.room.playerList[name] then return end
+    customMapCommand[name]=true
+    clubhouse.selectorActions(name,false)
+    clubhouse.selectorActions(name,true)
+  end,2000,1,"clubhouseSelection:"..name)
+end
+
+function clubhouse.selector(name, isBall)
+  local key=isBall and "selector_balls" or "selector"
+  if not (clubhouse.views[name] and clubhouse.views[name][key]) then removeSelectUI(name) end
+  clubhouse.closePageInput(name)
+  if isBall then clubhouse.closeBallCategories(name) end
+  clubhouse.clear(name,isBall and "selector" or "selector_balls")
+  local s=clubhouse.panel(name,key)
+  clubhouse.closeLabel(name,key)
+  local items=isBall and clubhouse.ballItems(name) or configSelectMap()
+  local pages=math.max(1,math.ceil(#items/5))
+  local state=isBall and selectBallPage or selectMapPage
+  local page=math.max(1,math.min(pages,math.floor(tonumber(state[name]) or 1)));state[name]=page
+  if isBall then local category=clubhouse.ballCategory(name);category.pages[category.selected]=page end
+  clubhouse.label(name,key,"tab_left",nil,isBall and "selectMap" or nil,not isBall and "#DEC18A" or "#A9BCB4")
+  if isBall then clubhouse.ballCategoryLabel(name)
+  else clubhouse.label(name,key,"tab_right",nil,"selectBall","#A9BCB4") end
+  for i=1,5 do
+    local index=(page-1)*5+i;local item=items[index]
+    if item then
+      local title=isBall and item.name or item[3]
+      clubhouse.label(name,key,"name_"..i,clubhouse.shorten(title,isBall and 38 or 18),not isBall and ("map"..item[3]) or nil)
+      if not isBall then
+        local vote=canVote[name] and mode=="startGame" and not gameStats.realMode
+        clubhouse.label(name,key,"vote_"..i,clubhouse.text(name,"action.vote",{count=showMapVotes(items,index)}),vote and "votemap"..index or nil,vote and "#E3ECE7" or "#718B83")
+      end
+      local r=s.regions["preview_"..i];local image=isBall and item.image or item[6]
+      if image and image~="" then
+        local w=isBall and (item.size or 40) or 100;local h=isBall and w or 43
+        local view=clubhouse.state(name,key)
+        -- Keep previews above the opaque frame and owned by this panel across map changes.
+        clubhouse.imageId(name,key,image,s.x+r.x+math.floor((r.width-w)/2),s.y+r.y+math.floor((r.height-h)/2),"preview_"..i,"~"..view.ids["name_"..i])
+      end
+    end
+  end
+  if isBall and #items==0 then clubhouse.label(name,key,"name_3",clubhouse.text(name,"ball.category.empty")) end
+  clubhouse.selectorActions(name,isBall)
+  clubhouse.navigation(name,key,page,pages,(isBall and "prevSelectBall" or "prevSelectMap")..(page-1),(isBall and "nextSelectBall" or "nextSelectMap")..(page+1))
+  clubhouse.endUpdate(name,key)
+end
+
+function clubhouse.sync(name)
+  if not (clubhouse.views[name] and clubhouse.views[name].sync) then closeAllWindows(name) end
+  clubhouse.panel(name,"sync");clubhouse.closeLabel(name,"sync")
+  clubhouse.label(name,"sync","instruction")
+  local candidates={}
+  for player,data in pairs(tfm.get.room.playerList) do
+    if not player:find("*",1,true) then candidates[#candidates+1]={name=player,latency=math.max(0,tonumber(data.averageLatency) or 0)} end
+  end
+  table.sort(candidates,function(a,b) return a.latency==b.latency and a.name<b.name or a.latency<b.latency end)
+  if #candidates==0 then clubhouse.label(name,"sync","empty");clubhouse.endUpdate(name,"sync");return end
+  for i=1,math.min(5,#candidates) do
+    clubhouse.label(name,"sync","name_"..i,clubhouse.shorten(candidates[i].name,30),"sync"..candidates[i].name)
+    clubhouse.label(name,"sync","ping_"..i,clubhouse.text(name,"sync.latency",{latency=candidates[i].latency}))
+  end
+  clubhouse.endUpdate(name,"sync")
+end
+
+function clubhouse.refresh(name)
+  closeAllWindows(name)
+  clubhouse.launcher(name,23);clubhouse.launcher(name,30);clubhouse.launcher(name,31)
+  if mode=="startGame" then
+    clubhouse.lobby(name)
+    for id,r in pairs(clubhouse.joinAreas) do clubhouse.joinArea(id,r.text,name,r.x,r.y,r.width,r.height,r.background,r.border,r.alpha,r.fixed) end
+  end
+end
+
+function clubhouse.configureCopy()
+  for _,code in ipairs({"fr","en","br","pl","ar"}) do
+    local language=lang[code]
+    local function t(key) return clubhouse.strings[key][code] end
+    local profile=language.profile
+    for field,key in pairs({title="title.profile",close="action.close",rank="profile.rank",unranked="state.unranked",matches="profile.matches",wins="profile.wins",rate="profile.rate",trophies="profile.trophies",session="profile.session",show="action.show_trophy",locked="state.locked_trophy"}) do profile[field]=t(key) end
+    profile.quantity=t("profile.trophy_count"):gsub("{count}","%%d")
+    profile.notFound=t("profile.player_not_found");profile.ambiguous=t("profile.ambiguous")
+    profile.modes={t("mode.normal"),t("mode.two"),t("mode.three"),t("mode.four"),t("mode.real")}
+    profile.roles={t("role.player"),t("role.admin"),t("role.temporary"),t("role.inactive"),t("role.permanent")}
+    local ranking=language.ranking
+    for field,key in pairs({title="title.ranking",player="ranking.player",matches="ranking.matches",rate="ranking.rate",findMe="action.find_me"}) do ranking[field]=t(key) end
+    ranking.players=t("ranking.total"):gsub("{count}","%%d")
+    ranking.you=t("ranking.your_rank"):gsub("{rank}","")
+    ranking.empty=t("state.empty")
+    ranking.teams={t("team.short_red"),t("team.short_blue"),t("team.short_yellow"),t("team.short_green")}
+    language.previousMessage=t("action.previous");language.nextMessage=t("action.next")
+  end
+end
+
+function clubhouse.guardCallback(name, callback)
+  if type(callback) ~= "string" or #callback>256 then return true end
+  local settingsAction = ({openMode=true,closeMode=true,openMapType=true,closeMapType=true,twoballs=true,threeballs=true,
+    randomball=true,randommap=true,consumables=true,minimalist=true})[callback] or callback:match("^setMode") or
+    callback:match("^setMapType") or callback:match("^nextSettings") or callback:match("^prevSettings")
+  if settingsAction and ((USER_PERMISSIONS[name] or 1)<2 or not settings[name]) then return true end
+  local action,team,index=callback:match("^(%a+)Team(%a+)(%d+)$")
+  if action=="join" or action=="leave" then
+    if clubhouse.hasPanel(name) then return true end
+    index=tonumber(index)
+    local roster=({Red=playersRed,Blue=playersBlue,Green=playersGreen,Yellow=playersYellow})[team]
+    if team=="Blue" then index=teamBlueIndex(index) end
+    if not roster or not index or not roster[index] then return true end
+  end
+  if callback:match("^nextSelectMap") or callback:match("^prevSelectMap") then return not selectMapOpen[name] end
+  if callback:match("^nextSelectBall") or callback:match("^prevSelectBall") then return not selectBallOpen[name] end
+  return false
+end
+
+function clubhouse.clearPlayer(name)
+  clubhouse.pageRequests[name]=nil
+  clubhouse.ballCategoryState[name]=nil
+  if clubhouse.selectionTimers[name] then removeTimer(clubhouse.selectionTimers[name]);clubhouse.selectionTimers[name]=nil end
+  clubhouse.inputAt[name]=nil
+  local views=clubhouse.views[name]
+  if views then
+    local keys={};for key in pairs(views) do keys[#keys+1]=key end
+    for _,key in ipairs(keys) do clubhouse.clear(name,key) end
+  end
+  clubhouse.views[name]=nil
+end
+
+function clubhouse.reset()
+  local names={};for name in pairs(clubhouse.views) do names[#names+1]=name end
+  for _,name in ipairs(names) do clubhouse.clearPlayer(name) end
+  clubhouse.joinAreas={};clubhouse.scoreAreas={}
+end
+
+function clubhouse.newGame()
+  clubhouse.each(nil,function(name)
+    closeAllWindows(name)
+    clubhouse.clear(name,"victory")
+    clubhouse.clear(name,"score")
+  end)
+  if mode=="startGame" then clubhouse.lobby() else clubhouse.removeLobby() end
+end
+
+function clubhouse.drawScores(entries)
+  -- Frames and numbers share map coordinates, so neither follows the camera.
+  clubhouse.each(nil,function(player)
+    clubhouse.beginUpdate(player,"score")
+    for slot,entry in ipairs(entries) do
+      local x = entry.x
+      -- Cover the legacy grounds within their layer, below mice and shaman objects.
+      clubhouse.image(player,"score","02-score-couverture-100x106.png",x,-8,"score"..slot,"_1000")
+      clubhouse.area(player,"score",96100+slot,
+        "<p align='center'><font face='Verdana' size='30' color='"..entry.color.."'>"..tostring(entry.value).."</font></p>",
+        x+8,29,84,43,nil,false)
+      if entry.detail then
+        clubhouse.area(player,"score",96200+slot,
+          "<p align='center'><font size='20' color='"..entry.color.."'>"..entry.detail.."</font></p>",entry.detailX,20,100,30)
+      end
+    end
+    clubhouse.endUpdate(player,"score")
+  end)
+end
+
+function clubhouse.winner()
+  clubhouse.each(nil,function(name)
+    closeAllWindows(name)
+    clubhouse.panel(name,"victory")
+    local team
+    if gameStats.teamsMode or gameStats.threeTeamsMode then
+      local text=messageWinners[1] or ""
+      team = text:find("<r>",1,true) and "red" or text:find("<bv>",1,true) and "blue" or text:find("<j>",1,true) and "yellow" or text:find("<vp>",1,true) and "green"
+      if not team then
+        local detected=getTeamName(text)
+        team=detected and detected:lower()
+      end
+    else team=teamsScores.red>=gameStats.winscore and "red" or "blue" end
+    local detail=team and clubhouse.strings["team."..team] and clubhouse.text(name,"victory.winner",{team=clubhouse.text(name,"team."..team)}) or
+      tostring(messageWinners[1] or ""):gsub("<[^>]+>","")
+    clubhouse.label(name,"victory","detail",detail)
+    clubhouse.endUpdate(name,"victory")
+  end)
+end
+
+
+
+--[[ src/ui/clubhouseDocuments.lua ]]--
+
+do
+(function()
+-- Structured text for the existing Clubhouse document frames.
+local function documentStrings(key, fr, en, br, pl, ar)
+  clubhouse.strings[key] = {fr=fr, en=en, br=br, pl=pl, ar=ar}
+end
+
+documentStrings("profile.developer_main", "Développeur (principal)", "Developer (main)", "Desenvolvedor (principal)", "Deweloper (główny)", "مطوّر (رئيسي)")
+documentStrings("profile.developer_second", "Développeur (secondaire)", "Developer (secondary)", "Desenvolvedor (secundário)", "Deweloper (drugi)", "مطوّر (ثانوي)")
+documentStrings("docs.help.1", "Les premiers échanges", "Your first rally", "Sua primeira troca", "Pierwsza wymiana", "تبادلك الأول")
+documentStrings("docs.help.2", "Le lobby et les permissions", "Lobby and permissions", "Lobby e permissões", "Lobby i uprawnienia", "الردهة والصلاحيات")
+documentStrings("docs.help.3", "Tes commandes essentielles", "Essential player commands", "Comandos essenciais", "Podstawowe komendy", "أوامر اللاعب الأساسية")
+documentStrings("docs.help.4", "Cartes, ballons et couronnes", "Maps, balls and crowns", "Mapas, bolas e coroas", "Mapy, piłki i korony", "الخرائط والكرات والتيجان")
+documentStrings("docs.help.5", "Configurer le salon", "Set up the room", "Configure a sala", "Ustawienia pokoju", "إعداد الغرفة")
+documentStrings("docs.help.6", "Gérer le temps et le lobby", "Timers and lobby", "Tempo e lobby", "Czas i lobby", "المؤقت والردهة")
+documentStrings("docs.help.7", "Terrain, ballon et score", "Court, ball and score", "Quadra, bola e placar", "Boisko, piłka i wynik", "الملعب والكرة والنتيجة")
+documentStrings("docs.help.8", "Jouer en équipes", "Team modes", "Modos em equipe", "Tryby drużynowe", "أوضاع الفرق")
+documentStrings("docs.help.9", "Personnaliser la partie", "Match options", "Opções da partida", "Opcje meczu", "خيارات المباراة")
+documentStrings("docs.help.10", "Force et synchronisation", "Strength and synchronization", "Força e sincronização", "Siła i synchronizacja", "القوة والمزامنة")
+
+documentStrings("docs.objective.title", "Le but du jeu", "The objective", "O objetivo", "Cel gry", "هدف اللعبة")
+documentStrings("docs.transform.title", "Espace : renvoyer", "Space: return the ball", "Espaço: devolver", "Spacja: odbij piłkę", "المسافة: أعد الكرة")
+documentStrings("docs.join.title", "Rejoindre une équipe", "Join a team", "Entre em uma equipe", "Dołącz do drużyny", "انضم إلى فريق")
+documentStrings("docs.shortcuts.title", "P : profil · L : classement", "P: profile · L: ranking", "P: perfil · L: ranking", "P: profil · L: ranking", "P: الملف · L: الترتيب")
+documentStrings("docs.creator.title", "Le Room Creator", "The Room Creator", "O Room Creator", "Room Creator", "منشئ الغرفة")
+documentStrings("docs.maps.title", "Choisir une carte", "Choose a map", "Escolha um mapa", "Wybierz mapę", "اختر خريطة")
+documentStrings("docs.balls.title", "Choisir un ballon", "Choose a ball", "Escolha uma bola", "Wybierz piłkę", "اختر كرة")
+documentStrings("docs.permissions.title", "Droits et disponibilité", "Permissions and availability", "Direitos e disponibilidade", "Uprawnienia i dostępność", "الصلاحيات والتوفر")
+
+documentStrings("docs.objective", "Garde le ballon en jeu de ton côté du filet. La victoire dépend du mode et des réglages du salon.", "Keep the ball off the floor on your side. Win conditions depend on the mode and room settings.", "Evite que a bola toque o chão do seu lado. A vitória depende do modo e dos ajustes da sala.", "Nie pozwól piłce dotknąć ziemi po twojej stronie. Zwycięstwo zależy od trybu i ustawień pokoju.", "امنع الكرة من لمس الأرض في جهتك. تتحدد شروط الفوز حسب الوضع وإعدادات الغرفة.")
+documentStrings("docs.transform", "Appuie sur Espace pour te transformer et renvoyer le ballon. La transformation est temporaire.", "Press Space to transform and return the ball. Your transformation lasts a short time.", "Pressione Espaço para se transformar e devolver a bola. A transformação é temporária.", "Naciśnij Spację, by się przemienić i odbić piłkę. Przemiana trwa krótko.", "اضغط المسافة للتحول وإعادة الكرة. يستمر التحول وقتًا قصيرًا.")
+documentStrings("docs.join", "Dans le lobby, clique sur une place libre. Les places occupées affichent le pseudo du joueur.", "Click an empty lobby slot to join. Occupied slots display the player's name.", "Clique em uma vaga no lobby. As vagas ocupadas mostram o nome do jogador.", "Kliknij wolne miejsce w lobby. Zajęte miejsca wyświetlają nazwę gracza.", "انقر مكانًا فارغًا في الردهة للانضمام. تعرض الأماكن المشغولة أسماء اللاعبين.")
+documentStrings("docs.shortcuts", "Ouvre ton profil avec P et le classement avec L. Les statistiques concernent la session actuelle.", "Open your profile with P and the room ranking with L. Stats cover the current session.", "P abre seu perfil; L abre o ranking da sala. As estatísticas são da sessão atual.", "P otwiera profil, a L ranking pokoju. Statystyki dotyczą bieżącej sesji.", "يفتح P ملفك، ويفتح L ترتيب الغرفة. الإحصاءات تخص الجلسة الحالية.")
+documentStrings("docs.creator", "Le premier joueur éligible reçoit ce rôle et au moins les droits de niveau 2. Aucun transfert automatique.", "The first eligible player gets this role and at least level 2 rights. It does not transfer automatically.", "O primeiro jogador elegível recebe o cargo e direitos de nível 2 ou mais. Não há transferência automática.", "Pierwszy uprawniony gracz otrzymuje tę rolę i co najmniej poziom 2. Rola nie przechodzi automatycznie.", "يحصل أول لاعب مؤهل على هذا الدور وصلاحيات المستوى 2 على الأقل. لا ينتقل الدور تلقائيًا.")
+documentStrings("docs.maps", "Le sélecteur propose Select et Vote. Tu peux aussi consulter !maps et voter avec !votemap [index].", "The map selector offers Select and Vote. Use !maps to browse and !votemap [index] to vote.", "O seletor de mapas oferece Select e Vote. Consulte !maps e vote com !votemap [index].", "Wybór map oferuje Select i Vote. Zobacz !maps i głosuj przez !votemap [index].", "يوفر محدد الخرائط الاختيار والتصويت. استخدم !maps للقائمة و!votemap [index] للتصويت.")
+documentStrings("docs.balls", "Les ballons proposent uniquement Select. Consulte !balls pour voir la liste des ballons.", "Balls offer Select only. Use !balls to view the available balls.", "As bolas oferecem apenas Select. Use !balls para ver as bolas disponíveis.", "Piłki mają tylko opcję Select. Użyj !balls, by zobaczyć dostępne piłki.", "الكرات تتيح الاختيار فقط. استخدم !balls لعرض الكرات المتاحة.")
+documentStrings("docs.permissions", "Les actions disponibles dépendent de tes droits, du mode et de l'état de la partie.", "Available actions depend on your rights, the mode and the current match state.", "As ações disponíveis dependem dos seus direitos, do modo e do estado da partida.", "Dostępne działania zależą od uprawnień, trybu i stanu meczu.", "تعتمد الإجراءات المتاحة على صلاحياتك والوضع وحالة المباراة.")
+
+documentStrings("docs.real.transform.title", "3 transformations", "3 transformations", "3 transformações", "3 przemiany", "3 تحولات")
+documentStrings("docs.real.serve.title", "Le service", "Serving", "O saque", "Zagrywka", "الإرسال")
+documentStrings("docs.real.out_no_touch.title", "Sortie sans transformation", "Out: no transformation", "Fora: sem transformação", "Aut bez przemiany", "خروج دون تحول")
+documentStrings("docs.real.out_touch.title", "Sortie après transformation", "Out: after transformation", "Fora: após transformação", "Aut po przemianie", "خروج بعد التحول")
+documentStrings("docs.real.outside.title", "7 secondes hors du terrain", "7 seconds off the court", "7 segundos fora da quadra", "7 sekund poza boiskiem", "7 ثوانٍ خارج الملعب")
+documentStrings("docs.real.force.title", "Touches 1 · 2 · 3 · 4", "Keys 1 · 2 · 3 · 4", "Teclas 1 · 2 · 3 · 4", "Klawisze 1 · 2 · 3 · 4", "المفاتيح 1 · 2 · 3 · 4")
+documentStrings("docs.real.transform", "Trois transformations par équipe et par échange ; une seule au service.", "Three transformations per team per rally; only one on serve.", "Três transformações por equipe a cada troca; apenas uma no saque.", "Trzy przemiany na drużynę w wymianie; tylko jedna przy zagrywce.", "ثلاثة تحولات لكل فريق في التبادل، وتحول واحد عند الإرسال.")
+documentStrings("docs.real.serve", "Les joueurs servent chacun leur tour.", "Players take turns serving.", "Os jogadores se revezam no saque.", "Gracze zagrywają na zmianę.", "يتناوب اللاعبون على الإرسال.")
+documentStrings("docs.real.out_no_touch", "Le ballon sort de ton côté sans transformation de ton équipe : point pour vous.", "The ball goes out on your side with no team transformation: your team scores.", "A bola sai do seu lado sem transformação da sua equipe: ponto para vocês.", "Piłka wychodzi po waszej stronie bez przemiany drużyny: punkt dla was.", "تخرج الكرة من جهتكم دون تحول فريقكم: النقطة لكم.")
+documentStrings("docs.real.out_touch", "Ton équipe se transforme, puis le ballon sort de ton côté : point adverse.", "Your team transforms, then the ball goes out on your side: the opponent scores.", "Sua equipe se transforma e a bola sai do seu lado: ponto do adversário.", "Wasza drużyna przemienia się, a piłka wychodzi po waszej stronie: punkt rywala.", "يتحول فريقكم ثم تخرج الكرة من جهتكم: النقطة للخصم.")
+documentStrings("docs.real.outside", "Après 7 secondes hors du terrain, ta transformation est bloquée.", "Transformation is blocked after 7 seconds outside the court.", "Após 7 segundos fora da quadra, sua transformação é bloqueada.", "Po 7 sekundach poza boiskiem przemiana zostaje zablokowana.", "يُحظر التحول بعد 7 ثوانٍ خارج الملعب.")
+documentStrings("docs.real.force", "Choisis ta force de transformation avec les touches 1, 2, 3 et 4.", "Choose your transformation strength with keys 1, 2, 3 and 4.", "Escolha a força de transformação com as teclas 1, 2, 3 e 4.", "Wybierz siłę przemiany klawiszami 1, 2, 3 i 4.", "اختر قوة التحول بالمفاتيح 1 و2 و3 و4.")
+documentStrings("docs.credits.creation", "Création du jeu", "Game creation", "Criação do jogo", "Twórca gry", "إنشاء اللعبة")
+documentStrings("docs.credits.development", "Développement", "Development", "Desenvolvimento", "Rozwój gry", "التطوير")
+documentStrings("docs.credits.main", "Développeur principal", "Main developer", "Desenvolvedor principal", "Główny deweloper", "المطوّر الرئيسي")
+documentStrings("docs.credits.second", "Développeur secondaire", "Secondary developer", "Desenvolvedor secundário", "Drugi deweloper", "المطوّر الثانوي")
+
+documentStrings("docs.credits.thanks", "Remerciements", "Special thanks", "Agradecimentos", "Podziękowania", "شكر خاص")
+documentStrings("docs.credits.uploads", "Upload des images", "Image uploads", "Envio das imagens", "Przesyłanie obrazów", "رفع الصور")
+documentStrings("docs.credits.host", "Upload des images et hébergement du module", "Image uploads and module hosting", "Envio das imagens e hospedagem do módulo", "Przesyłanie obrazów i hosting modułu", "رفع الصور واستضافة الوحدة")
+
+clubhouse.documentPages = {
+  {"docs.objective", "docs.transform", "docs.join", "docs.shortcuts"},
+  {"docs.creator", "docs.maps", "docs.balls", "docs.permissions"}
+}
+for page=3,10 do
+  local entries={}
+  for index=(page-3)*4+1,(page-2)*4 do entries[#entries+1]="command."..string.format("%02d",index) end
+  clubhouse.documentPages[page]=entries
+end
+
+-- Command syntax is populated below; descriptions retain all five translations.
+documentStrings("docs.alias", "Alias : {aliases}", "Alias: {aliases}", "Atalho: {aliases}", "Skrót: {aliases}", "الاختصار: {aliases}")
+documentStrings("docs.aliases", "Alias : {aliases}", "Aliases: {aliases}", "Atalhos: {aliases}", "Skróty: {aliases}", "الاختصارات: {aliases}")
+clubhouse.documentAliases = {
+  lang={"la"}, join={"j"}, leave={"l"}, profile={"pr"}, maps={"m"}, balls={"b"},
+  votemap={"vm"}, crown={"cr"}, settings={"se"}, password={"pw"}, winscore={"w"}, setmaxplayers={"smp"},
+  resettimer={"re"}, stoptimer={"stop"}, skiptimer={"skip"}, lobby={"lo"},
+  setmap={"sm"}, custommap={"cm"}, customball={"cb"}, setscore={"ssc"},
+  ["2teamsmode"]={"twm","twoteamsmode"}, ["3teamsmode"]={"thm","threeteamsmode"},
+  ["4teamsmode"]={"fom","fourteamsmode"}, realmode={"rm"}, twoballs={"twb"},
+  threeballs={"thb"}, consumables={"co"}, setplayerforce={"spf"}, sync={"sy"},
+  synctfm={"syt"}, setsync={"ssy"}
+}
+clubhouse.documentCommands = {
+  ["command.01"] = "!lang AR/BR/EN/FR/PL",
+  ["command.02"] = "!join",
+  ["command.03"] = "!leave",
+  ["command.04"] = "!profile [Name#0000]",
+  ["command.05"] = "!maps",
+  ["command.06"] = "!balls",
+  ["command.07"] = "!votemap [index]",
+  ["command.08"] = "!crown [true/false]",
+  ["command.09"] = "!settings",
+  ["command.10"] = "!password [password]",
+  ["command.11"] = "!winscore [number]",
+  ["command.12"] = "!setmaxplayers [6-20]",
+  ["command.13"] = "!resettimer",
+  ["command.14"] = "!stoptimer",
+  ["command.15"] = "!skiptimer",
+  ["command.16"] = "!lobby",
+  ["command.17"] = "!setmap [small/large/extra-large]",
+  ["command.18"] = "!custommap [true/false] [index]",
+  ["command.19"] = "!customball [index]",
+  ["command.20"] = "!setscore [Name#0000] [number]",
+  ["command.21"] = "!setscore [red/blue] [number]",
+  ["command.22"] = "!2teamsmode [true/false]",
+  ["command.23"] = "!3teamsmode [true/false]",
+  ["command.24"] = "!4teamsmode [true/false]",
+  ["command.25"] = "!realmode [true/false]",
+  ["command.26"] = "!twoballs [true/false]",
+  ["command.27"] = "!threeballs [true/false]",
+  ["command.28"] = "!consumables [true/false]",
+  ["command.29"] = "!setplayerforce [0-1.05]",
+  ["command.30"] = "!sync",
+  ["command.31"] = "!synctfm",
+  ["command.32"] = "!setsync",
+}
+
+function clubhouse.documentText(name,key,id,text,x,y,width,height,size,color,face,align)
+  local rtl=clubhouse.language(name)=="ar"
+  text=clubhouse.escape(text)
+  if rtl then text=text:gsub("(![%w_]+)","\226\128\170%1\226\128\172") end
+  text=text:gsub("\n","<br>")
+  clubhouse.area(name,key,id,"<p align='"..(align or (rtl and "right" or "left")).."'><font face='"..
+    (face or (rtl and "Arial" or "Verdana")).."' size='"..(size or 11).."' color='"..(color or "#DDD2BB").."'>"..text.."</font></p>",x,y,width,height)
+end
+
+-- Separators sit on the existing artwork; no opaque tiles or inset boxes.
+function clubhouse.documentRule(name,key,id,x,y,width)
+  clubhouse.area(name,key,id,"<p align='center'><font face='Verdana' size='8' color='#82663C'>"..string.rep("─",math.floor(width/8)).."</font></p>",x,y-8,width,20)
+end
+
+function clubhouse.documentCard(name,key,id,title,body,x,y,width,height,command,aliases)
+  clubhouse.documentText(name,key,id+1,title,x+10,y+4,width-20,21,13,"#E5C991",
+    command and "Consolas" or (clubhouse.language(name)=="ar" and "Arial" or "Georgia"),command and "left" or nil)
+  local bodyY=aliases and 45 or 26
+  if aliases then
+    clubhouse.documentText(name,key,id+3,aliases,x+10,y+25,width-20,20,10,"#9CAEAA")
+  end
+  clubhouse.documentText(name,key,id+2,body,x+10,y+bodyY,width-20,height-bodyY-2,11)
+end
+
+function clubhouse.helpDocument(name,page)
+  local s=clubhouse.screens.help;local r=s.regions.body
+  local x,y=s.x+r.x,s.y+r.y
+  clubhouse.documentText(name,"help",s.base+40,string.format("%02d",page).."  /  "..clubhouse.text(name,"docs.help."..page),x,y,r.width,25,15,"#E5C991",clubhouse.language(name)=="ar" and "Arial" or "Georgia","center")
+  clubhouse.documentRule(name,"help",s.base+41,x+10,y+26,r.width-20)
+  for index,key in ipairs(clubhouse.documentPages[page]) do
+    local column=(index-1)%2
+    if clubhouse.language(name)=="ar" then column=1-column end
+    local command=clubhouse.documentCommands[key]
+    local aliases=command and clubhouse.documentAliases[command:match("^!([%w_]+)")]
+    if aliases then
+      aliases=clubhouse.text(name,#aliases==1 and "docs.alias" or "docs.aliases",{aliases="!"..table.concat(aliases," / !")})
+    end
+    clubhouse.documentCard(name,"help",s.base+50+(index-1)*3,command or clubhouse.text(name,key..".title"),clubhouse.text(name,key),
+      x+column*307,y+31+math.floor((index-1)/2)*82,295,command and 81 or 74,command~=nil,aliases)
+  end
+end
+
+function clubhouse.realDocument(name)
+  local s=clubhouse.screens.real_rules;local r=s.regions.body
+  for index,item in ipairs({"transform","serve","out_no_touch","out_touch","outside","force"}) do
+    local column=(index-1)%2
+    if clubhouse.language(name)=="ar" then column=1-column end
+    local key="docs.real."..item
+    clubhouse.documentCard(name,"real_rules",s.base+50+(index-1)*3,clubhouse.text(name,key..".title"),clubhouse.text(name,key),
+      s.x+r.x+column*307,s.y+r.y+math.floor((index-1)/2)*70,295,62,false)
+  end
+end
+
+function clubhouse.creditsDocument(name)
+  local key="credits";local s=clubhouse.screens[key];local r=s.regions.body
+  local x,y=s.x+r.x,s.y+r.y
+  local rtl=clubhouse.language(name)=="ar"
+  local left=x+(rtl and 408 or 0);local right=x+204;local thanks=x+(rtl and 0 or 408)
+  local function panel(id,heading,px,py,height)
+    clubhouse.documentRule(name,key,id,px+10,py+29,174)
+    clubhouse.documentText(name,key,id+1,heading,px+10,py+6,174,22,13,"#E5C991",rtl and "Arial" or "Georgia")
+  end
+  panel(s.base+40,clubhouse.text(name,"docs.credits.creation"),left,y,77)
+  clubhouse.documentText(name,key,s.base+42,"Refletz#6472",left+10,y+31,174,23,15,"#F2E5CD")
+  clubhouse.documentText(name,key,s.base+43,"Soristl",left+10,y+55,174,20,10,"#9CAEAA")
+  panel(s.base+50,clubhouse.text(name,"docs.credits.development"),left,y+72,130)
+  for i,entry in ipairs({{"Refletz#6472","main"},{"Myzk#5789","second"},{"Tanarchosl#4785","second"}}) do
+    local top=y+101+(i-1)*32
+    clubhouse.documentText(name,key,s.base+52+(i-1)*2,entry[1],left+10,top,174,19,12,"#F2E5CD")
+    clubhouse.documentText(name,key,s.base+53+(i-1)*2,clubhouse.text(name,"docs.credits."..entry[2]),left+10,top+16,174,18,10,"#9CAEAA")
+  end
+  panel(s.base+60,clubhouse.text(name,"credits.original_translation"),right,y,202)
+  for i,entry in ipairs({{"BR / EN","Refletz#6472 (Soristl)"},{"AR","Ionut_eric_pro#1679"},{"FR","Rowed#4415"},{"PL","Prestige#5656"}}) do
+    local top=y+35+(i-1)*40
+    clubhouse.documentText(name,key,s.base+62+(i-1)*2,entry[1],right+10,top,174,20,10,"#E5C991")
+    clubhouse.documentText(name,key,s.base+63+(i-1)*2,entry[2],right+10,top+18,174,21,12,"#F2E5CD")
+  end
+  panel(s.base+70,clubhouse.text(name,"docs.credits.thanks"),thanks,y,202)
+  for i,entry in ipairs({{"Hufdasr#0000","uploads"},{"Mckeydown#0000","host"}}) do
+    local top=y+35+(i-1)*72
+    clubhouse.documentText(name,key,s.base+72+(i-1)*2,entry[1],thanks+10,top,174,22,12,"#F2E5CD")
+    clubhouse.documentText(name,key,s.base+73+(i-1)*2,clubhouse.text(name,"docs.credits."..entry[2]),thanks+10,top+23,174,43,10,"#9CAEAA")
+  end
+end
+
+end)()
 end
 
 
@@ -13065,9 +14060,12 @@ end
 --[[ src/ui/removeWindow/closeAllWindows.lua ]]--
 
 function closeAllWindows(name)
+  clubhouse.clearPanels(name)
   openRank[name] = false
   selectMapOpen[name] = false
   selectMapPage[name] = 1
+  selectBallOpen[name] = false
+  selectBallPage[name] = 1
   local ids = { 21, 22, 24, 25, 44 }
   for i = 1, #ids do
     closeWindow(ids[i], name)
@@ -13090,6 +14088,14 @@ end
 --[[ src/ui/removeWindow/closeRankingUi.lua ]]--
 
 function closeRankingUI(name)
+  if not rankingState[name] and not openRank[name] then return end
+  clubhouse.clear(name, "ranking")
+  if rankingState[name] then
+    for id = 8800, 8929 do ui.removeTextArea(id, name) end
+  end
+  rankingState[name] = nil
+  openRank[name] = false
+  clubhouse.restoreLobbyControls(name)
   for i = 9999543, 9999565 do
     ui.removeTextArea(i, name)
   end
@@ -13100,6 +14106,11 @@ end
 --[[ src/ui/removeWindow/closeWindow.lua ]]--
 
 function closeWindow(id, name)
+  local number = tonumber(id)
+  if number == 23 or number == 30 or number == 31 then clubhouse.clear(name, "launcher" .. number) end
+  if number == 24 then
+    for _, key in ipairs({"settings","selector","selector_balls","help","credits","sync","dropdown_modes","dropdown_map_sizes"}) do clubhouse.clear(name,key) end
+  elseif number == 266 then clubhouse.clear(name,"real_rules") end
   local id = tostring(id)
   local str = "0"
   ui.removeTextArea(id, name)
@@ -13128,6 +14139,9 @@ end
 --[[ src/ui/removeWindow/removeSelectUi.lua ]]--
 
 function removeSelectUI(name)
+  clubhouse.clear(name, "selector")
+  clubhouse.clear(name, "selector_balls")
+  selectMapImages[name] = selectMapImages[name] or {}
   local ids = { 99999, 999999, 9999999, 99999999, 999999999 }
 
   for i = 1, 5 do
@@ -13137,10 +14151,12 @@ function removeSelectUI(name)
   end
 
   ui.removeTextArea(9999999999, name)
+  ui.removeTextArea(99999999999, name)
 
   for i = 1, #selectMapImages[name] do
     tfm.exec.removeImage(selectMapImages[name][i])
   end
+  selectMapImages[name] = {}
 end
 
 
@@ -13148,6 +14164,7 @@ end
 --[[ src/ui/removeWindow/removeTextAreasOfLobby.lua ]]--
 
 function removeTextAreasOfLobby()
+  clubhouse.removeLobby()
   for i = 1, 13 do
     ui.removeTextArea(i)
   end
@@ -13194,18 +14211,28 @@ end
 --[[ src/ui/removeWindow/trophies/removeUiTrophies.lua ]]--
 
 function removeUITrophies(name)
+  if not profileState[name] and not isOpenProfile[name] and #(playerAchievementsImages[name] or {})==0 then return end
+  clubhouse.clear(name, "profile")
   isOpenProfile[name] = false
+
+  if profileState[name] then
+    for id = 8700, 8722 do
+      ui.removeTextArea(id, name)
+    end
+    profileState[name] = nil
+  end
 
   local ids = { 26, 27, 28, 29, 32, 33, 34 }
   for i = 1, #ids do
     closeWindow(ids[i], name)
   end
 
-  for i = 1, #playerAchievementsImages[name] do
+  for i = 1, #(playerAchievementsImages[name] or {}) do
     tfm.exec.removeImage(playerAchievementsImages[name][i])
   end
 
   playerAchievementsImages[name] = {}
+  clubhouse.restoreLobbyControls(name)
 end
 
 
@@ -13213,6 +14240,7 @@ end
 --[[ src/init.lua ]]--
 
 function init()
+  clubhouse.reset()
   spawnBallArea400 = {}
   spawnBallArea800 = {}
   spawnBallArea1200 = {}
@@ -13518,30 +14546,29 @@ function init()
 
   ui.addWindow(23, "<p align='center'><font size='13px'><a href='event:menuOpen'>Menu", nil, 5, 15, 100, 30, 0.2, false,
     false, _)
-  ui.addWindow(30, "<p align='center'><font size='13px'><a href='event:selectMap'>Select a map", nil, 10, 370, 150, 30, 1,
+  ui.addWindow(30, "<p align='center'><font size='13px'><a href='event:selectMap'>Select a map/ball", nil, 10, 370, 150, 30, 1,
     false, false, _)
 
   ui.removeTextArea(0)
-  ui.addTextArea(7, "<p align='center'>", nil, 375, 50, 30, 20, 0x161616, 0x161616, 1, false)
 
   if not gameStats.teamsMode then
     for i = 1, 3 do
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. i .. "'>Join", nil, x[i],
         y[i], 150, 40, 0xE14747, 0xE14747, 1, false)
     end
 
     for i = 4, 6 do
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. i .. "'>Join", nil, x[i],
         y[i], 150, 40, 0x184F81, 0x184F81, 1, false)
     end
 
     for i = 8, 10 do
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamRed" .. (i - 4) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0xE14747, 0xE14747, 1, false)
     end
 
     for i = 11, 13 do
-      ui.addTextArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
+      clubhouse.joinArea(i, "<p align='center'><font size='14px'><a href='event:joinTeamBlue" .. (i - 4) .. "'>Join", nil,
         x[i - 1], y[i - 1], 150, 40, 0x184F81, 0x184F81, 1, false)
     end
   end
@@ -13550,10 +14577,9 @@ function init()
 
   initGame = os.time() + 25000
 
-  if not checkRoomkAdmins() then
-    spawnGetAdminButton()
-  end
 end
 
+clubhouse.configureCopy()
+initializeRoomCreator()
 init()
 
