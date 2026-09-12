@@ -895,24 +895,24 @@ firstRun = true
 --[[ src/globals/balls.lua ]]--
 
 local balls = {
-  [1] = { id = 6, isImage = false, image = '1a063033815.png', name = 'Default ball' },
-  [2] = { id = 608, isImage = false, image = '1a063037e69.png', name = 'Futuristic ball' },
-  [3] = { id = 611, isImage = false, image = '1a063034f85.png', name = 'Dino egg ball' },
-  [4] = { id = 612, isImage = false, image = '1a06302f1c3.png', name = 'Basketball' },
-  [5] = { id = 616, isImage = false, image = '1a0630366f8.png', name = 'Earth ball' },
-  [6] = { id = 619, isImage = false, image = '1a06303ad4e.png', name = 'Poisoned apple ball' },
-  [7] = { id = 621, isImage = false, image = '1a06303c4c1.png', name = 'Snow globe ball' },
-  [8] = { id = 626, isImage = false, image = '1a063030932.png', name = 'Bubble ball' },
-  [9] = { id = 630, isImage = false, image = '1a0630395db.png', name = 'Moon ball' },
-  [10] = { id = 635, isImage = false, image = '1a0630320a2.png', name = 'Crystal ball' },
-  [11] = { id = 6, isImage = true, image = '18fd18e2334.png', name = 'White Volley ball', size = 30, category = 'collection' },
-  [12] = { id = 6, isImage = true, image = '18fd18e5dc6.png', name = 'Original Volley ball', size = 30, category = 'collection', categoryOrder = 0 },
-  [13] = { id = 604, isImage = true, image = 'img@1a080202d73', name = 'Morocco ball', size = 30, category = 'worldcup' },
-  [14] = { id = 604, isImage = false, image = '1a06303dc32.png', name = 'Soccer ball' },
-  [15] = { id = 6, isImage = true, image = 'img@1a08020e8dd', name = 'Uruguay ball', size = 30, category = 'worldcup' },
-  [16] = { id = 6, isImage = true, image = 'img@1a0802163d6', name = 'Lagon Volley ball', size = 30, category = 'collection' },
-  [17] = { id = 6, isImage = true, image = 'img@1a080213157', name = 'Corail Volley ball', size = 30, category = 'collection' },
-  [18] = { id = 6, isImage = true, image = 'img@1a08021a21f', name = 'Royal Volley ball', size = 30, category = 'collection' }
+  [1] = { id = 6, isImage = false, image = '1a087159d63.png', name = 'Default ball', size = 40, skinScale = 1, previewImage = '1a063033815.png', previewSize = 40 },
+  [2] = { id = 608, isImage = false, image = '1a08715b4d5.png', name = 'Futuristic ball', size = 40, skinScale = 1, previewImage = '1a063037e69.png', previewSize = 40 },
+  [3] = { id = 611, isImage = false, image = '1a08715cc46.png', name = 'Dino egg ball', size = 40, skinScale = 1, previewImage = '1a063034f85.png', previewSize = 40 },
+  [4] = { id = 612, isImage = false, image = '1a08715e3b7.png', name = 'Basketball', size = 40, skinScale = 1, previewImage = '1a06302f1c3.png', previewSize = 40 },
+  [5] = { id = 616, isImage = false, image = '1a08715fb2a.png', name = 'Earth ball', size = 40, skinScale = 1, previewImage = '1a0630366f8.png', previewSize = 40 },
+  [6] = { id = 619, isImage = false, image = '1a08716129c.png', name = 'Poisoned apple ball', size = 40, skinScale = 1, previewImage = '1a06303ad4e.png', previewSize = 40 },
+  [7] = { id = 621, isImage = false, image = '1a087162a0e.png', name = 'Snow globe ball', size = 40, skinScale = 1, previewImage = '1a06303c4c1.png', previewSize = 40 },
+  [8] = { id = 626, isImage = false, image = '1a08716417e.png', name = 'Bubble ball', size = 40, skinScale = 1, previewImage = '1a063030932.png', previewSize = 40 },
+  [9] = { id = 630, isImage = false, image = '1a08716590c.png', name = 'Moon ball', size = 40, skinScale = 1, previewImage = '1a0630395db.png', previewSize = 40 },
+  [10] = { id = 635, isImage = false, image = '1a087167061.png', name = 'Crystal ball', size = 40, skinScale = 1, previewImage = '1a0630320a2.png', previewSize = 40 },
+  [11] = { id = 6, isImage = true, image = '1a0871687d2.png', name = 'White Volley ball', category = 'collection', size = 40, skinScale = 1, previewImage = '18fd18e2334.png', previewSize = 30 },
+  [12] = { id = 6, isImage = true, image = '1a087169f44.png', name = 'Original Volley ball', category = 'collection', categoryOrder = 0, size = 40, skinScale = 1, previewImage = '18fd18e5dc6.png', previewSize = 30 },
+  [13] = { id = 604, isImage = true, image = '1a08716b6b6.png', name = 'Morocco ball', category = 'worldcup', size = 40, skinScale = 1, previewImage = 'img@1a080202d73', previewSize = 30 },
+  [14] = { id = 604, isImage = false, image = '1a08716ce27.png', name = 'Soccer ball', size = 40, skinScale = 1, previewImage = '1a06303dc32.png', previewSize = 40 },
+  [15] = { id = 6, isImage = true, image = '1a08716e59a.png', name = 'Uruguay ball', category = 'worldcup', size = 40, skinScale = 1, previewImage = 'img@1a08020e8dd', previewSize = 30 },
+  [16] = { id = 6, isImage = true, image = '1a08716fd0d.png', name = 'Lagon Volley ball', category = 'collection', size = 40, skinScale = 1, previewImage = 'img@1a0802163d6', previewSize = 30 },
+  [17] = { id = 6, isImage = true, image = '1a08717147e.png', name = 'Corail Volley ball', category = 'collection', size = 40, skinScale = 1, previewImage = 'img@1a080213157', previewSize = 30 },
+  [18] = { id = 6, isImage = true, image = '1a087172bf0.png', name = 'Royal Volley ball', category = 'collection', size = 40, skinScale = 1, previewImage = 'img@1a08021a21f', previewSize = 30 }
   -- [99] = {
   --   id = 6,
   --   isImage = no,
@@ -922,14 +922,10 @@ local balls = {
 }
 
 -- Attaches the ball skin image to a spawned ball object.
--- Skins are 40x40 px by default; legacy 30x30 skins declare size = 30.
+-- Hosted skins are pre-scaled on 40x40 canvases; render at 1x with centered offsets.
+-- previewImage/previewSize preserve the existing selector artwork.
 function addBallSkin(objId)
-  local ball = balls[gameStats.customBallId]
-
-  if not objId or ball.image == '' then return end
-
-  local offset = -(ball.size or 40) / 2
-  tfm.exec.addImage(ball.image, "#" .. objId, offset, offset, nil, 1, 1, _, 10)
+  clubhouse.ballSkins.spawn(objId, balls[gameStats.customBallId])
 end
 
 
@@ -2373,9 +2369,11 @@ local function cmdLobby(args)
   ballOnGame2 = false
   ballOnGame3 = false
 
-  tfm.exec.removeObject(ball_id)
-  tfm.exec.removeObject(ball_id2)
-  tfm.exec.removeObject(ball_id3)
+  -- A match can have fewer than three balls; never pass a missing ID.
+  if ball_id then tfm.exec.removeObject(ball_id) end
+  if ball_id2 then tfm.exec.removeObject(ball_id2) end
+  if ball_id3 then tfm.exec.removeObject(ball_id3) end
+  ball_id, ball_id2, ball_id3 = nil, nil, nil
 
   removeTimer('verifyBallCoordinates')
 
@@ -3938,6 +3936,7 @@ end
 --[[ src/events/eventNewGame.lua ]]--
 
 function eventNewGame()
+  clubhouse.ballSkins.reset()
   clubhouse.newGame()
   if firstRun then
     print('first run')
@@ -4032,6 +4031,9 @@ end
 --[[ src/events/eventNewPlayer.lua ]]--
 
 function eventNewPlayer(name)
+  -- Client images and textareas are lost on disconnect: discard cached handles.
+  clubhouse.clearPlayer(name)
+  clubhouse.ballSkins.clearPlayer(name)
   if string.match(name, "%*") then
     tfm.exec.chatMessage("<bv>This room does not allow guest accounts to enter. Create an account to enter the room.<n>",
       name)
@@ -4199,6 +4201,7 @@ function eventNewPlayer(name)
     tfm.exec.chatMessage(playerLanguage[name].tr.welcomeMessage2, name)
     canVote[name] = true
   end
+  clubhouse.ballSkins.show(name)
   tfm.exec.chatMessage("<j>#Volley Version: " .. gameVersion .. "<n>", name)
   tfm.exec.chatMessage("<ce>Join our #Volley Discord server: https://discord.com/invite/pWNTesmNhu<n>", name)
 end
@@ -4245,6 +4248,7 @@ end
 --[[ src/events/eventPlayerLeft.lua ]]--
 
 function eventPlayerLeft(name)
+  clubhouse.ballSkins.clearPlayer(name)
   clubhouse.clearPlayer(name)
   removeUITrophies(name)
   closeRankingUI(name)
@@ -4254,6 +4258,8 @@ function eventPlayerLeft(name)
   playerInGame[name] = false
   if mode == "startGame" then
     updateLobbyTexts(name)
+    -- The departing player can still be in playerList during the broadcast.
+    clubhouse.clearPlayer(name)
 
     return
   elseif mode ~= "startGame" then
@@ -4545,13 +4551,11 @@ function eventTextAreaCallback(id, name, c)
   elseif string.sub(c, 1, 4) == "sync" and USER_PERMISSIONS[name] and USER_PERMISSIONS[name] > 2 then
     local playerSync = string.sub(c, 5)
 
-    print(playerLeft[name])
-
     if not tfm.get.room.playerList[playerSync] or playerSync:find("*",1,true) then
       tfm.exec.chatMessage("<bv>" .. clubhouse.escape(clubhouse.text(name,"sync.missing")) .. "<n>", name)
       windowUISync({ name })
     else
-      closeWindow(24, name)
+      closeAllWindows(name)
       tfm.exec.setPlayerSync(playerSync)
       tfm.exec.chatMessage("<bv>Set new player sync: " .. playerSync .. " selected by admin "..name.."<n>", nil)
     end
@@ -12968,6 +12972,69 @@ end
 
 
 
+--[[ src/ui/ballSkins.lua ]]--
+
+-- Remember the skin chosen when each ball was spawned, including late arrivals.
+clubhouse.ballSkins = (function()
+  local skins, images = {}, {}
+  local api = {}
+
+  local function removeBall(id)
+    skins[id] = nil
+    for _, owned in pairs(images) do
+      if owned[id] then tfm.exec.removeImage(owned[id]); owned[id] = nil end
+    end
+  end
+
+  local function draw(name, id, skin)
+    images[name] = images[name] or {}
+    if images[name][id] then return end
+    images[name][id] = tfm.exec.addImage(skin.image, "#" .. id,
+      skin.offset, skin.offset, name, skin.scale, skin.scale, 0, 10)
+  end
+
+  function api.spawn(id, ball)
+    if not id then return end
+    local stale = {}
+    for previous in pairs(skins) do
+      if previous == id or not tfm.get.room.objectList[previous] then stale[#stale+1] = previous end
+    end
+    for _, previous in ipairs(stale) do removeBall(previous) end
+    if not ball or not ball.image or ball.image == "" then return end
+    local scale = ball.skinScale or 1
+    local skin = {image=ball.image, scale=scale, offset=-(ball.size or 40)*scale/2}
+    skins[id] = skin
+    for name in pairs(tfm.get.room.playerList) do draw(name, id, skin) end
+  end
+
+  function api.show(name)
+    if mode ~= "gameStart" or not tfm.get.room.playerList[name] then return end
+    local stale = {}
+    for id, skin in pairs(skins) do
+      if tfm.get.room.objectList[id] then draw(name, id, skin)
+      else stale[#stale+1] = id end
+    end
+    for _, id in ipairs(stale) do removeBall(id) end
+  end
+
+  function api.clearPlayer(name)
+    local owned = images[name]
+    images[name] = nil
+    for _, image in pairs(owned or {}) do tfm.exec.removeImage(image) end
+  end
+
+  function api.reset()
+    local previous = images
+    skins, images = {}, {}
+    for _, owned in pairs(previous) do
+      for _, image in pairs(owned) do tfm.exec.removeImage(image) end
+    end
+  end
+  return api
+end)()
+
+
+
 --[[ src/ui/clubhouse.lua ]]--
 
 -- Presentation state is owned per player and panel; gameplay callbacks remain in their original handlers.
@@ -13202,9 +13269,9 @@ clubhouse.closeIcons = {
   profile = {x=617, y=15, width=24, height=22, font_size=14, align="center"},
   ranking = {x=697, y=15, width=24, height=22, font_size=14, align="center"},
   help = {x=607, y=15, width=24, height=22, font_size=14, align="center"},
-  credits = {x=607, y=16, width=24, height=22, font_size=14, align="center"},
-  real_rules = {x=607, y=16, width=24, height=22, font_size=14, align="center"},
-  sync = {x=357, y=16, width=24, height=22, font_size=14, align="center"}
+  credits = {x=607, y=15, width=24, height=22, font_size=14, align="center"},
+  real_rules = {x=607, y=15, width=24, height=22, font_size=14, align="center"},
+  sync = {x=357, y=15, width=24, height=22, font_size=14, align="center"}
 }
 
 function clubhouse.label(name, key, region, text, event, color)
@@ -13698,9 +13765,9 @@ function clubhouse.selector(name, isBall)
         local vote=canVote[name] and mode=="startGame" and not gameStats.realMode
         clubhouse.label(name,key,"vote_"..i,clubhouse.text(name,"action.vote",{count=showMapVotes(items,index)}),vote and "votemap"..index or nil,vote and "#E3ECE7" or "#718B83")
       end
-      local r=s.regions["preview_"..i];local image=isBall and item.image or item[6]
+      local r=s.regions["preview_"..i];local image=isBall and (item.previewImage or item.image) or item[6]
       if image and image~="" then
-        local w=isBall and (item.size or 40) or 100;local h=isBall and w or 43
+        local w=isBall and (item.previewSize or item.size or 40) or 100;local h=isBall and w or 43
         local view=clubhouse.state(name,key)
         -- Keep previews above the opaque frame and owned by this panel across map changes.
         clubhouse.imageId(name,key,image,s.x+r.x+math.floor((r.width-w)/2),s.y+r.y+math.floor((r.height-h)/2),"preview_"..i,"~"..view.ids["name_"..i])
