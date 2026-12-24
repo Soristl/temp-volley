@@ -26,61 +26,6 @@ tfm.exec.chatMessage_colors = {
   r = "#cb546b"
 }
 
--- local branch = "test"
-
--- if branch == "test" then
---     printCallback = print
--- else
---     printCallback = tfm.exec.chatMessage
--- end
-
--- -- ui.addTextArea(3232, "<font size = 14px>Debug zone",
--- --                 nil, -310, 5, 300, 600,
--- -- 			    0x000000, 0x00ffaa, 0.9,
--- -- 			    true)
-
--- function debug_textArea(text, target)
---     ui.updateTextArea(3232, text, target)
--- end
-
-
--- function split(inputstr, sep)
---   if sep == nil then
---     sep = "%s"
---   end
---   local t={}
---   for str in string.gmatch(inputstr, "([^"..sep.."]+)") do
---     table.insert(t, str)
---   end
---   return t
--- end
-
--- local tfm.exec.chatMessage_categories =
--- {
---     warning, info, err, debug, sensible
--- }
-
--- -- function tfm.exec.chatMessage(type, message, target)
--- --     --print("Type:"..type)
--- -- 	--print("Message:"..message)
--- -- 	--print(target)
-
--- --     if type == "info" then
--- --         printCallback(message)
--- --     elseif type == "debug" then
--- --         debug_textArea(message)
--- --     end
-
--- -- end
-
--- -- tfm.exec.chatMessage("info", "<br><j>Welcome to the Volley, created by Refletz#6472", name)
--- -- tfm.exec.chatMessage("info", "<n>#Volley Version: <j>2.3.0<n>", name)
--- -- tfm.exec.chatMessage("info", "<n>Join our #Volley Discord server: <ce>https://discord.com/invite/pWNTesmNhu<n><br>", name)
-
--- message = "<font size = '12x'>"
-
--- --tfm.exec.chatMessage("debug", message, name)
-
 
 
 --[[ src/translations.lua ]]--
@@ -88,41 +33,19 @@ tfm.exec.chatMessage_colors = {
 local lang = {}
 local languages = "[AR/BR/EN/FR/PL]"
 
-local gameVersion = "V2.5.1"
+local gameVersion = "V2.5.0"
 
 lang.br = {
   welcomeMessage = "<j>Bem vindo ao Volley, jogo criado por Refletz#6472<n>",
   welcomeMessage2 = "<j>Digite !join para entrar na partida<n>",
   crashTitle = "O Volley encontrou um erro e parou",
   crashMessage = "Tire um print desta tela e envie para os desenvolvedores no nosso Discord:",
-  msgRedWinner = "O time vermelho venceu!",
-  msgBlueWinner = "O time azul venceu!",
-  menuOpenText =
-  "<br><br><a href='event:howToPlay'>Como jogar</a><br><a href='event:realmode'>Vôlei Modo Real</a><br><a href='event:ranking'>Ranking</a><br><a href='event:credits'>Creditos</a><br>",
-  closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Fechar",
-  helpTitle = "<p align='center'><font size='16px'>Como jogar Volley (" .. gameVersion .. ")",
-  helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>O objetivo do vôlei é evitar que a bola caia no chão de sua quadra, e para evitar isso, você pode transformar seu rato em um objeto circular apertando a tecla <j>[ Espaço ]<n>, o rato se destransforma 3 segundos depois. A equipe que fazer 7 pontos primeiro vence!<br>O primeiro jogador da sala se torna o Room Creator. Criar uma sala: <bv><a href='event:roomadmin'>/sala *#volley0SeuNome#0000</a><n><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Para modificar o idioma do minigame<br><j>!join<n> <rose>*<n> - Para entrar na partida <br><j>!leave<n> <rose>*<n> - Para sair da partida e ir para a área de espectador<br><j>!resettimer<n> <vp>*<n> - Resetar o tempo no lobby antes de começar a partida<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Para selecionar um mapa em especifico antes de começar uma partida<br><j>!password / !pw<n> <ch>[senha]<n> <vp>*<n> - Colocar uma senha na sala" },
-    [2] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!winscore<n> <ch>[número]<n> <rose>*<n> <vp>*<n> - Mudar o numero máximo de pontos para vencer uma partida<br><j>!customMap<n> <ch>[true ou false]<n> <ch>[index do mapa]<n> <vp>*<n> - Selecionar um mapa costumizado<br><j>!maps<n> - Mostra a lista de mapas<br><j>!votemap<n> <ch>[numero]<n> - Votar em um mapa costumizado para a próxima partida<br><j>!setscore<n> <ch>[nome do jogador]<n> <ch>[numero]<n> <rose>*<n> <vp>*<n> - Troca a score do jogador pelo numero<br><j>!setscore<n> <ch>[nome do jogador]<n> <rose>*<n> <vp>*<n> - Adiciona +1 a score do jogador<br><j>!setscore<n> <ch>[red ou blue]<n> <ch>[numero]<n> <rose>*<n> <vp>*<n> - Troca a score do time pelo numero<br><j>!4teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona o modo de 4 times do Volley<br>" },
-    [3] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Seleciona o máximo de jogadores para entrar na sala<br><j>!balls<n> - Mostra a lista de bolas costumizadas do #Volley<br><j>!customball<n> <ch>[Número]<n> <vp>*<n> - Seleciona uma bola costumizável para a próxima partida<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Encerra uma partida que estava em andamento e retorna para o lobby<br><j>!setplayerforce<n> <ch>[Número: 0 - 1.05]<n> <vp>*<n> - Seleciona a força para o objeto esférico do rato<br><j>!2teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona o modo especial de 2 times<br><j>!sync<n> <vp>*<n> - O sistema escolhe o jogador com a menor latência para sincronizar a sala<br><j>!synctfm<n> <vp>*<n> - O sistema do TFM escolhe o jogador com a menor latência para sincronizar" },
-    [4] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!skiptimer<n> <vp>*<n> - Inicia a partida o mais rápido possível<br><j>!realmode<n> <ch>[true ou false]<n> <vp>*<n> - Seleciona Volley Real Mode<br><j>!twoballs<n> <ch>[true ou false]<n> <vp>*<n> - Ativa duas bolas em jogo<br><j>!consumables<n> <ch>[true ou false]<n> <vp>*<n> - Escolha um consumível com as teclas (7, 8, 9 e 0) e ative eles apertando M no modo normal<br><j>!settings<n> <vp>*<n> - Comando para fazer configurações globais na sala<br><j>!setsync<n> <vp>*<n> - Seleciona a sync para o jogador<br><j>!crown<n> <ch>[true ou false]<n> - Ativa/desativa imagens de coroa" },
-    [5] = { text = "<p align='left'><font size='12px'><br><br>Comandos (<rose>*<n> = durante a partida | <vp>*<n> = comandos do admin):<br><br><j>!profile<n> <vp>*<n> - Mostra o seu perfil no Volley, você também pode abrir o seu perfil usando a tecla P<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - Mostra o perfil do jogador selecionado no Volley<br><j>!stoptimer<n> <vp>*<n> - Para o temporizador do lobby<br><j>!3teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - ativa o modo 3 teams<br><j>!threeballs<n> <ch>[true ou false]<n> <vp>*<n> - Ativa 3 bolas no modo 3 teams mode" }
-  },
-  creditsTitle = "<p align='center'><font size='16px'>Créditos (Volley)",
-  creditsText =
-  "<br><br><p align='left'><font size='12px'>O jogo foi desenvolvido por <j>Refletz#6472 (Soristl)<n><br><br>Tradução BR/EN: <j>Refletz#6472 (Soristl)<n><br><br>Tradução AR: <j>Ionut_eric_pro#1679<n><br><br>Tradução FR: <j>Rowed#4415<n><br><br>Tradução PL: <j>Prestige#5656<n>",
   messageSetMaxPlayers = "Número máximo de jogadores colocado para",
   newPassword = "Nova senha:",
   passwordRemoved = "<bv>Senha removida<n>",
   messageMaxPlayersAlert = "<bv>O número máximo de jogadores deve ser no mínimo 6 e no máximo 20<n>",
   previousMessage = "<p align='center'>Voltar",
   nextMessage = "<p align='center'>Próximo",
-  realModeRules =
-  "<p align='center'><font size='16px'>Volley Real Mode Regras<br><br><p align='left'><font size='12px'><b>- Cada time pode se <b>transformar</b> em um <vi>objeto esférico<n> somente 3x (exceto no <b>saque</b> que é apenas 1x)<br><br>- Se a bola for para a fora do lado do seu time e <b>ninguém</b> do seu time se transformou em um <vi>objeto esférico<n> o ponto é do seu time<br><br>- Se a bola foi para fora e o seu time se <b>transformou no</b> <vi><b>objeto esférico<b><n> o ponto é do adversário<br><br>- Cada jogador irá sacar a bola uma vez conforme o andamento da partida<br><br>- Se o jogador sair da quadra, o jogador poderá realizar uma ação por <j>7 segundos<n>, caso contrário o jogador não poderá usar a <j>tecla de espaço<n><br><br>- As teclas 1, 2, 3 e 4 alteram a força do jogador",
-  titleSettings = "<p align='center'><font size='16px'>Configurações da sala</p>",
-  textSettings = "<p align='left'><font size='12px'><textformat leading='30'>Selecione o modo de jogo<br>Ativar o comando !randomball</textformat><br><br>Ativar o comando !randommap<br><br><br>Ativar o comando !twoballs</p>",
-  textSettings2 = "<p align='left'><font size='12px'><textformat leading='30'>Selecione o tamanho do mapa (!setmap) (modo normal)<br>Ativar o comando !consumables (modo normal)<br>Ativar o modo de três bolas em três equipes<br>Ativar modo minimalista nos mapas</textformat>",
-  msgAchievements = "<p align='left'><font size='14px'>Conquistas:",
   msgsTrophies = {
     [1] = "Troféu Copa do Mundo de Vôlei",
     [2] = "Futevôlei Ultimate Team Badge",
@@ -131,7 +54,6 @@ lang.br = {
     [5] = "Volley Wild Card badge",
     [6] = ""
   },
-  mapSelect = 'Selecionar um mapa',
 }
 
 lang.en = {
@@ -139,34 +61,12 @@ lang.en = {
   welcomeMessage2 = "<j>Type !join to join on the match<n>",
   crashTitle = "Volley ran into an error and stopped",
   crashMessage = "Take a screenshot of this screen and send it to the developers on our Discord:",
-  msgRedWinner = "Team red won!",
-  msgBlueWinner = "Team blue won!",
-  menuOpenText =
-  "<br><br><a href='event:howToPlay'>How to play</a><br><a href='event:realmode'>Volley Real Mode</a><br><a href='event:ranking'>Ranking</a><br><a href='event:credits'>Credits</a><br>",
-  closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Close",
-  helpTitle = "<p align='center'><font size='16px'>How to play Volley (" .. gameVersion .. ")",
-  helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>The objective of volleyball is to prevent the ball from falling to the floor of your court, and to avoid this, you can turn your mouse into a circular object by pressing the <j>[ Space ]<n> key, the mouse untransforms 3 seconds later. The team that scores 7 points first wins!<br>The first player in the room becomes the Room Creator. Create a room: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - To modify the minigame language<br><j>!join<n> <rose>*<n> - To join the match<br><j>!leave<n> <rose>*<n> - To leave the match and go to the spectator area<br><j>!resettimer<n> <vp>*<n> - Reset time in the lobby before starting the match<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - To select a specific map before starting a match<br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - Put a password in the room" },
-    [2] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands):<br><br><j>!winscore<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Change the maximum number of points to win a match<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - Select a custom map<br><j>!maps<n> - Shows the list of maps<br><j>!votemap<n> <ch>[number]<n> - Vote for a custom map for the next match<br><j>!setscore<n> <ch>[Player name]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Swap the player's score by number<br><j>!setscore<n> <ch>[Player name]<n> <rose>*<n> <vp>*<n> - Adds +1 to player's score<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - Swap the team's score for the number<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Select 4-team Volley mode" },
-    [3] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Selects the maximum number of players to enter the room<br><j>!balls<n> - Shows the list of #Volley custom balls<br><j>!customball<n> <ch>[Number]<n> <vp>*<n> - Select a customizable ball for the next match<br><j>!lobby<n> <rose>*<n> <vp>*<n> - End a match that was in progress and return to the lobby<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - Selects the strength for the spherical mouse object<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Selects the special 2-team mode<br><j>!sync<n> <vp>*<n> - The system chooses the player with the lowest latency to synchronize the room<br><j>!synctfm<n> <vp>*<n> - The TFM system chooses the player with the lowest latency to synchronize the room" },
-    [4] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands)<br><br><j>!skiptimer<n> <vp>*<n> - Start the game as quickly as possible<br><j>!realmode<n> <ch>[true or false]<n> <vp>*<n> - Selects Volley Real Mode<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - Activates two balls in game<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - Choose a consumable with the keys (7, 8, 9 and 0) and activate them by pressing M in normal mode<br><j>!settings<n> <vp>*<n> - Command to make global settings in the room<br><j>!setsync<n> <vp>*<n> - Selects sync for the player<br><j>!crown<n> <ch>[true or false]<n> - Enables/disables crown images" },
-    [5] = { text = "<p align='left'><font size='12px'><br><br>Commands (<rose>*<n> = during the match | <vp>*<n> = admin's commands)<br><br><j>!profile<n> <vp>*<n> - Shows your profile on Volley, you can also open your profile using the P key<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - Shows the profile of the selected player in Volley<br><j>!stoptimer<n> <vp>*<n> - Stops the lobby timer<br><j>!3teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Activates 3 teams mode<br><j>!threeballs<n> <ch>[true or false]<n> <vp>*<n> - Activates 3 balls in 3 teams mode" }
-  },
-  creditsTitle = "<p align='center'><font size='16px'>Credits (Volley)",
-  creditsText =
-  "<br><br><p align='left'><font size='12px'>The game was developed by <j>Refletz#6472 (Soristl)<n><br><br>BR/EN Translation: <j>Refletz#6472 (Soristl)<n><br><br>AR Translation: <j>Ionut_eric_pro#1679<n><br><br>FR Translation: <j>Rowed#4415<n><br><br>PL Translation: <j>Prestige#5656<n>",
   messageSetMaxPlayers = "Maximum number of players placed for",
   newPassword = "New password:",
   passwordRemoved = "<bv>Password removed<n>",
   messageMaxPlayersAlert = "<bv>The maximum number of players must be a minimum of 6 and a maximum of 20<n>",
   previousMessage = "<p align='center'>Back",
   nextMessage = "<p align='center'>Next",
-  realModeRules =
-  "<p align='center'><font size='16px'>Volley Real Mode Rules<br><br><p align='left'><font size='12px'><b>- Each team can join <b>transform</b> into a <vi>spherical object<n> only 3 times (except for the <b>serve</b> which is only 1 time)<br><br>- If the ball goes out on your team's side and <b>no one</b> on your team turned into a <vi>spherical object<n> the point is your team's<br><br>- If the ball went out and someone of your team <b>turned into</b> <vi><b>spherical object<b><n> the point belongs to the opponent<br><br>- Each player will serve the ball once <br><br>- If the player leaves the court, the player will be able to perform an action for <j>7 seconds<n>, otherwise the player will not be able to use the <j>space key<n><br><br>- The 1, 2, 3 and 4 keys change the player's strength",
-  titleSettings = "<p align='center'><font size='16px'>Room Settings</p>",
-  textSettings = "<p align='left'><font size='12px'><textformat leading='30'>Select game mode<br>Activate the !randomball command</textformat><br><br>Activate the !randommap command<br><br><br>Activate the !twoballs command</p>",
-  textSettings2 = "<p align='left'><font size='12px'><textformat leading='30'>Select the map size (!setmap) (Normal mode)<br>Activate the !consumables command (Normal mode)<br>Enable three balls on 3 teams mode<br>Enable minimalist mode on maps</textformat>",
-  msgAchievements = "<p align='left'><font size='14px'>Achievements:",
   msgsTrophies = {
     [1] = "Volleyball World Cup Trophy",
     [2] = "FootVolley Ultimate Team Badge",
@@ -175,7 +75,6 @@ lang.en = {
     [5] = "Volley Wild Card",
     [6] = ""
   },
-  mapSelect = 'Select a map'
 }
 
 lang.ar = {
@@ -183,34 +82,12 @@ lang.ar = {
   welcomeMessage2 = "<j>اكتب  !join للانضمام إلى المباراة.<n>",
   crashTitle = "حدث خطأ في Volley وتوقفت اللعبة",
   crashMessage = "التقط صورة لهذه الشاشة وأرسلها إلى المطورين على خادم Discord الخاص بنا:",
-  msgRedWinner = "فاز الفريق الأحمر!",
-  msgBlueWinner = "فاز الفريق الأزرق!",
-  menuOpenText =
-  "<br><br><a href='event:howToPlay'>كيفية اللعب</a><br><a href='event:realmode'>وضع الكرة الطائرة الحقيقي</a><br><a href='event:ranking'>التصنيف</a><br><a href='event:credits'>شكر خاص</a><br>",
-  closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>إغلاق",
-  helpTitle = "<p align='center'><font size='16px'>كيفية لعب الكرة الطائرة (" .. gameVersion .. ")",
-  helpText = {
-    [1] = { text = "<br><br><p align='right'><font size='12px'>هدف كرة الطائرة هو منع الكرة من السقوط إلى أرضية ملعب فريقك، ولتحقيق هذا، يمكنك تحويل الفأر الخاص بك إلى كائن دائري عن طريق الضغط على <j>[ مسطرة ]<n> مفتاح, ويعود الفأر إلى شكله الأصلي بعد 3 ثوانٍ. الفريق الذي يسجل 7 نقاط أولاً يفوز!<br>أول لاعب يدخل الغرفة يصبح Room Creator. إنشاء غرفة: <bv><a href='event:roomadmin'>/room *#volley0إسمك#0000</a><n><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - لتعديل لغة النمط<br><j>!join<n> <rose>*<n> - للإنضمام للمباراة<br><j>!leave<n> <rose>*<n> - لمغادرة المباراة والذهاب إلى منطقة المتفرجين<br><j>!resettimer<n> <vp>*<n> - قم بإعادة ضبط الوقت في الردهة قبل بدء المباراة<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - لتحديد خريطة معينة قبل بدء المباراة<br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - ضع كلمة مرور في الغرفة" },
-    [2] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف):<br><br><j>!winscore<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - تغيير الحد الأقصى لعدد النقاط للفوز بالمباراة<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - اختر ماب مخصص<br><j>!maps<n> - تظهر قائمة الخرائط<br><j>!votemap<n> <ch>[number]<n> - التصويت للحصول على ماب مخصص للمباراة القادمة<br><j>!setscore<n> <ch>[Player name]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - قم بتبديل نتيجة اللاعب بالرقم<br><j>!setscore<n> <ch>[Player name]<n> <rose>*<n> <vp>*<n> - يضيف +1 إلى نتيجة اللاعب<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[number]<n> <rose>*<n> <vp>*<n> - قم بتبديل نتيجة الفريق بالرقم<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - حدد وضع الكرة الطائرة المكون من 4 فرق" },
-    [3] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - يحدد الحد الأقصى لعدد اللاعبين لدخول الغرفة<br><j>!balls<n> - تظهر قائمة الكرات الخاصة بالنمط <br><j>!customball<n> <ch>[Number]<n> <vp>*<n> - حدد كرة خاصة للمباراة القادمة<br><j>!lobby<n> <rose>*<n> <vp>*<n> - إنهاء المباراة الجارية والعودة إلى الردهة<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - تحديد قوة شكل الفأر الكروي<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - يختار الوضع الخاص المكون من فريقين<br><j>!sync<n> <vp>*<n> - يختار النظام اللاعب ذو زمن الاستجابة الأقل لمزامنة الغرفة<br><j>!synctfm<n> <vp>*<n> - يقام نظام TFM باختيار اللاعب صاحب أقل زمن استجابة لمزامنة الغرفة." },
-    [4] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف)<br><br><j>!skiptimer<n> <vp>*<n> - يتخطى وقت الانتظار لبدء اللعبة إلى 5 ثواني <br><j>!realmode<n> <ch>[true or false خطأ]<n> <vp>*<n> - تحديد الوضع الحقيقي للكرة الطائرة<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - ينشط كرتين في اللعبة<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - اختر عنصرًا مستهلكًا به المفاتيح (7 و 8 و 9 و 0) وتفعيلها بالضغط على M في الوضع العادي<br><j>!settings<n> <vp>*<n> - الأمر بإجراء الإعدادات العامة في الغرفة<br><j>!setsync<n> <vp>*<n> - يحدد المزامنة للمشغل<br><j>!crown<n> <ch>[true or false]<n> - تمكين/تعطيل صور التاج" },
-    [5] = { text = "<p align='right'><font size='12px'><br><br>الأوامر (<rose>*<n> = أثناء المباراة | <vp>*<n> = أوامر المشرف)<br><br><j>!profile<n> <vp>*<n> - يعرض ملفك الشخصي على Volley، ويمكنك أيضًا فتح ملفك الشخصي باستخدام مفتاح P<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - يعرض الملف الشخصي للاعب المحدد في الكرة الطائرة<br><j>!stoptimer<n> <vp>*<n> - يوقف وقت الانتظار <br><j>!3teamsmode<n> <ch>[true or false]<n> <vp>*<n> - لتفعيل وضع 3 فرق<br><j>!threeballs<n> <ch>[true or false]<n> <vp>*<n> - لتفعيل وضع 3 كرات في وضع 3 فرق" }
-  },
-  creditsTitle = "<p align='center'><font size='16px'>شكر خاص (الكرة الطائرة)",
-  creditsText =
-  "<br><br><p align='right'><font size='12px'>تم تطوير اللعبة من طرف <j>Refletz#6472 (Soristl)<n><br><br>ترجمة BR/EN: <j>Refletz#6472 (Soristl)<n><br><br>ترجمة AR: <j>Ionut_eric_pro#1679<n><br><br>ترجمة FR: <j>Rowed#4415<n><br><br>ترجمة PL: <j>Prestige#5656<n>",
   messageSetMaxPlayers = "الحد الأقصى لعدد اللاعبين الذين تم وضعهم هو",
   newPassword = "كلمة المرور الجديدة:",
   passwordRemoved = "<bv>تمت إزالة كلمة المرور<n>",
   messageMaxPlayersAlert = "<bv>يجب أن يكون الحد الأقصى لعدد اللاعبين 6 لاعبين كحد أدنى و20 كحد أقصى<n>",
   previousMessage = "<p align='center'>الخلف",
   nextMessage = "<p align='center'>التالي",
-  realModeRules =
-  "<p align='center'><font size='16px'>قواعد الوضع الحقيقي للكرة الطائرة<br><br><p align='right'><font size='12px'><b>- يمكن لكل فريق الانضمام <b>يتحول</b> إلى <vi>جسم كروي<n> 3 مرات فقط (باستثناء <b>الإرسال</b> الذي يكون مرة واحدة فقط)<br><br>- إذا ذهبت الكرة خرجت إلى جانب فريقك و<b>لم يتحول أي شخص</b> في فريقك إلى <vi>جسم كروي<n> فالنقطة تخص فريقك<br><br>-  إذا خرجت الكرة وشخص ما من فريقك الفريق <b>الذي تحول إلى</b> <vi><b>جسم كروي<b><n> النقطة مملوكة للخصم<br><br>- سيرسل كل لاعب الكرة مرة واحدة  <br><br>-فسيتمكن اللاعب من تنفيذ إجراء لمدة <j>7 ثوانٍ<n>، وإلا فلن يتمكن اللاعب من استخدام <j>مفتاح المسافة<n><br><br>-تعمل المفاتيح 1 و2 و3 و4 على تغيير قوة اللاعب",
-  titleSettings = "<p align='center'><font size='16px'>إعدادات الغرفة</p>",
-  textSettings = "<p align='left'><font size='12px'><textformat leading='30'>اختر وضع اللعبة<br>تفعيل أمر !randomball</textformat><br><br>تفعيل أمر !randommap<br><br><br>تفعيل أمر !twoballs</p>",
-  textSettings2 = "<p align='left'><font size='12px'><textformat leading='30'>حدد حجم الخريطة (!setmap) (الوضع العادي)<br>قم بتنشيط أمر !consumables (الوضع العادي)<br>تفعيل وضع ثلاث كرات لثلاثة فرق<br>فعّل الوضع المبسط على الخرائط</textformat>",
-  msgAchievements = "<p align='right'><font size='14px'>الإنجازات:",
   msgsTrophies = {
     [1] = "كأس العالم للكرة الطائرة",
     [2] = "شارة فريق FootVolley Ultimate Team",
@@ -219,7 +96,6 @@ lang.ar = {
     [5] = "شارة الكرة الطائرة البرية",
     [6] = ""
   },
-  mapSelect = 'حدد الخريطة'
 }
 
 lang.fr = {
@@ -227,34 +103,12 @@ lang.fr = {
   welcomeMessage2 = "<j>Tapez !join pour rejoindre la partie<n>",
   crashTitle = "Volley a rencontré une erreur et s'est arrêté",
   crashMessage = "Prenez une capture d'écran et envoyez-la aux développeurs sur notre Discord :",
-  msgRedWinner = "L'équipe rouge a gagné!",
-  msgBlueWinner = "L'équipe bleue a gagné!",
-  menuOpenText =
-  "<br><br><a href='event:howToPlay'>Comment jouer</a><br><a href='event:realmode'>Mode Réel de Volley</a><br><a href='event:ranking'>Ranking</a><br><a href='event:credits'>Crédits</a><br>",
-  closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Fermer",
-  helpTitle = "<p align='center'><font size='16px'>Comment jouer au Volley (" .. gameVersion .. ")",
-  helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>L'objectif du volley est d'éviter que la balle ne tombe sur le sol de votre côté du terrain, et pour éviter cela, vous pouvez transformer votre souris en un objet circulaire en pressant la touche <j><br>[ Espace ]<n>, la souris reprend sa forme originale 3 secondes plus tard. L'équipe qui marque 7 points en première gagne!<br>Le premier joueur du salon devient Room Creator. Créer un salon: <bv><a href='event:roomadmin'>/salon *#volley0VotreNom#0000</a><n><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Pour modifier la langue du mini-jeu<br><j>!join<n> <rose>*<n> - Pour rejoindre la partie<br><j>!leave<n> <rose>*<n> - Pour quitter la partie et aller dans la zone des spectateurs<br><j>!resettimer<n> <vp>*<n> - Réinitialise le temps dans le lobby avant de commencer la partie<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Pour sélectionner une carte spécifique avant de commencer la partie" },
-    [2] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin):<br><br><j>!password / !pw<n> <ch>[password]<n> <vp>*<n> - Mettre un mot de passe dans le salon<br><j>!winscore<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score à atteindre pour gagner la partie<br><j>!customMap<n> <ch>[true ou false]<n> <ch>[index de la carte]<n> <vp>*<n> - Sélectionne une carte customisée<br><j>!maps<n> - Affiche la liste de cartes<br><j>!votemap<n> <ch>[nombre]<n> - Vote pour une carte customisée pour la prochaine partie<br><j>!setscore<n> <ch>[Nom du joueur]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score du joueur par le nombre<br><j>!setscore<n> <ch>[Nom du joueur]<n> <rose>*<n> <vp>*<n> - Ajoute +1 au score du joueur<br><j>!setscore<n> <ch>[red ou blue]<n> <ch>[nombre]<n> <rose>*<n> <vp>*<n> - Change le score de l'équipe par le nombre<br><j>!4teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode de 4 équipes au Volley" },
-    [3] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes admin)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Sélectionne le nombre maximum de joueurs pouvant entrer dans le salon<br><j>!balls<n> - Affiche la liste des balles customisées du #Volley<br><j>!customball<n> <ch>[Nombre]<n> <vp>*<n> - Sélectionne une balle customisée pour la prochaine partie<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Termine un match en cours et retourne au lobby<br><j>!setplayerforce<n> <ch>[Nombre: 0 - 1.05]<n> <vp>*<n> - Sélectionne la force pour l'objet sphérique de la souris<br><j>!2teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode de jeu spécial à 2 équipes<br><j>!sync<n> <vp>*<n> - Le système choisit le joueur avec la latence la plus faible pour synchroniser le salon<br><j>!synctfm<n> <vp>*<n> - Le système TFM choisit le joueur avec la latence la plus faible pour synchroniser le salon" },
-    [4] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes amdin)<br><br><j>!skiptimer<n> <vp>*<n> - Commence la partie le plus vite possible<br><j>!realmode<n> <ch>[true ou false]<n> <vp>*<n> - Sélectionne le mode réel de volée<br><j>!twoballs<n> <ch>[true ou false] <n> <vp>*<n> - Active deux balles dans le jeu<br><j>!consumables<n> <ch>[true ou false]<n> <vp>*<n> - Choisissez un consommable avec les touches (7, 8, 9 et 0) et activez-les en appuyant sur M en mode normal<br><j>!settings<n> <vp>*<n> - Commande pour effectuer les réglages globaux dans la pièce<br><j>!setsync<n> <vp>*<n> - Sélectionne la synchronisation pour le lecteur<br><j>!crown<n> <ch>[true ou false]<n> - Activer/désactiver les images de couronne" },
-    [5] = { text = "<p align='left'><font size='12px'><br><br>Commandes (<rose>*<n> = durant la partie | <vp>*<n> = commandes amdin)<br><br><j>!profile<n> <vp>*<n> - Affiche votre profil sur Volley, vous pouvez également ouvrir votre profil en utilisant la touche P<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - Affiche le profil du joueur sélectionné dans Volley<br><j>!stoptimer<n> <vp>*<n> - Arrête le temps du lobby<br><j>!3teamsmode<n> <ch>[true ou false]<n> <vp>*<n> - Active le mode à 3 équipes<br><j>!threeballs<n> <ch>[true ou false]<n> <vp>*<n> - Active le mode à 3 balles en mode 3 équipes" }
-  },
-  creditsTitle = "<p align='center'><font size='16px'>Crédits (Volley)",
-  creditsText =
-  "<br><br><p align='left'><font size='12px'>Le jeu a été développé par <j>Refletz#6472 (Soristl)<n><br><br>BR/EN Translation: <j>Refletz#6472 (Soristl)<n><br><br>AR Translation: <j>Ionut_eric_pro#1679<n><br><br>FR Translation: <j>Rowed#4415<n><br><br>PL Translation: <j>Prestige#5656<n>",
   messageSetMaxPlayers = "Nombre de joueurs maximum mis à",
   newPassword = "Nouveau mot de passe:",
   passwordRemoved = "<bv>Mot de passe retiré<n>",
   messageMaxPlayersAlert = "<bv>Le maximum de joueurs doit être au minimum de 6 et au maximum de 20<n>",
   previousMessage = "<p align='center'>Précédent",
   nextMessage = "<p align='center'>Suivant",
-  realModeRules =
-  "<p align='center'><font size='16px'>Règles du Volley Real Mode<br><br><p align='left'><font size='12px'><b>- Chaque équipe peut se <b>transformer</b> en un <vi>objet sphérique<n> seulement 3 fois (sauf pour le <b>service</b> où ce n'est qu'UNE fois)<br><br>- Si la balle va dehors de votre côté du terrain et que <b>personne</b> de votre équipe ne s'est transformé en un <vi>objet sphérique<n> le point est pour votre équipe<br><br>- Si la balle va dehors et que quelqu'un de votre équipe <b>s'est transformé</b> en un <vi><b>objet sphérique<b><n> le point revient à l'adversaire<br><br>- Chaque joueur servira la balle une fois <br><br>- Si le joueur quitte le terrain, le joueur pourra effectuer une action pendant <j>7 secondes<n>, autrement le joueur ne sera pas capable d'utiliser la <j>touche espace<n><br><br>- Les touches 1, 2, 3 et 4 changent la force du joueur.",
-  titleSettings = "<p align='center'><font size='16px'>Paramètres de la salle</p>",
-  textSettings = "<p align='left'><font size='12px'><textformat leading='30'>Sélectionner le mode de jeu<br>Activer la commande !randomball</textformat><br><br>Activer la commande !randommap<br><br><br>Activer la commande !twoballs</p>",
-  textSettings2 = "<p align='left'><font size='12px'><textformat leading='30'>Sélectionnez la taille de la carte (!setmap) (mode normal)<br>Activez la commande !consumables (mode normal)<br>Activez le mode à trois balles pour trois équipes.<br>Activer le mode minimaliste sur les cartes</textformat>",
-  msgAchievements = "<p align='left'><font size='14px'>Réalisations:",
   msgsTrophies = {
     [1] = "Trophée de la Coupe du Monde de Volleyball",
     [2] = "FootVolley Ultimate Team Badge",
@@ -263,7 +117,6 @@ lang.fr = {
     [5] = "Volley Wild Card badge",
     [6] = ""
   },
-  mapSelect = 'Sélectionner une carte'
 }
 
 lang.pl = {
@@ -271,34 +124,12 @@ lang.pl = {
   welcomeMessage2 = "<j>Wpisz !join, by dołączyć do meczu<n>",
   crashTitle = "Volley napotkał błąd i został zatrzymany",
   crashMessage = "Zrób zrzut ekranu i wyślij go twórcom na naszym Discordzie:",
-  msgRedWinner = "Drużyna czerwonych wygrała!",
-  msgBlueWinner = "Drużyna niebieskich wygrała!",
-  menuOpenText =
-  "<br><br><a href='event:howToPlay'>Jak grać</a><br><a href='event:realmode'>Volley Real Mode</a><br><a href='event:ranking'>Ranking</a><br><a href='event:credits'>Credits</a><br>",
-  closeUIText = "<p align='center'><font size='12px'><a href='event:closeWindow'>Close",
-  helpTitle = "<p align='center'><font size='16px'>Jak grać w Volley (" .. gameVersion .. ")",
-  helpText = {
-    [1] = { text = "<br><br><p align='left'><font size='12px'>Celem siatkówki jest zapobieganie upadkowi piłki na podłogę twojego boiska, a aby to osiągnąć, możesz zamienić myszkę w okrągły obiekt, naciskając przycisk <j>[ Space ]<n> Mysz wraca do pierwotnego kształtu po 3 sekundach. Drużyna, która pierwsza zdobędzie 7 punktów, wygrywa!<br>Pierwszy gracz w pokoju zostaje Room Creator. Stwórz swój pokój: <bv><a href='event:roomadmin'>/room *#volley0YourName#0000</a><n><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora):<br><br><j>!lang<n> <ch>" .. languages .. "<n> - Aby zmodyfikować język minigry<br><j>!join<n> <rose>*<n> - Aby dołączyć do meczu<br><j>!leave<n> <rose>*<n> - Aby opuścić mecz i przejść do strefy oglądających<br><j>!resettimer<n> <vp>*<n> - Resetuje czas w lobby przed rozpoczęciem się meczu<br><j>!setmap<n> <ch>[small/large/extra-large]<n> <vp>*<n> - Aby wybrać określoną mapę przed rozpoczęciem meczu<br><j>!password / !pw<n> <ch>[hasło]<n> <vp>*<n> - Ustaw hasło w pokoju" },
-    [2] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora):<br><br><j>!winscore<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień maksymalną ilość punktów by wygrać mecz<br><j>!customMap<n> <ch>[true or false]<n> <ch>[map index]<n> <vp>*<n> - Wybierz niestandardową mapę<br><j>!maps<n> - Pokazuje listę map<br><j>!votemap<n> <ch>[liczba]<n> - Głosowanie za niestadardową mapę w następnym meczu<br><j>!setscore<n> <ch>[nazwa gracza]<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień wynik gracza na liczbę<br><j>!setscore<n> <ch>[nazwa gracza]<n> <rose>*<n> <vp>*<n> - Dodaje +1 do wyniku gracza<br><j>!setscore<n> <ch>[red or blue]<n> <ch>[liczba]<n> <rose>*<n> <vp>*<n> - Zmień wynik drużyny<br><j>!4teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Wybierz 4-drużynowy Volley mode" },
-    [3] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora)<br><br><j>!setmaxplayers <ch>[6 - 20]<n> <vp>*<n> - Wybierz maksymalną ilość graczy, którzy mogą dołączyć do pokoju<br><j>!balls<n> - Pokazuje listę niestandardowych piłek #Volley<br><j>!customball<n> <ch>[liczba]<n> <vp>*<n> - Wybierz niestandardową piłkę na następny mecz<br><j>!lobby<n> <rose>*<n> <vp>*<n> - Zakończ mecz, który był w trakcie i wróć do lobby<br><j>!setplayerforce<n> <ch>[Number: 0 - 1.05]<n> <vp>*<n> - Wybierz siłę dla okrągłego obiektu myszy<br><j>!2teamsmode<n> <ch>[true or false]<n> <vp>*<n> - Wybierz tryb specjalny dwóch drużyn<br><j>!sync<n> <vp>*<n> - System wybiera gracza z najniższym opóźnieniem, aby zsynchronizować pokój<br><j>!synctfm<n> <vp>*<n> - System TFM wybiera gracza z najniższym opóźnieniem, aby zsynchronizować pokój" },
-    [4] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora)<br><br><j>!skiptimer<n> <vp>*<n> - Uruchom grę tak szybko, jak to możliwe<br><j>!realmode<n> <ch>[true or false]<n> <vp>*<n> - Wybiera tryb prawdziwej siatkówki<br><j>!twoballs<n> <ch>[true or false] <n> <vp>*<n> - Aktywuje dwie kule w grze<br><j>!consumables<n> <ch>[true or false]<n> <vp>*<n> - Wybierz materiał eksploatacyjny za pomocą klawiszy (7, 8, 9 i 0) i aktywuj je naciskając M w trybie normalnym<br><j>!settings<n> <vp>*<n> - Polecenie wykonania globalnych ustawień w pomieszczeniu<br><j>!setsync<n> <vp>*<n> - Wybiera synchronizację odtwarzacza<br><j>!crown<n> <ch>[true or false]<n> - Włącz/wyłącz obrazy korony" },
-    [5] = { text = "<p align='left'><font size='12px'><br><br>Komendy (<rose>*<n> = podczas meczu | <vp>*<n> = komendy administratora)<br><br><j>!profile<n> <vp>*<n> - Pokazuje Twój profil na Volley, możesz także otworzyć swój profil za pomocą klawisza P<br><j>!profile<n> <ch>[playerName#0000]<n> <vp>*<n> - Pokazuje profil wybranego zawodnika w grze Volley<br><j>!stoptimer<n> <vp>*<n> - Zatrzymuje czas w poczekalni<br><j>!3teamsmode<n> <ch>[true lub false]<n> <vp>*<n> - Aktywuje tryb 3 drużyn<br><j>!threeballs<n> <ch>[true lub false]<n> <vp>*<n> - Aktywuje tryb 3 piłek w trybie 3 drużyn" }
-  },
-  creditsTitle = "<p align='center'><font size='16px'>Credits (Volley)",
-  creditsText =
-  "<br><br><p align='left'><font size='12px'>Gra została stworzona przez <j>Refletz#6472 (Soristl)<n><br><br>BR/EN Tłumaczenie: <j>Refletz#6472 (Soristl)<n><br><br>AR Tłumaczenie: <j>Ionut_eric_pro#1679<n><br><br>FR Tłumaczenie: <j>Rowed#4415<n><br><br>PL Tłumaczenie: <j>Prestige#5656<n>",
   messageSetMaxPlayers = "Z maksymalną liczbą graczy umieszczoną dla",
   newPassword = "Nowe hasło:",
   passwordRemoved = "<bv>Hasło usunięte<n>",
   messageMaxPlayersAlert = "<bv>Maksymalna liczba graczy musi wynosić minimum 6, a maksimum 20<n>",
   previousMessage = "<p align='center'>Powrót",
   nextMessage = "<p align='center'>Następny",
-  realModeRules =
-  "<p align='center'><font size='16px'>Zasady trybu Volley Real Mode<br><br><p align='left'><font size='12px'><b>- Każda drużyna może się zmienić <b>transform</b> w <vi>okrągły obiekt<n> tylko 3 razy (nielicząc <b>serwa</b> który jest tylko raz)<br><br>- Jeśli piłka wyląduje poza boiskiem po stronie twojego zespołu i <b>nikt</b> z twojej drużyny nie przekształcił się w <vi>okrągły obiekt<n> wtedy punkt jest zdobyty przez twoją drużynę<br><br>- Jeśli piłka wylądowała poza boiskiem i ktoś z twojej drużyny <b>zmienił się w</b> <vi><b>okrągły obiekt<b><n> wtedy punkt należy do drużyny przeciwnej<br><br>- Każdy z graczy serwuje raz <br><br>- Jeśli zawodnik opuści boisko, będzie mógł wykonać akcję przez <j>7 sekund<n>, w przeciwnym razie zawodnik nie będzie mógł użyć <j>klawiszu spacji<n><br><br>- Klawisze 1, 2, 3 i 4 zmieniają siłę gracza",
-  titleSettings = "<p align='center'><font size='16px'>Ustawienia pokoju</p>",
-  textSettings = "<p align='left'><font size='12px'><textformat leading='30'>Wybierz tryb gry<br>Aktywuj polecenie !randomball</textformat><br><br>Aktywuj polecenie !randommap<br><br><br>Aktywuj polecenie !twoballs</p>",
-  textSettings2 = "<p align='left'><font size='12px'><textformat leading='30'>Wybierz rozmiar mapy (!setmap) (tryb normalny)<br>Aktywuj polecenie !consumables (tryb normalny)<br>Aktywuj tryb gry z trzema piłkami dla trzech drużyn.<br>Włącz tryb minimalistyczny na mapach</textformat>",
-  msgAchievements = "<p align='left'><font size='14px'>Osiągnięcia:",
   msgsTrophies = {
     [1] = "Trofeum Pucharu Świata w siatkówce",
     [2] = "FootVolley Ultimate Team Badge",
@@ -307,7 +138,6 @@ lang.pl = {
     [5] = "Volley Wild Card badge",
     [6] = ""
   },
-  mapSelect = 'Wybierz mapę'
 }
 
 lang.en.profile = {
@@ -353,27 +183,27 @@ lang.ar.profile = {
 
 lang.en.ranking = {
   title = "ROOM RANKING", you = "Your rank", player = "Player · click to view profile", matches = "Matches", rate = "Win %",
-  players = "%d ranked players", teamWins = "Wins by team", teams = { "Red", "Blue", "Yellow", "Green" },
+  players = "%d ranked players", teams = { "Red", "Blue", "Yellow", "Green" },
   empty = "No matches played in this mode yet.", findMe = "Find my position"
 }
 lang.fr.ranking = {
   title = "CLASSEMENT DU SALON", you = "Ta position", player = "Joueur · cliquer pour voir le profil", matches = "Matchs", rate = "Victoire %",
-  players = "%d joueurs classés", teamWins = "Victoires par équipe", teams = { "Rouge", "Bleu", "Jaune", "Vert" },
+  players = "%d joueurs classés", teams = { "Rouge", "Bleu", "Jaune", "Vert" },
   empty = "Aucun match joué dans ce mode pour le moment.", findMe = "Trouver ma position"
 }
 lang.br.ranking = {
   title = "CLASSIFICAÇÃO DA SALA", you = "Sua posição", player = "Jogador · clique para ver o perfil", matches = "Partidas", rate = "Vitória %",
-  players = "%d jogadores classificados", teamWins = "Vitórias por equipe", teams = { "Verm.", "Azul", "Amar.", "Verde" },
+  players = "%d jogadores classificados", teams = { "Verm.", "Azul", "Amar.", "Verde" },
   empty = "Nenhuma partida jogada neste modo ainda.", findMe = "Encontrar minha posição"
 }
 lang.pl.ranking = {
   title = "RANKING POKOJU", you = "Twoja pozycja", player = "Gracz · kliknij, aby zobaczyć profil", matches = "Mecze", rate = "Wygrane %",
-  players = "%d sklasyfikowanych graczy", teamWins = "Wygrane drużyn", teams = { "Czerw.", "Nieb.", "Żółty", "Ziel." },
+  players = "%d sklasyfikowanych graczy", teams = { "Czerw.", "Nieb.", "Żółty", "Ziel." },
   empty = "Nie rozegrano jeszcze meczów w tym trybie.", findMe = "Znajdź moją pozycję"
 }
 lang.ar.ranking = {
   title = "ترتيب الغرفة", you = "ترتيبك", player = "اللاعب · اضغط لعرض الملف", matches = "مباريات", rate = "الفوز %",
-  players = "%d لاعبين مصنفين", teamWins = "انتصارات الفرق", teams = { "أحمر", "أزرق", "أصفر", "أخضر" },
+  players = "%d لاعبين مصنفين", teams = { "أحمر", "أزرق", "أصفر", "أخضر" },
   empty = "لم تلعب أي مباريات في هذا الوضع بعد.", findMe = "اعثر على ترتيبي"
 }
 
@@ -387,14 +217,14 @@ lang.ar.ranking = {
 -- forward declarations must remain nil until then. Host event callbacks stay global.
 local gameState, gameTeams, gameBalls, gameScores, gameLives
 local gameMaps, gamePoints, gameRound, groundProfile, lobbyTransition
-local mapBackgrounds, floorVisuals, clubhouse, gameCrowns
+local clubhouse, gameCrowns
 
 -- Real serve methods are defined across the leave, serve and ball modules.
 local realServe = {}
 
 -- Internal APIs are private to this assembled chunk. Methods attach at their original load positions.
--- Scheduling API and retained timer handles; active timers remain private to timer.lua.
-local timers = { handles = {} }
+-- Scheduling API; active timers remain private to timer.lua.
+local timers = {}
 -- Map requests and readiness confirmation share the scheduler's map state.
 local mapLoad = {}
 -- Coordinates match completion, court reduction and lobby initialization.
@@ -407,8 +237,6 @@ local roomConfig = { lobbySlots = {} }
 local roomSync = {}
 -- Voting operations; round counters live in gameState.voting.
 local mapVoting = {}
--- Text formatting helpers without mutable state.
-local textUtil = {}
 -- Per-player tables. Each leaf keeps its own initialization/reset boundary.
 local playerState = { consumables = {} }
 
@@ -527,7 +355,7 @@ end
 local function sampleTimerTime(timer, now)
   local elapsed = math.max(0, now - timer.lastTime)
   timer.lastTime = now
-  if not timer.isPaused and not (timer.round ~= nil and timerState.gameplayPaused)
+  if not (timer.round ~= nil and timerState.gameplayPaused)
     and (not timer.map or timer.loading or mapState.ready) then
     timer.currentTime = timer.currentTime + elapsed
   end
@@ -609,7 +437,6 @@ end
 function mapLoad.finish()
   sampleAllTimerTimes()
   gameMaps.applyPlayerCeiling()
-  gameMaps.restorePlatformsWalls()
   mapState.ready = true
 end
 
@@ -631,7 +458,7 @@ function timers.add(callback, ms, loops, label, ...)
   timerState.active[id] = {
     callback = callback, time = ms, loops = loops or 1, label = label,
     arguments = { n = select('#', ...), ... }, currentTime = 0,
-    currentLoop = 0, isPaused = false, lastTime = os.time()
+    currentLoop = 0, lastTime = os.time()
   }
   if type(label) == 'string' then
     local ids = timerState.labels[label] or {}
@@ -674,24 +501,6 @@ function timers.find(label)
   return first
 end
 
-function timers.pause(id)
-  if type(id) == 'string' then id = timers.find(id) end
-  local timer = timerState.active[id]
-  if not timer then return false end
-  sampleTimerTime(timer, os.time())
-  timer.isPaused = true
-  return true
-end
-
-function timers.resume(id)
-  if type(id) == 'string' then id = timers.find(id) end
-  local timer = timerState.active[id]
-  if not timer or not timer.isPaused then return false end
-  sampleTimerTime(timer, os.time())
-  timer.isPaused = false
-  return true
-end
-
 function timers.remove(id)
   if type(id) == 'string' then
     return timers.removeMatching('label', id)
@@ -707,15 +516,6 @@ function timers.clearRound()
   timers.removeMatching('round')
 end
 
-function timers.clear()
-  timerState.gameplayPaused = false
-  resetMapState()
-  timerState.round = timerState.round + 1
-  timerState.active = {}
-  timerState.labels = {}
-  timerState.snapshot = nil
-end
-
 function timers.tick()
   local now = os.time()
   -- Each invocation keeps its own immutable list. Callbacks only invalidate
@@ -724,7 +524,7 @@ function timers.tick()
   for _, id in ipairs(pending) do
     local timer = timerState.active[id]
     if timer then sampleTimerTime(timer, now) end
-    if timer and not timer.isPaused and not (timer.round ~= nil and timerState.gameplayPaused)
+    if timer and not (timer.round ~= nil and timerState.gameplayPaused)
       and (not timer.map or timer.loading or mapState.ready) then
       if timer.currentTime >= timer.time then
         -- Run at most once per host tick: never burst stale physics callbacks
@@ -785,60 +585,7 @@ end
 
 -- from https://www.lua.org/pil/11.4.html
 local branch = "production"
---[[
-
-local admins =
-{
-  ["Refletz#6472"] = true,
-  ["Soristl1#0000"] = true,
-  ["Axeldoton#0000"] = true,
-  ["Nagi#6356"] = true,
-  ["Wreft#5240"] = true,
-  ["Lylastyla#0000"] = true,
-  ["Tanarchosl#4785"] = true,
-  ["Sadzia#0000"] = true
-}
-
-local permanentAdmins =
-{
-  "Refletz#6472",
-  "Lylastyla#0000",
-  "Sadzia#0000"
-}
-
-local inactivePermanentAdmins = {
-  "Soristl1#0000",
-  "Nagi#6356",
-  "Wreft#5240",
-  "Tanarchosl#4785",
-  "Axeldoton#0000",
-  "Rowed#4415"
-}
-
-local temporaryPermanentAdmins = {
-  "Anubis#0186"
-}
-]]
-
--- load user perms from map
---[[
-local USER_PERMISSIONS = {
-  -- permanent admins
-  ["Refletz#6472"] = 5,
-  ["Wreft#5240"] = 5,
-  ["Lylastyla#0000"] = 5,
-  -- inactive permanents
-  ["Soristl1#0000"] = 4,
-  ["Tanarchosl#4785"] = 4,
-  ["Nagi#6356"] = 4,
-  -- temporary permanents
-  ["Anubis#0186"] = 3,
-  -- regular admins
-  ["Tanatosl#0000"] = 2,
-  -- normal player
-  ["Tanathree#0000"] = 1
-}
-]]
+-- User permissions are loaded from the lobby map XML.
 roomConfig.permissions = {}
 
 if branch == "test" then
@@ -953,14 +700,12 @@ local greenCrown = { '1a078531cc4.png', '1a078533435.png', '1a078534ba9.png', '1
 sessionRanking.crown = {}
 
 playerState.achievements = {}
-uiState.playerAchievementsImages = {}
 playerState.trophyImage = {}
 uiState.isOpenProfile = {}
 roomConfig.statisticsCutoff = 0
 
 uiState.selectMapOpen = {}
 uiState.selectMapPage = {}
-uiState.selectMapImages = {}
 uiState.selectBallOpen = {}
 uiState.selectBallPage = {}
 uiState.customMapCommand = {}
@@ -972,57 +717,29 @@ gameState.court.playerSpawns[3] = {}
 gameState.court.playerSpawns[4] = {}
 playerState.afk = {}
 uiState.pagePlayerSettings = {}
-roomConfig.maxSettingsPages = 2
 roomConfig.lobbySlots.threeTeams = {id = {1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13}, x = {100, 280, 460, 640, 100, 280, 460, 640, 100, 280, 460, 640}, y = {100, 100, 100, 100, 160, 160, 160, 160, 220, 220, 220, 220}}
 playerState.dead = {}
 playerState.pressSpace = {}
-gameState.court.webY = 460
 gameState.court.pointAreas[1] = {}
 gameState.court.pointAreas[2] = {}
 gameState.court.pointAreas[3] = {}
 gameState.court.pointAreas[4] = {}
 
-
-
--- local keys = {32, 0, 1, 2, 3, 49, 50, 51, 52, 55, 56, 57, 48, 77, 76, 80}
-
 gameState.court.groundLineY = 368
 
--- Player records retain skills and session data across reconnects.
+-- Player records retain movement and transformation settings across reconnects.
 -- Gameplay, UI and ranking tables keep their separate reset lifetimes.
 
 playerState.data = {}
 function playerRuntime.initializeData(name)
-  local playersList = tfm.get.room.playerList
   if playerState.data[name] then return false end
 
   playerState.data[name] = {
-    playerName = name,
-
-    -- Related to skills:
-    skills = { 'Dash', 'Hop', 'Vampire' },
-    cooldowns = { 5000, 10000, 15000 },
-    skillPoints = 0,
-    unlocked = {},
-    equipped = { 'Locked', 'Locked', 'Locked' },
-
-    -- Copy from api
-    isVampire = false,
-    id = playersList[name].id,
-    x = playersList[name].x,
-    y = playersList[name].y,
-    vx = playersList[name].vx,
-    vy = playersList[name].vy,
-    averageLatency = playersList[name].averageLatency,
-
-    -- utils
     offsets = { x = 15, y = 1 },
     transformDuration = 3
   }
 
   playerRuntime.bindKeys(name)
-  -- This copy makes possible to set custom keybinds
-  -- players[name][KEYS] = KEYS
   return true
 end
 
@@ -1060,7 +777,6 @@ for name, data in pairs(tfm.get.room.playerList) do
   uiState.customMapCommand[name] = true
   uiState.selectMapOpen[name] = false
   uiState.selectMapPage[name] = 1
-  uiState.selectMapImages[name] = {}
   uiState.selectBallOpen[name] = false
   uiState.selectBallPage[name] = 1
 
@@ -1073,7 +789,6 @@ for name, data in pairs(tfm.get.room.playerList) do
 
   uiState.pagePlayerSettings[name] = 1
   playerState.afk[name] = os.time()
-  uiState.playerAchievementsImages[name] = {}
   playerState.crownVisible[name] = true
   sessionRanking.stats.normal[name] = playerRuntime.createStats(name)
   uiState.pageNormalMode[name] = 1
@@ -1192,20 +907,10 @@ local balls = {
   [26] = { id = 6, isImage = true, image = '1a0dc9bb6a4.png', name = 'Plasma Core ball', category = 'special', size = 40, skinScale = 1, previewImage = '1a0dc9bb6a4.png', previewSize = 40 },
   [27] = { id = 6, isImage = true, image = '1a0dc9bce14.png', name = 'Slime ball', category = 'special', size = 40, skinScale = 1, previewImage = '1a0dc9bce14.png', previewSize = 40 },
   [28] = { id = 6, isImage = true, image = '1a0dc9be586.png', name = 'Clockwork ball', category = 'special', size = 40, skinScale = 1, previewImage = '1a0dc9be586.png', previewSize = 40 }
-  -- [99] = {
-  --   id = 6,
-  --   isImage = no,
-  --   image = '',
-  --   name = 'Custom ball'
-  -- }
 }
 
--- Attaches the ball skin image to a spawned ball object.
 -- Hosted skins are pre-scaled on 40x40 canvases; render at 1x with centered offsets.
 -- previewImage/previewSize preserve the existing selector artwork.
-function roomConfig.attachSelectedBallSkin(objId)
-  clubhouse.ballSkins.spawn(objId, balls[gameState.match.balls.customBallId])
-end
 
 
 
@@ -4679,763 +4384,6 @@ clubhouse = {
       ["ar"] = "اختيار لاعب المزامنة يدويًا."
     }
   },
-  ["help"] = {
-    ["fr"] = {
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Bien commencer",
-          "",
-          "Empêche le ballon de toucher le sol de ton côté du filet. Les conditions de victoire dépendent du mode",
-          "et des réglages du salon.",
-          "",
-          "Appuie sur Espace pour transformer ta souris et renvoyer le ballon. La transformation est temporaire.",
-          "",
-          "Dans le lobby, choisis une place libre pour rejoindre une équipe. Une place occupée affiche le pseudo du",
-          "joueur.",
-          "",
-          "P ouvre ton profil ; L ouvre le classement du salon. Ces statistiques concernent la session en cours."
-        },
-        ["keys"] = { "help.objective", "help.transform", "help.join", "help.shortcuts" }
-      },
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Bien commencer",
-          "",
-          "Le premier joueur éligible devient Room Creator et reçoit au moins les droits d’admin de niveau 2. Ce",
-          "rôle n’est pas transféré automatiquement.",
-          "",
-          "Les cartes proposent un choix et un vote. Les ballons proposent uniquement un choix. Les actions",
-          "disponibles dépendent de tes droits et de l’état de la partie.",
-          "",
-          "Certaines commandes exigent des droits d’admin et ne sont disponibles que dans certains modes."
-        },
-        ["keys"] = { "help.creator", "help.selection", "help.admin_notice" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Commandes des joueurs",
-          "",
-          "!lang AR/BR/EN/FR/PL — Changer la langue.",
-          "",
-          "!join — Rejoindre la partie.",
-          "",
-          "!leave — Quitter l’équipe et devenir spectateur.",
-          "",
-          "!profile [Name#0000] — Voir ton profil ou celui d’un joueur.",
-          "",
-          "!maps — Afficher la liste des cartes.",
-          "",
-          "!balls — Afficher la liste des ballons."
-        },
-        ["keys"] = { "command.01", "command.02", "command.03", "command.04", "command.05", "command.06" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Commandes des joueurs",
-          "",
-          "!votemap [index] — Voter pour une carte.",
-          "",
-          "!crown [true/false] — Afficher ou masquer les couronnes."
-        },
-        ["keys"] = { "command.07", "command.08" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Réglages du salon",
-          "",
-          "!settings — Ouvrir les réglages du salon.",
-          "",
-          "!pw [password] — Définir le mot de passe du salon.",
-          "",
-          "!winscore [number] — Définir le score nécessaire pour gagner.",
-          "",
-          "!setmaxplayers [6-20] — Définir la capacité du salon.",
-          "",
-          "!resettimer — Relancer le compte à rebours du lobby.",
-          "",
-          "!stoptimer — Arrêter ou reprendre le compte à rebours."
-        },
-        ["keys"] = { "command.09", "command.10", "command.11", "command.12", "command.13", "command.14" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Réglages du salon",
-          "",
-          "!skiptimer — Écourter l’attente avant le match.",
-          "",
-          "!lobby — Terminer la partie et revenir au lobby.",
-          "",
-          "!setmap [small/large/extra-large] — Choisir la taille du terrain.",
-          "",
-          "!custommap [true/false] [index] — Activer ou désactiver une carte personnalisée.",
-          "",
-          "!customball [index] — Choisir un ballon personnalisé.",
-          "",
-          "!setscore [Name#0000] [number] — Modifier le score d’un joueur ; sans nombre, ajouter un point."
-        },
-        ["keys"] = { "command.15", "command.16", "command.17", "command.18", "command.19", "command.20" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = { "Réglages du salon", "", "!setscore [red/blue] [number] — Modifier le score d’une équipe." },
-        ["keys"] = { "command.21" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modes et options",
-          "",
-          "!2teamsmode [true/false] — Activer ou désactiver le mode 2 équipes.",
-          "",
-          "!3teamsmode [true/false] — Activer ou désactiver le mode 3 équipes.",
-          "",
-          "!4teamsmode [true/false] — Activer ou désactiver le mode 4 équipes.",
-          "",
-          "!realmode [true/false] — Activer ou désactiver le Real Mode.",
-          "",
-          "!twoballs [true/false] — Activer ou désactiver les deux ballons.",
-          "",
-          "!threeballs [true/false] — Activer trois ballons dans le mode 3 équipes."
-        },
-        ["keys"] = { "command.22", "command.23", "command.24", "command.25", "command.26", "command.27" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modes et options",
-          "",
-          "!consumables [true/false] — Activer les consommables. Choisir avec 7, 8, 9 ou 0, puis utiliser avec M.",
-          "",
-          "!setplayerforce [0-1.05] — Régler la force de transformation."
-        },
-        ["keys"] = { "command.28", "command.29" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Réglages du salon",
-          "",
-          "!sync — Confier la synchronisation au joueur avec la latence la plus faible.",
-          "",
-          "!synctfm — Laisser Transformice choisir la synchronisation.",
-          "",
-          "!setsync — Choisir manuellement le joueur de synchronisation."
-        },
-        ["keys"] = { "command.30", "command.31", "command.32" }
-      }
-    },
-    ["en"] = {
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Getting started",
-          "",
-          "Keep the ball from hitting the floor on your side of the net. Win conditions depend on the mode and",
-          "room settings.",
-          "",
-          "Press Space to transform your mouse and return the ball. The transformation is temporary.",
-          "",
-          "In the lobby, choose an empty slot to join a team. Occupied slots show the player’s name.",
-          "",
-          "P opens your profile; L opens the room ranking. These statistics cover the current session.",
-          "",
-          "The first eligible player becomes Room Creator and receives at least level 2 admin rights. This role does",
-          "not transfer automatically."
-        },
-        ["keys"] = { "help.objective", "help.transform", "help.join", "help.shortcuts", "help.creator" }
-      },
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Getting started",
-          "",
-          "Maps offer selection and voting. Balls offer selection only. Available actions depend on your rights and",
-          "the match state.",
-          "",
-          "Some commands require admin rights and are only available in certain modes."
-        },
-        ["keys"] = { "help.selection", "help.admin_notice" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Player commands",
-          "",
-          "!lang AR/BR/EN/FR/PL — Change the language.",
-          "",
-          "!join — Join the match.",
-          "",
-          "!leave — Leave your team and spectate.",
-          "",
-          "!profile [Name#0000] — View your profile or another player’s.",
-          "",
-          "!maps — List the maps.",
-          "",
-          "!balls — List the balls."
-        },
-        ["keys"] = { "command.01", "command.02", "command.03", "command.04", "command.05", "command.06" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Player commands",
-          "",
-          "!votemap [index] — Vote for a map.",
-          "",
-          "!crown [true/false] — Show or hide crowns."
-        },
-        ["keys"] = { "command.07", "command.08" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Room controls",
-          "",
-          "!settings — Open room settings.",
-          "",
-          "!pw [password] — Set the room password.",
-          "",
-          "!winscore [number] — Set the score required to win.",
-          "",
-          "!setmaxplayers [6-20] — Set the room capacity.",
-          "",
-          "!resettimer — Restart the lobby countdown.",
-          "",
-          "!stoptimer — Stop or resume the countdown."
-        },
-        ["keys"] = { "command.09", "command.10", "command.11", "command.12", "command.13", "command.14" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Room controls",
-          "",
-          "!skiptimer — Shorten the wait before the match.",
-          "",
-          "!lobby — End the match and return to the lobby.",
-          "",
-          "!setmap [small/large/extra-large] — Choose the court size.",
-          "",
-          "!custommap [true/false] [index] — Enable or disable a custom map.",
-          "",
-          "!customball [index] — Choose a custom ball.",
-          "",
-          "!setscore [Name#0000] [number] — Change a player’s score; omit the number to add one point."
-        },
-        ["keys"] = { "command.15", "command.16", "command.17", "command.18", "command.19", "command.20" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = { "Room controls", "", "!setscore [red/blue] [number] — Change a team’s score." },
-        ["keys"] = { "command.21" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modes and options",
-          "",
-          "!2teamsmode [true/false] — Enable or disable 2-team mode.",
-          "",
-          "!3teamsmode [true/false] — Enable or disable 3-team mode.",
-          "",
-          "!4teamsmode [true/false] — Enable or disable 4-team mode.",
-          "",
-          "!realmode [true/false] — Enable or disable Real Mode.",
-          "",
-          "!twoballs [true/false] — Enable or disable two balls.",
-          "",
-          "!threeballs [true/false] — Enable three balls in 3-team mode."
-        },
-        ["keys"] = { "command.22", "command.23", "command.24", "command.25", "command.26", "command.27" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modes and options",
-          "",
-          "!consumables [true/false] — Enable consumables. Choose with 7, 8, 9 or 0, then use with M.",
-          "",
-          "!setplayerforce [0-1.05] — Set transformation strength."
-        },
-        ["keys"] = { "command.28", "command.29" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Room controls",
-          "",
-          "!sync — Assign synchronization to the lowest-latency player.",
-          "",
-          "!synctfm — Let Transformice choose synchronization.",
-          "",
-          "!setsync — Choose the sync player manually."
-        },
-        ["keys"] = { "command.30", "command.31", "command.32" }
-      }
-    },
-    ["br"] = {
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Primeiros passos",
-          "",
-          "Evite que a bola toque o chão do seu lado da rede. A vitória depende do modo e das configurações da",
-          "sala.",
-          "",
-          "Pressione Espaço para transformar seu rato e devolver a bola. A transformação é temporária.",
-          "",
-          "No lobby, escolha uma vaga para entrar em uma equipe. As vagas ocupadas mostram o nome do",
-          "jogador.",
-          "",
-          "P abre seu perfil; L abre a classificação da sala. As estatísticas são da sessão atual."
-        },
-        ["keys"] = { "help.objective", "help.transform", "help.join", "help.shortcuts" }
-      },
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Primeiros passos",
-          "",
-          "O primeiro jogador elegível se torna Room Creator e recebe pelo menos direitos de admin de nível 2. O",
-          "cargo não é transferido automaticamente.",
-          "",
-          "Mapas permitem escolher e votar. Bolas permitem apenas escolher. As ações dependem dos seus",
-          "direitos e do estado da partida.",
-          "",
-          "Alguns comandos exigem direitos de admin e só estão disponíveis em certos modos."
-        },
-        ["keys"] = { "help.creator", "help.selection", "help.admin_notice" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Comandos dos jogadores",
-          "",
-          "!lang AR/BR/EN/FR/PL — Alterar o idioma.",
-          "",
-          "!join — Entrar na partida.",
-          "",
-          "!leave — Sair da equipe e assistir.",
-          "",
-          "!profile [Name#0000] — Ver seu perfil ou o de outro jogador.",
-          "",
-          "!maps — Listar os mapas.",
-          "",
-          "!balls — Listar as bolas."
-        },
-        ["keys"] = { "command.01", "command.02", "command.03", "command.04", "command.05", "command.06" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Comandos dos jogadores",
-          "",
-          "!votemap [index] — Votar em um mapa.",
-          "",
-          "!crown [true/false] — Mostrar ou ocultar coroas."
-        },
-        ["keys"] = { "command.07", "command.08" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Controles da sala",
-          "",
-          "!settings — Abrir as configurações da sala.",
-          "",
-          "!pw [password] — Definir a senha da sala.",
-          "",
-          "!winscore [number] — Definir a pontuação para vencer.",
-          "",
-          "!setmaxplayers [6-20] — Definir a capacidade da sala.",
-          "",
-          "!resettimer — Reiniciar a contagem do lobby.",
-          "",
-          "!stoptimer — Parar ou retomar a contagem."
-        },
-        ["keys"] = { "command.09", "command.10", "command.11", "command.12", "command.13", "command.14" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Controles da sala",
-          "",
-          "!skiptimer — Encurtar a espera antes da partida.",
-          "",
-          "!lobby — Encerrar a partida e voltar ao lobby.",
-          "",
-          "!setmap [small/large/extra-large] — Escolher o tamanho da quadra.",
-          "",
-          "!custommap [true/false] [index] — Ativar ou desativar um mapa personalizado.",
-          "",
-          "!customball [index] — Escolher uma bola personalizada."
-        },
-        ["keys"] = { "command.15", "command.16", "command.17", "command.18", "command.19" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Controles da sala",
-          "",
-          "!setscore [Name#0000] [number] — Alterar a pontuação de um jogador; sem número, adicionar um",
-          "ponto.",
-          "",
-          "!setscore [red/blue] [number] — Alterar a pontuação de uma equipe."
-        },
-        ["keys"] = { "command.20", "command.21" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modos e opções",
-          "",
-          "!2teamsmode [true/false] — Ativar ou desativar o modo de 2 equipes.",
-          "",
-          "!3teamsmode [true/false] — Ativar ou desativar o modo de 3 equipes.",
-          "",
-          "!4teamsmode [true/false] — Ativar ou desativar o modo de 4 equipes.",
-          "",
-          "!realmode [true/false] — Ativar ou desativar o Real Mode.",
-          "",
-          "!twoballs [true/false] — Ativar ou desativar duas bolas.",
-          "",
-          "!threeballs [true/false] — Ativar três bolas no modo de 3 equipes."
-        },
-        ["keys"] = { "command.22", "command.23", "command.24", "command.25", "command.26", "command.27" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Modos e opções",
-          "",
-          "!consumables [true/false] — Ativar consumíveis. Escolher com 7, 8, 9 ou 0 e usar com M.",
-          "",
-          "!setplayerforce [0-1.05] — Ajustar a força da transformação."
-        },
-        ["keys"] = { "command.28", "command.29" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Controles da sala",
-          "",
-          "!sync — Atribuir a sincronização ao jogador com menor latência.",
-          "",
-          "!synctfm — Deixar o Transformice escolher a sincronização.",
-          "",
-          "!setsync — Escolher manualmente o jogador de sincronização."
-        },
-        ["keys"] = { "command.30", "command.31", "command.32" }
-      }
-    },
-    ["pl"] = {
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Pierwsze kroki",
-          "",
-          "Nie pozwól piłce dotknąć podłoża po twojej stronie siatki. Warunki zwycięstwa zależą od trybu i ustawień",
-          "pokoju.",
-          "",
-          "Naciśnij Spację, aby przemienić mysz i odbić piłkę. Przemiana jest tymczasowa.",
-          "",
-          "W lobby wybierz wolne miejsce, aby dołączyć do drużyny. Zajęte miejsca pokazują nazwę gracza.",
-          "",
-          "P otwiera profil, a L ranking pokoju. Statystyki dotyczą bieżącej sesji.",
-          "",
-          "Pierwszy uprawniony gracz zostaje Room Creator i otrzymuje co najmniej uprawnienia admina poziomu",
-          "2. Rola nie jest przekazywana automatycznie."
-        },
-        ["keys"] = { "help.objective", "help.transform", "help.join", "help.shortcuts", "help.creator" }
-      },
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "Pierwsze kroki",
-          "",
-          "Mapy można wybierać i głosować na nie. Piłki można tylko wybierać. Dostępne działania zależą od",
-          "uprawnień i stanu meczu.",
-          "",
-          "Niektóre komendy wymagają uprawnień admina i działają tylko w określonych trybach."
-        },
-        ["keys"] = { "help.selection", "help.admin_notice" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Komendy graczy",
-          "",
-          "!lang AR/BR/EN/FR/PL — Zmień język.",
-          "",
-          "!join — Dołącz do meczu.",
-          "",
-          "!leave — Opuść drużynę i obserwuj.",
-          "",
-          "!profile [Name#0000] — Zobacz swój profil lub profil gracza.",
-          "",
-          "!maps — Wyświetl listę map.",
-          "",
-          "!balls — Wyświetl listę piłek."
-        },
-        ["keys"] = { "command.01", "command.02", "command.03", "command.04", "command.05", "command.06" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "Komendy graczy",
-          "",
-          "!votemap [index] — Zagłosuj na mapę.",
-          "",
-          "!crown [true/false] — Pokaż lub ukryj korony."
-        },
-        ["keys"] = { "command.07", "command.08" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Zarządzanie pokojem",
-          "",
-          "!settings — Otwórz ustawienia pokoju.",
-          "",
-          "!pw [password] — Ustaw hasło pokoju.",
-          "",
-          "!winscore [number] — Ustaw wynik wymagany do wygranej.",
-          "",
-          "!setmaxplayers [6-20] — Ustaw limit graczy w pokoju.",
-          "",
-          "!resettimer — Uruchom ponownie odliczanie w lobby.",
-          "",
-          "!stoptimer — Zatrzymaj lub wznów odliczanie."
-        },
-        ["keys"] = { "command.09", "command.10", "command.11", "command.12", "command.13", "command.14" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Zarządzanie pokojem",
-          "",
-          "!skiptimer — Skróć oczekiwanie na mecz.",
-          "",
-          "!lobby — Zakończ mecz i wróć do lobby.",
-          "",
-          "!setmap [small/large/extra-large] — Wybierz rozmiar boiska.",
-          "",
-          "!custommap [true/false] [index] — Włącz lub wyłącz niestandardową mapę.",
-          "",
-          "!customball [index] — Wybierz niestandardową piłkę.",
-          "",
-          "!setscore [Name#0000] [number] — Zmień wynik gracza; bez liczby dodaj punkt."
-        },
-        ["keys"] = { "command.15", "command.16", "command.17", "command.18", "command.19", "command.20" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = { "Zarządzanie pokojem", "", "!setscore [red/blue] [number] — Zmień wynik drużyny." },
-        ["keys"] = { "command.21" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Tryby i opcje",
-          "",
-          "!2teamsmode [true/false] — Włącz lub wyłącz tryb 2 drużyn.",
-          "",
-          "!3teamsmode [true/false] — Włącz lub wyłącz tryb 3 drużyn.",
-          "",
-          "!4teamsmode [true/false] — Włącz lub wyłącz tryb 4 drużyn.",
-          "",
-          "!realmode [true/false] — Włącz lub wyłącz Real Mode.",
-          "",
-          "!twoballs [true/false] — Włącz lub wyłącz dwie piłki.",
-          "",
-          "!threeballs [true/false] — Włącz trzy piłki w trybie 3 drużyn."
-        },
-        ["keys"] = { "command.22", "command.23", "command.24", "command.25", "command.26", "command.27" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "Tryby i opcje",
-          "",
-          "!consumables [true/false] — Włącz przedmioty jednorazowe. Wybierz klawiszem 7, 8, 9 lub 0, użyj M.",
-          "",
-          "!setplayerforce [0-1.05] — Ustaw siłę przemiany."
-        },
-        ["keys"] = { "command.28", "command.29" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "Zarządzanie pokojem",
-          "",
-          "!sync — Przydziel synchronizację graczowi z najniższym opóźnieniem.",
-          "",
-          "!synctfm — Pozwól Transformice wybrać synchronizację.",
-          "",
-          "!setsync — Wybierz ręcznie gracza synchronizacji."
-        },
-        ["keys"] = { "command.30", "command.31", "command.32" }
-      }
-    },
-    ["ar"] = {
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "البداية",
-          "",
-          "امنع الكرة من لمس الأرض في جهتك من الشبكة. تعتمد شروط الفوز",
-          "على الوضع وإعدادات الغرفة.",
-          "",
-          "اضغط على المسافة لتحويل فأرتك وإعادة الكرة. التحول مؤقت.",
-          "",
-          "اختر مكانًا فارغًا في الردهة للانضمام إلى فريق. تعرض الأماكن",
-          "المشغولة أسماء اللاعبين.",
-          "",
-          "يفتح P ملفك ويفتح L ترتيب الغرفة. تخص هذه الإحصائيات الجلسة",
-          "الحالية."
-        },
-        ["keys"] = { "help.objective", "help.transform", "help.join", "help.shortcuts" }
-      },
-      {
-        ["group"] = "help.basics",
-        ["lines"] = {
-          "البداية",
-          "",
-          "يصبح أول لاعب مؤهل Room Creator ويحصل على صلاحيات مشرف من المستوى",
-          "2 على الأقل. لا ينتقل الدور تلقائيًا.",
-          "",
-          "يمكن اختيار الخرائط والتصويت لها، أما الكرات فيمكن اختيارها",
-          "فقط. تعتمد الإجراءات المتاحة على صلاحياتك وحالة المباراة.",
-          "",
-          "تتطلب بعض الأوامر صلاحيات مشرف ولا تتوفر إلا في أوضاع محددة."
-        },
-        ["keys"] = { "help.creator", "help.selection", "help.admin_notice" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "أوامر اللاعبين",
-          "",
-          "!lang AR/BR/EN/FR/PL — تغيير اللغة.",
-          "",
-          "!join — الانضمام إلى المباراة.",
-          "",
-          "!leave — مغادرة الفريق والمشاهدة.",
-          "",
-          "!profile [Name#0000] — عرض ملفك أو ملف لاعب آخر.",
-          "",
-          "!maps — عرض قائمة الخرائط.",
-          "",
-          "!balls — عرض قائمة الكرات."
-        },
-        ["keys"] = { "command.01", "command.02", "command.03", "command.04", "command.05", "command.06" }
-      },
-      {
-        ["group"] = "help.players",
-        ["lines"] = {
-          "أوامر اللاعبين",
-          "",
-          "!votemap [index] — التصويت لخريطة.",
-          "",
-          "!crown [true/false] — إظهار التيجان أو إخفاؤها."
-        },
-        ["keys"] = { "command.07", "command.08" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "إدارة الغرفة",
-          "",
-          "!settings — فتح إعدادات الغرفة.",
-          "",
-          "!pw [password] — تعيين كلمة مرور الغرفة.",
-          "",
-          "!winscore [number] — تعيين النتيجة المطلوبة للفوز.",
-          "",
-          "!setmaxplayers [6-20] — تعيين سعة الغرفة.",
-          "",
-          "!resettimer — إعادة بدء عدّ الردهة.",
-          "",
-          "!stoptimer — إيقاف العد أو استئنافه."
-        },
-        ["keys"] = { "command.09", "command.10", "command.11", "command.12", "command.13", "command.14" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "إدارة الغرفة",
-          "",
-          "!skiptimer — تقليل الانتظار قبل المباراة.",
-          "",
-          "!lobby — إنهاء المباراة والعودة إلى الردهة.",
-          "",
-          "!setmap [small/large/extra-large] — اختيار حجم الملعب.",
-          "",
-          "!custommap [true/false] [index] — تفعيل خريطة مخصصة أو تعطيلها.",
-          "",
-          "!customball [index] — اختيار كرة مخصصة.",
-          "",
-          "!setscore [Name#0000] [number] — تغيير نتيجة لاعب؛ دون رقم تُضاف نقطة."
-        },
-        ["keys"] = { "command.15", "command.16", "command.17", "command.18", "command.19", "command.20" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = { "إدارة الغرفة", "", "!setscore [red/blue] [number] — تغيير نتيجة فريق." },
-        ["keys"] = { "command.21" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "الأوضاع والخيارات",
-          "",
-          "!2teamsmode [true/false] — تفعيل وضع فريقين أو تعطيله.",
-          "",
-          "!3teamsmode [true/false] — تفعيل وضع ثلاثة فرق أو تعطيله.",
-          "",
-          "!4teamsmode [true/false] — تفعيل وضع أربعة فرق أو تعطيله.",
-          "",
-          "!realmode [true/false] — تفعيل Real Mode أو تعطيله.",
-          "",
-          "!twoballs [true/false] — تفعيل الكرتين أو تعطيلهما.",
-          "",
-          "!threeballs [true/false] — تفعيل ثلاث كرات في وضع ثلاثة فرق."
-        },
-        ["keys"] = { "command.22", "command.23", "command.24", "command.25", "command.26", "command.27" }
-      },
-      {
-        ["group"] = "help.modes",
-        ["lines"] = {
-          "الأوضاع والخيارات",
-          "",
-          "!consumables [true/false] — تفعيل الأدوات الاستهلاكية. اختر بالمفاتيح 7",
-          "أو 8 أو 9 أو 0 واستخدم M.",
-          "",
-          "!setplayerforce [0-1.05] — ضبط قوة التحول."
-        },
-        ["keys"] = { "command.28", "command.29" }
-      },
-      {
-        ["group"] = "help.room",
-        ["lines"] = {
-          "إدارة الغرفة",
-          "",
-          "!sync — إسناد المزامنة للاعب ذي أقل زمن استجابة.",
-          "",
-          "!synctfm — السماح لـ Transformice باختيار المزامنة.",
-          "",
-          "!setsync — اختيار لاعب المزامنة يدويًا."
-        },
-        ["keys"] = { "command.30", "command.31", "command.32" }
-      }
-    }
-  },
   ["joins"] = {
     ["width"] = 150,
     ["height"] = 40,
@@ -5634,7 +4582,6 @@ clubhouse = {
 }
 clubhouse.views = {}
 clubhouse.joinAreas = {}
-clubhouse.scoreAreas = {}
 
 
 
@@ -7557,32 +6504,7 @@ function commandHandlers.cmdLobby(args)
 
   timers.remove('verifyBallCoordinates')
 
-  -- Cleanup UI
-  ui.removeTextArea(0)
-  ui.removeTextArea(1)
-  ui.removeTextArea(899899)
-  ui.removeTextArea(8998991)
-
   matchLifecycle.finishMatch()
-
-  -- One single state variable holding the mode
-  -- name would prevent this crime against the
-  -- computers.
-  -- Also, there is no need to update rankings
-  -- in the case that the match was suspended.
-  -- @Vit0rg
-
-  -- if gameStats.teamsMode then
-  --   updateRankingFourTeamsMode()
-  -- elseif gameStats.threeTeamsMode then
-  --   updateRankingThreeTeamsMode()
-  -- elseif gameStats.twoTeamsMode then
-  --   updateRankingTwoTeamsMode()
-  -- elseif gameStats.realMode then
-  --   updateRankingRealMode()
-  -- else
-  --   updateRankingNormalMode()
-  -- end
 
   tfm.exec.chatMessage("<bv>Lobby reset by " .. name ..
     ". Restarting in 5s<n> ", nil)
@@ -7788,6 +6710,7 @@ function commandHandlers.cmdAdmin(args)
   if target == roomConfig.creator.name then
     roomConfig.creator.adminRevoked = false
   end
+  clubhouse.launcher(target,31)
   tfm.exec.chatMessage("<bv>" .. target .. " made admin by " .. name .. " <n> ", nil)
 end
 
@@ -7805,7 +6728,7 @@ function commandHandlers.cmdUnadmin(args)
         if admin == roomConfig.creator.name then
           roomConfig.creator.adminRevoked = true
         end
-        clubhouse.closeLegacyWindow(31, admin)
+        clubhouse.clear(admin,"launcher31")
       end
     end
     tfm.exec.chatMessage("<rose>Admin list reset by " .. name .. " <n> ", nil)
@@ -7825,7 +6748,7 @@ function commandHandlers.cmdUnadmin(args)
   if target == roomConfig.creator.name then
     roomConfig.creator.adminRevoked = true
   end
-  clubhouse.closeLegacyWindow(31, target)
+  clubhouse.clear(target,"launcher31")
   tfm.exec.chatMessage("<vi>" .. target .. " removed from admin by " .. name .. " <n> ", nil)
 end
 
@@ -7877,9 +6800,6 @@ function commandHandlers.cmdRandomMap(args)
   -- handle UI updates, imagine a dead game with an outdated
   -- API. @Vit0rg
 
-  -- for n, _ in pairs(tfm.get.room.playerList) do
-  --  if selectMapOpen[n] then clubhouse.mapSelector(n) end
-  -- end
 end
 
 function commandHandlers.cmdRandomBall(args)
@@ -7954,9 +6874,6 @@ function commandHandlers.cmdCustomMap(args)
     ') selected by <d>' .. name .. ' <n> ', nil)
 
   -- Same case of randommap UI update. @Vit0rg
-  -- for n, _ in pairs(tfm.get.room.playerList) do
-  --  if selectMapOpen[n] then clubhouse.mapSelector(n) end
-  -- end
 end
 
 function commandHandlers.cmdCustomBall(args)
@@ -8552,18 +7469,6 @@ end
 
 
 
---[[ src/events/commands/backgrounds.lua ]]--
-
-function commandHandlers.cmdBackgroundDiagnostic(args)
-  mapBackgrounds.diagnose(args[1])
-end
-
-function commandHandlers.cmdBackgroundRefresh(args)
-  mapBackgrounds.refresh(args[1])
-end
-
-
-
 --[[ src/events/eventChatCommand.lua ]]--
 
 -- Dispatcher (Unified Command Table)
@@ -8599,8 +7504,6 @@ commandHandlers.registry = {
   },
   -- Admin Commands (Level 2)
   {
-    ["bgdiag"] = commandHandlers.cmdBackgroundDiagnostic,
-    ["bgrefresh"] = commandHandlers.cmdBackgroundRefresh,
     ["resettimer"] = commandHandlers.cmdResetTimer,
     ["re"] = commandHandlers.cmdResetTimer,
     ["setduration"] = commandHandlers.cmdSetDuration,
@@ -8824,10 +7727,6 @@ local function handlePlayerTransform(name, x, y, player, data)
   playerState.nextGroundId = playerState.nextGroundId + 1
 end
 
-local function handleSkills(name, key, x, y)
-  return
-end
-
 local function handleInterfaceShortcut(name, key)
   -- 3. Profile Key (P)
   if key == KEYS.PROFILE then
@@ -8863,10 +7762,6 @@ local function handleGameplayKey(name, key, x, y, offsetX, player, data)
   if not playerState.inGame[name] or gameState.phase ~= "gameStart" or gameState.match.round.isGamePaused or not mapLoad.isReady() then return end
 
   -- Track direction
-  if gameState.match.rules.skillsTree then
-    handleSkills(name, key, x, y)
-  end
-
   if KEYS.LEFT == key or KEYS.RIGHT == key then
     playerState.lastDirection[name] = key
   end
@@ -8995,13 +7890,14 @@ local function initializeFirstMap()
   if not roomConfig.creator.name then
     roomConfig.initializeCreator()
   end
+  -- Permissions have just been read: show the admin button to its owners.
+  clubhouse.launcher(nil,31)
   return true
 end
 
 function eventNewGame()
   if lobbyTransition.blocksInput() then lobbyTransition.onMapLoaded();return end
   groundProfile.reset()
-  mapBackgrounds.newGame()
   gameBalls.forget()
   gameCrowns.showAll()
   clubhouse.ballSkins.reset()
@@ -9062,7 +7958,6 @@ local function resetConnectionState(name)
 
   uiState.selectMapOpen[name] = false
   uiState.selectMapPage[name] = 1
-  uiState.selectMapImages[name] = {}
   uiState.selectBallOpen[name] = false
   uiState.selectBallPage[name] = 1
 
@@ -9075,7 +7970,6 @@ local function resetConnectionState(name)
   uiState.settings[name] = false
   uiState.settingsMode[name] = false
 
-  uiState.playerAchievementsImages[name] = {}
   playerState.left[name] = false
   playerState.lastDirection[name] = 0
   playerState.consumables.ready[name] = true
@@ -9133,16 +8027,13 @@ local function showPlayerArrival(name)
     return
   end
 
-  ui.addWindow(23, "<p align='center'><font size='13px'><a href='event:menuOpen'>Menu", name, 5, 15, 100, 30, 0.2, false, false, _)
+  clubhouse.launcher(name,23)
   tfm.exec.chatMessage(playerState.language[name].tr.welcomeMessage, name)
 
   if gameState.phase == "startGame" then
-    clubhouse.lobby(name)
     clubhouse.renderLobby(name)
 
-    ui.addWindow(30, "<p align='center'><font size='13px'><a href='event:selectMap'>Select a map/ball", name, 10, 370, 150, 30,
-      1, false, false, _)
-
+    clubhouse.launcher(name,30)
     clubhouse.launcher(name,31)
   elseif gameState.phase ~= "startGame" then
     tfm.exec.chatMessage("<ch>If you don't want to see the ranking crowns, type the command !crown false<n>", name)
@@ -9158,8 +8049,6 @@ local function showPlayerArrival(name)
     gameState.voting.eligible[name] = true
   end
   gameCrowns.showAll(name)
-  mapBackgrounds.showBorders(name)
-  mapBackgrounds.show(name)
   clubhouse.ballSkins.show(name)
   tfm.exec.chatMessage("<j>#Volley Version: " .. gameVersion .. "<n>", name)
   tfm.exec.chatMessage("<ce>Join our #Volley Discord server: https://discord.com/invite/pWNTesmNhu<n>", name)
@@ -9246,7 +8135,6 @@ end
 do
 local function clearDepartingPlayer(name)
   lobbyTransition.leave(name)
-  mapBackgrounds.leave(name)
   timers.clearPlayer(name, true)
   playerRuntime.clearGameplay(name)
   clubhouse.removePlayerTrophy(name)
@@ -9303,14 +8191,6 @@ end
 
 
 
---[[ src/events/eventPopupAnswer.lua ]]--
-
--- Page entry now uses owned text areas; ignore answers from obsolete native popups.
-function eventPopupAnswer(id,name,answer)
-end
-
-
-
 --[[ src/events/eventTextAreaCallback.lua ]]--
 
 do
@@ -9325,10 +8205,6 @@ end
 
 local function handlePanelRequest(name, c)
   if c=="chooseDefaultMap" or c=="clearDefaultMap" or c=="returnDefaultSettings" or c:match("^setDefaultMap:") then clubhouse.defaultMapCallback(name,c);return true end
-  if c=='toggleMapBackground' or c=='toggleCourtIndicator' then
-    clubhouse.personalDisplayCallback(name, c)
-    return true
-  end
   if c=="ballCategoriesOpen" or c=="ballCategoriesClose" or c:match("^ballCategory:") then clubhouse.ballCategoryCallback(name,c);return true end
   if c:sub(1,11)=="choosePage:" then clubhouse.choosePage(name,c:sub(12));return true end
   if c:sub(1, 7) == "ranking" and c ~= "ranking" then
@@ -9361,8 +8237,6 @@ local function applyPanelAction(name, c)
     return
   elseif c == "closeWindow" then
     clubhouse.closeWindows(name)
-  elseif c == "roomadmin" then
-    tfm.exec.chatMessage("<rose>/room *#volley0" .. name .. "<n>", name)
   elseif string.sub(c, 1, 4) == "sync" and roomConfig.permissions[name] and roomConfig.permissions[name] > 2 then
     local playerSync = string.sub(c, 5)
 
@@ -9383,14 +8257,6 @@ local function applyPanelAction(name, c)
     clubhouse.showProfileTrophy(name, index)
   elseif clubhouse.selectorCallback(name, c) then
     return
-  elseif string.sub(c, 1, 10) == "setkeybind" then
-    local key = string.sub(c, 12, 13)
-    local bind = string.sub(c, 14)
-    -- bind new key, unbind previous
-    system.bindKeyboard(name, key, true, true)
-
-    system.bindKeyboard(name, key, true, true)
-    return 1
   end
 end
 
@@ -9450,7 +8316,7 @@ end
 -- Stop pending gameplay immediately, including callbacks due in this eventLoop.
 function matchLifecycle.finishMatch()
   if gameState.phase == "endGame" then return end
-  if gameState.phase == "showRules" then clubhouse.closeLegacyWindow(266, nil) end
+  if gameState.phase == "showRules" then clubhouse.clear(nil,"real_rules") end
   timers.clearRound()
   gameBalls.removeGameplay()
   gameState.match.round.isGamePaused = false
@@ -9615,8 +8481,6 @@ function matchLifecycle.reduceCourt()
 
   local largeCourt = gameState.match.court.typeMap == 'large3v3'
   if not largeCourt and gameState.match.court.typeMap ~= 'small' then return end
-  ui.removeTextArea(8998991)
-  if not largeCourt then ui.removeTextArea(899899) end
   gameMaps.loadReduced(largeCourt)
   clubhouse.showScores()
 
@@ -9632,29 +8496,6 @@ function matchLifecycle.reduceCourt()
     end
   end)
   gameCrowns.showAll()
-end
-
-
-
---[[ src/functions/game/fourTeamsMode/toggleMapType.lua ]]--
-
-function matchLifecycle.chooseReducedCourt()
-  if gameState.match.court.typeMap == "large4v4" then
-    gameState.match.court.typeMap = "large3v3"
-  elseif gameState.match.court.typeMap == "large3v3" then
-    gameState.match.court.typeMap = "small"
-  end
-end
-
-
-
---[[ src/functions/game/fourTeamsMode/updateTeamsColors.lua ]]--
-
--- Remove a court slot without maintaining parallel display arrays.
-function matchLifecycle.removeCourtTeam(index)
-  if not gameLives.setAt(index, 0) then return false end
-  table.remove(gameState.teamLayout.remaining, index)
-  return true
 end
 
 
@@ -9781,12 +8622,6 @@ function gameLives.setTeam(key, value)
 end
 
 function gameLives.at(index) return gameLives.forTeam(gameTeams.keyAt(index)) end
-function gameLives.setAt(index, value) return gameLives.setTeam(gameTeams.keyAt(index), value) end
-function gameLives.loseAt(index)
-  local value = gameLives.at(index)
-  if not value or value <= 0 then return false end
-  return gameLives.setAt(index, value - 1)
-end
 
 
 
@@ -9960,43 +8795,13 @@ end
 -- Metadata is read after 1 second; court preparation runs after 2.5 seconds.
 -- Both timers wait for the requested map and are canceled when it is replaced.
 function gameMaps.prepareCourt(placeAndSpawn)
-  timers.handles.spawnBall = timers.addMap(function(i)
+  timers.addMap(function(i)
     if i ~= 1 then return end
     gameMaps.refreshBoundaries()
     placeAndSpawn()
   end, 2500)
   if roomConfig.settings.minimalist then
     timers.addMap(function() gameState.match.round.canTransform = true end, 4000)
-  end
-end
-
--- Platforms 4-alive: explicitly restore the bottom enclosures after map load.
--- Geometry copied from the exported XML; IDs do not overlap transformations,
--- native map grounds, side indicators or the player ceiling.
-function gameMaps.restorePlatformsWalls()
-  local target = tostring(mapLoad.getSourceTarget() or tfm.get.room.currentMap)
-  if target ~= '@7985278' and target ~= '7985278' then return end
-  for index, x in ipairs({255,1345,945,535,125,1475,665,1075}) do
-    tfm.exec.addPhysicObject(99970 + index, x, 352.5, {
-      type=10, width=10, height=65, angle=0, dynamic=false,
-      friction=0.1, restitution=0.2, miceCollision=true,
-      groundCollision=false, foreground=true
-    })
-  end
-  -- Complete the two side stair platforms from the same XML.
-  for index, ground in ipairs({
-    {55.0,300.0,110.0,10.0},
-    {1545.0,300.0,110.0,10.0},
-    {75.0,240.0,60.0,10.0},
-    {1525.0,240.0,60.0,10.0},
-    {105.0,270.0,10.0,70.0},
-    {1495.0,270.0,10.0,70.0},
-  }) do
-    tfm.exec.addPhysicObject(99959 + index, ground[1], ground[2], {
-      type=10, width=ground[3], height=ground[4], angle=0, dynamic=false,
-      friction=0.1, restitution=0.2, miceCollision=true,
-      groundCollision=false, foreground=true
-    })
   end
 end
 
@@ -10017,7 +8822,6 @@ do
   function gameMaps.onGameplayLoaded()
     if mapLoad.matches() then
       if not (roomConfig.settings.minimalist and roomConfig.settings.minimalistToggleMap) then
-        if mapBackgrounds.prepare() then return end
         mapLoad.finish()
       end
     else
@@ -10223,7 +9027,7 @@ do
       gameState.match.court.typeMap = mode == 'three' and 'large3v3' or remaining == 3 and 'large3v3' or 'small'
       gameState.match.round.canTransform = false
       timers.remove('delayToToggleMap')
-      timers.handles.reduceCourt = timers.addRound(function()
+      timers.addRound(function()
         if gameState.phase == 'gameStart' then matchLifecycle.reduceCourt() end
       end, 3000, 1, 'delayToToggleMap')
       return
@@ -10236,11 +9040,6 @@ do
   function gamePoints.apply(mode, area, index, size)
     if mode == 'three' or mode == 'four' then loseLife(mode, area, index, size or gameState.match.court.typeMap)
     else scorePoint(mode, area, index) end
-  end
-
-  function gamePoints.fromAreas(mode, x, y, index, size, area)
-    local selected = gamePoints.detect(mode, x, y, index, true, size, area)
-    if selected then gamePoints.apply(mode, selected, index, size); return true end
   end
 
   function gamePoints.check(mode)
@@ -10295,6 +9094,7 @@ gameRound = {}
 do
   -- Match timing stays private; phase and lobby deadlines retain their own lifetimes.
   local roundClock = {}
+  local RULES_BATCH = 4
 
   function gameRound.resetClock()
     roundClock.defaultDuration = 300
@@ -10336,9 +9136,9 @@ do
   local profiles = {
     real = { minimum=2, teams={'red','blue'}, rank=function() return sessionRanking.ranks.real end },
     three = { minimum=1, teams={'red','blue','green'}, rank=function() return sessionRanking.ranks.three end,
-      label='3 teams mode', positions={redX=599,blueX=1199,greenX=1201} },
+      positions={redX=599,blueX=1199,greenX=1201} },
     four = { minimum=1, teams={'red','blue','yellow','green'}, rank=function() return sessionRanking.ranks.four end,
-      label='4 teams mode', positions={yellowX=399,redX=799,blueX=1199,greenX=1201} },
+      positions={yellowX=399,redX=799,blueX=1199,greenX=1201} },
     two = { minimum=2, teams={'red','blue'}, rank=function() return sessionRanking.ranks.two end,
       positions={blueX=399,redX=799,blueX2=1199,redX2=1201} },
     normal = { minimum=1, teams={'red','blue'}, rank=function() return sessionRanking.ranks.normal end }
@@ -10361,10 +9161,20 @@ do
 
   local function showRealRules()
     gameState.setPhase('showRules')
-    for name in pairs(tfm.get.room.playerList) do
-      ui.addWindow(266, '' .. playerState.language[name].tr.realModeRules .. '', name,
-        125, 60, 650, 300, 1, false, true, playerState.language[name].tr.closeUIText)
-    end
+    -- Drawing this page for a full room in one tick is the largest UI spike of
+    -- the mode. The rules stay open for ten seconds, so share it between ticks.
+    local names, nextName = {}, 1
+    for name in pairs(tfm.get.room.playerList) do names[#names+1] = name end
+    timers.addRound(function()
+      if gameState.phase ~= 'showRules' then return end
+      for _=1,RULES_BATCH do
+        local name = names[nextName]
+        nextName = nextName + 1
+        if name and tfm.get.room.playerList[name] and not playerState.left[name] then
+          clubhouse.document(name,"real_rules")
+        end
+      end
+    end, 0, math.max(1, math.ceil(#names/RULES_BATCH)), 'drawRealRules')
     clubhouse.removeBottomWindows()
   end
 
@@ -10403,7 +9213,6 @@ do
       showRealRules()
       return true
     end
-    if profile.label then gameState.match.mode.actualMode = profile.label end
     -- Preserve the existing UI cleanup and rank selection order.
     if mode ~= 'normal' then sessionRanking.crown = profile.rank() end
     if mode == 'three' then configureCourt(mode, profile, counts) end
@@ -10420,7 +9229,8 @@ do
     -- Departures during the rules screen must not start an unplayable match.
     if gameTeams.count(gameState.teams.red, true) < 2 or
         gameTeams.count(gameState.teams.blue, true) < 2 then
-      clubhouse.closeLegacyWindow(266, nil)
+      timers.remove('drawRealRules')
+      clubhouse.clear(nil,"real_rules")
       gameState.resetLobby()
       gameState.match.round.initTimer = 25
       clubhouse.renderLobby()
@@ -10430,7 +9240,7 @@ do
     end
     if math.ceil((gameState.rulesDeadline - os.time()) / 1000) <= 0 then
       gameState.match.court.redX, gameState.match.court.blueX = 601, 1999
-      clubhouse.closeLegacyWindow(266, nil)
+      clubhouse.clear(nil,"real_rules")
       gameRound.start()
     end
     return false
@@ -10440,8 +9250,6 @@ do
     if lobbyTransition.active then return end
     if math.ceil((gameState.endDeadline - os.time()) / 1000) <= 0 then
       sessionRanking.advanceMatch()
-      ui.removeTextArea(899899)
-      ui.removeTextArea(8998991)
       timers.remove('verifyBallCoordinates')
       matchLifecycle.resetLobby(true)
     end
@@ -10935,7 +9743,7 @@ local function scheduleReducedCourt(remaining)
   gameState.match.round.canTransform = false
   timers.remove('delayToToggleMap')
   mapLoad.begin()
-  timers.handles.reduceCourt = timers.addRound(function()
+  timers.addRound(function()
     if gameState.phase == 'gameStart' then matchLifecycle.reduceCourt() end
   end, 3000, 1, 'delayToToggleMap')
 end
@@ -11006,8 +9814,7 @@ do
 
   function transition.blocksInput() return transition.active or transition.priming end
   function transition.allowsDraw(name)
-    return not transition.blocksInput() or (name and name==transition.renderingName) or
-      (not name and transition.renderingShared==true)
+    return not transition.blocksInput() or (name and name==transition.renderingName)
   end
   function transition.enqueue(name)
     if not transition.blocksInput() or not eligible(name) then return false end
@@ -11025,7 +9832,7 @@ do
   function transition.cancel()
     transition.generation=transition.generation+1
     transition.active=false;transition.priming=false;transition.stage=nil
-    transition.renderingName=nil;transition.renderingShared=nil
+    transition.renderingName=nil
     cleanup={};render={};cleanupHead=1;renderHead=1;connections={};pending={}
   end
   local function prepareQueue()
@@ -11056,8 +9863,7 @@ do
     end
     gameState.match.round.canJoin=false
     cleanup={};cleanupHead=1
-    clubhouse.clearLobbyArtwork()
-    clubhouse.joinAreas={};clubhouse.scoreAreas={}
+    clubhouse.joinAreas={}
     -- Registration of seats is immediate; their rendering remains guarded.
     matchLifecycle.resetLobby(false,true)
     return true
@@ -11071,13 +9877,12 @@ do
       return false
     end
     if transition.stage~='loading' or not isLobbyMap() then return false end
-    groundProfile.reset();mapBackgrounds.newGame();gameBalls.forget()
+    groundProfile.reset();gameBalls.forget()
     clubhouse.ballSkins.reset()
     if roomConfig.autoSync then roomSync.refresh() end
     transition.stage='render'
     gameState.match.round.initTimer=25;gameState.match.round.canJoin=false
     gameState.lobbyDeadline=math.huge
-    transition.renderingShared=true;clubhouse.lobby();transition.renderingShared=nil
     nextAt=os.time()+TICK_MS
     return true
   end
@@ -11160,7 +9965,6 @@ function gameMaps.readPlayerSpawns(map, isLargeMap)
     end
   end
 
-  gameMaps.readWebSpawns(map)
   gameMaps.readPointAreas(map)
   gameMaps.readPlayerLimits(map)
 end
@@ -11454,7 +10258,7 @@ end
 
 function playerRuntime.delayPlayerTransform(name)
   playerState.canTransform[name] = false
-  timers.handles.playerTransform = timers.addPlayerRound(name, function(i)
+  timers.addPlayerRound(name, function(i)
     if i == 1 then
       playerState.canTransform[name] = true
     end
@@ -11466,7 +10270,7 @@ end
 --[[ src/functions/game/miceTransform/disablePlayersCanTransform.lua ]]--
 
 function playerRuntime.delayRoundTransforms(time)
-  timers.handles.playerTransform = timers.addMap(function(i)
+  timers.addMap(function(i)
     if i == 1 then
       gameState.match.round.canTransform = true
     end
@@ -11871,8 +10675,7 @@ function roomConfig.assignCreator(name)
   roomConfig.permissions[name] = math.max(roomConfig.permissions[name] or 1, 2)
   tfm.exec.chatMessage("<vp>" .. name .. " is the Room Creator.<n>", nil)
   if gameState.phase == "startGame" then
-    ui.addWindow(31, "<p align='center'><font size='13px'><a href='event:settings'>Room settings", name,
-      180, 370, 150, 30, 1, false, false)
+    clubhouse.launcher(name,31)
   end
 end
 
@@ -11900,42 +10703,6 @@ end
 
 function gameMaps.selectInitial()
   gameMaps.loadInitial()
-end
-
-
-
---[[ src/functions/game/skills/skillTree.lua ]]--
-
---[[
-  skill_tree[1] = {0, 0, 0, 0, 0, 0}
-  skill_tree[2] = {0, 0, 0, 0, 0, 0}
-  skill_tree[3] = {0, 0, 0, 0, 0, 0}
-]]
-
-
--- local playersTotalWins[name] = playersNormalMode[name].wins + playersFourTeamsMode[name].wins + playersThreeTeamsMode[name].wins + playersRealMode[name].wins
-
--- handler called on menu
-local function upgrade_skill(tree_index, skill_index)
-  return tree_index, skill_index
-end
-
-local SKILL_TREE_WINDOW_ID = 7331
-
-local function openSkillTreeUI()
-  ui.addTextArea(SKILL_TREE_WINDOW_ID, "<font size = 14px>Debug zone",
-    nil, -310, 5, 300, 600,
-    0x000000, 0x00ffaa, 0.9,
-    true)
-  -- menu here
-end
-
-local function updateSkillTree()
-  return 0
-end
-
-local function updateSkillTreeUI(text, target)
-  ui.updateTextArea(SKILL_TREE_WINDOW_ID, text, target)
 end
 
 
@@ -12063,7 +10830,7 @@ local function spawnRealModeBall()
 
   clubhouse.showScores()
 
-  timers.handles.verifyBall = timers.addRound(function(i)
+  timers.addRound(function(i)
     if i == 1 then
       gameBalls.activate(1)
     end
@@ -12200,46 +10967,6 @@ end
 
 
 
---[[ src/functions/game/verifyIsPoint/pointsArea/pointsFourTeamsMode.lua ]]--
-
-function gamePoints.fromFourTeamAreas(ballX, ballY, index, typeMap, teamIndex)
-  return gamePoints.fromAreas('four', ballX, ballY, index, typeMap, teamIndex)
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/pointsArea/pointsNormalMode.lua ]]--
-
-function gamePoints.fromNormalAreas(ballX, ballY, index)
-  return gamePoints.fromAreas('normal', ballX, ballY, index)
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/pointsArea/pointsThreeTeamsMode.lua ]]--
-
-function gamePoints.fromThreeTeamAreas(ballX, ballY, index, typeMap, teamIndex)
-  return gamePoints.fromAreas('three', ballX, ballY, index, typeMap, teamIndex)
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/pointsArea/pointsTwoTeamsMode.lua ]]--
-
-function gamePoints.fromTwoTeamAreas(ballX, ballY, index)
-  return gamePoints.fromAreas('two', ballX, ballY, index)
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/setLostLife.lua ]]--
-
-function gamePoints.checkFourTeams()
-  gamePoints.check('four')
-end
-
-
-
 --[[ src/functions/game/verifyIsPoint/updateBoundariesFromMap.lua ]]--
 
 do
@@ -12312,45 +11039,12 @@ end
 
 function gamePoints.startChecking()
   timers.remove('verifyBallCoordinates')
-  timers.handles.ballCoordinates = timers.addRound(function()
+  timers.addRound(function()
     if gameState.phase ~= 'gameStart' or not mapLoad.isReady() or gameState.match.round.isGamePaused then return end
     local mode = gameTeams.mode()
     if mode == 'real' then gamePoints.checkReal()
     else gamePoints.check(mode) end
   end, 1000, 0, 'verifyBallCoordinates')
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/verifyIsPointRealMode.lua ]]--
-
-function gamePoints.verifyReal()
-  gamePoints.checkReal()
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/verifyIsPointThreeTeamsMode.lua ]]--
-
-function gamePoints.verifyThreeTeams()
-  gamePoints.check('three')
-end
-
-
-
---[[ src/functions/game/verifyIsPoint/verifyIsPointTwoTeamMode.lua ]]--
-
-function gamePoints.verifyTwoTeams()
-  gamePoints.check('two')
-end
-
-
-
---[[ src/functions/game/webSpawn/functionalitty/foundWebSpawnOnMap.lua ]]--
-
-function gameMaps.readWebSpawns(map)
-  local properties = mapXml.source(map):match('<P%s+[^>]*>') or ''
-  gameState.court.webY = mapXml.number(mapXml.attribute(properties, 'WEBY')) or 460
 end
 
 
@@ -12612,42 +11306,6 @@ end
 
 
 
---[[ src/functions/ranking/positions.lua ]]--
-
-function sessionRanking.pagePositions(page)
-  local positions = {}
-
-  for i = 1, 10 do
-    positions[#positions + 1] = i
-  end
-
-  return positions
-end
-
-
-
---[[ src/functions/ranking/positionsString.lua ]]--
-
-function sessionRanking.pagePositionText(page)
-  local positions = {}
-
-  for i = 1, 10 do
-    if i == 1 and page == 1 then
-      positions[#positions + 1] = "<j>" .. tostring(i + (10 * (page - 1))) .. ".<n>"
-    elseif i == 2 and page == 1 then
-      positions[#positions + 1] = "<n2>" .. tostring(i + (10 * (page - 1))) .. ".<n>"
-    elseif i == 3 and page == 1 then
-      positions[#positions + 1] = "<ce>" .. tostring(i + (10 * (page - 1))) .. ".<n>"
-    else
-      positions[#positions + 1] = "<n>" .. tostring(i + (10 * (page - 1))) .. ".<n>"
-    end
-  end
-
-  return positions
-end
-
-
-
 --[[ src/functions/ranking/rankingCache.lua ]]--
 
 -- UI reads share sorted session statistics until a participation, victory or
@@ -12725,24 +11383,6 @@ do
   -- Call after ensure so the rank and its position index share one snapshot.
   function sessionRanking.cache.position(index, name)
     return entries[sources[index]].positions[name]
-  end
-end
-
-
-
---[[ src/functions/ranking/rankMode.lua ]]--
-
-function sessionRanking.ranksForMode(mode)
-  if mode == "Normal mode" then
-    return sessionRanking.ranks.normal
-  elseif mode == "4 teams mode" then
-    return sessionRanking.ranks.four
-  elseif mode == "3 teams mode" then
-    return sessionRanking.ranks.three
-  elseif mode == "2 teams mode" then
-    return sessionRanking.ranks.two
-  elseif mode == "Real mode" then
-    return sessionRanking.ranks.real
   end
 end
 
@@ -12974,24 +11614,6 @@ end
 
 
 
---[[ src/functions/settings/getActionsMode.lua ]]--
-
-function clubhouse.modeActions()
-  local modes = roomConfig.modeNames()
-
-  for i = 1, #modes do
-    if roomConfig.settings.mode == modes[i] then
-      modes[i] = "<j>" .. modes[i] .. "<n>"
-    else
-      modes[i] = "<a href='event:setMode" .. i .. "'>" .. modes[i] .. "</a>"
-    end
-  end
-
-  return modes
-end
-
-
-
 --[[ src/functions/sync/textSyncCondition.lua ]]--
 
 local LATENCY_GRADES = { "Perfect", "Good", "Fair", "Bad", "Terrible" }
@@ -13007,16 +11629,6 @@ function roomSync.grade(latency)
   -- 200-249 -> 5 (Terrible)
   -- 250+ -> nil (handled by 'or')
   return LATENCY_GRADES[math.floor(latency / 50) + 1] or "Terrible"
-end
-
-
-
---[[ src/functions/utils/appendAchievementsImages.lua ]]--
-
-function clubhouse.appendAchievementImages(name, tableImages)
-  for i = 1, #tableImages do
-    uiState.playerAchievementsImages[name][#uiState.playerAchievementsImages[name] + 1] = tableImages[i]
-  end
 end
 
 
@@ -13160,36 +11772,6 @@ end
 
 
 
---[[ src/functions/utils/formatMapName.lua ]]--
-
-function gameMaps.formatName(map)
-  if #map > 14 then
-    return "" .. string.sub(map, 1, 10) .. "..."
-  end
-
-  return map
-end
-
-
-
---[[ src/functions/utils/getMapTypesActions.lua ]]--
-
-function clubhouse.mapTypeActions()
-  local modes = roomConfig.mapTypeNames()
-
-  for i = 1, #modes do
-    if roomConfig.settings.mapType == string.lower(modes[i]) then
-      modes[i] = "<j>" .. modes[i] .. "<n>"
-    else
-      modes[i] = "<a href='event:setMapType" .. i .. "'>" .. modes[i] .. "</a>"
-    end
-  end
-
-  return modes
-end
-
-
-
 --[[ src/functions/utils/getMapTypesText.lua ]]--
 
 function roomConfig.mapTypeNames()
@@ -13200,37 +11782,12 @@ end
 
 
 
---[[ src/functions/utils/getMaxPageMap.lua ]]--
-
-function clubhouse.mapPageCount(mapsList)
-  local count = math.floor(#mapsList / 5)
-
-  if #mapsList % 5 ~= 0 then
-    count = count + 1
-  end
-
-  return count
-end
-
-
-
 --[[ src/functions/utils/getModesText.lua ]]--
 
 function roomConfig.modeNames()
   local modes = { "Normal mode", "4 teams mode", "3 teams mode", "2 teams mode", "Real mode" }
 
   return modes
-end
-
-
-
---[[ src/functions/utils/getQuantityPlayers.lua ]]--
-
-function gameTeams.layoutCounts()
-  if gameState.match.court.typeMap == 'large4v4' then return gameTeams.countsByTeam() end
-  local counts={}
-  for index,roster in ipairs(gameState.teamLayout.remaining) do counts[index]=gameTeams.count(roster) end
-  return counts
 end
 
 
@@ -13265,110 +11822,6 @@ function gameTeams.countRoles(team)
   end
 
   return quantity
-end
-
-
-
---[[ src/functions/utils/getSmallQuantity.lua ]]--
-
-function gameTeams.smallestPopulatedTeam(quantity)
-  local quantityNumbers = { quantity.yellow, quantity.red, quantity.blue, quantity.green }
-
-  if gameState.match.mode.threeTeamsMode then
-    quantityNumbers = { quantity.red, quantity.blue, quantity.green }
-  end
-
-  local smallNumber = 9999
-  local index = 0
-  for i = 1, #quantityNumbers do
-    if quantityNumbers[i] < smallNumber and quantityNumbers[i] > 0 then
-      smallNumber = quantityNumbers[i]
-      index = i
-    end
-  end
-
-  local smallQuantity = { [1] = smallNumber, [2] = index }
-  return smallQuantity
-end
-
-
-
---[[ src/functions/utils/getSmallQuantity1.lua ]]--
-
-function gameTeams.smallestPopulatedCourt(quantity)
-  local smallNumber = 9999
-  local index = 0
-
-  for i = 1, #quantity do
-    if quantity[i] < smallNumber and quantity[i] > 0 then
-      smallNumber = quantity[i]
-      index = i
-    end
-  end
-
-  local smallQuantity = { [1] = smallNumber, [2] = index }
-  return smallQuantity
-end
-
-
-
---[[ src/functions/utils/getTeamName.lua ]]--
-
-function gameTeams.nameFromText(text)
-  if string.sub(text, 1, 9) == "<j>Yellow" then
-    return "Yellow"
-  elseif string.sub(text, 1, 6) == "<r>Red" then
-    return "Red"
-  elseif string.sub(text, 1, 8) == "<bv>Blue" then
-    return "Blue"
-  elseif string.sub(text, 1, 9) == "<vp>Green" then
-    return "Green"
-  end
-end
-
-
-
---[[ src/functions/utils/isInactivePermanentAdmin.lua ]]--
-
-function roomConfig.isInactivePermanentAdmin(name)
-  for i = 1, #inactivePermanentAdmins do
-    local admin = inactivePermanentAdmins[i]
-    if name == admin then
-      return true
-    end
-  end
-
-  return false
-end
-
-
-
---[[ src/functions/utils/isPermanentAdmin.lua ]]--
-
-function roomConfig.isPermanentAdmin(name)
-  for i = 1, #permanentAdmins do
-    local admin = permanentAdmins[i]
-    if name == admin then
-      return true
-    end
-  end
-
-  return false
-end
-
-
-
---[[ src/functions/utils/isTemporaryPermanentAdmin.lua ]]--
-
-function roomConfig.isTemporaryPermanentAdmin(name)
-  for i = 1, #temporaryPermanentAdmins do
-    local admin = temporaryPermanentAdmins[i]
-    if name == admin then
-      return true
-    end
-  end
-
-  return false
 end
 
 
@@ -13483,7 +11936,6 @@ function playerRuntime.resetLobbyPlayers()
   for name, data in pairs(tfm.get.room.playerList) do
     playerState.canTransform[name] = true
     playerState.inGame[name] = false
-    playerState.coordinates[name] = { x = 0, y = 0 }
     playerState.physicId[name] = 0
     playerRuntime.bindKeys(name)
     tfm.exec.setNameColor(name, 0xD1D5DB)
@@ -13539,21 +11991,6 @@ sessionRanking.awardWinnerBadge("1984ac7c1ac.png", "1984ac773d3.png",
 sessionRanking.awardWinnerBadge("19fa0497746.png", "19fa0498eb4.png",
   { { player = "Axeldoton#0000", quantity = 1 }, { player = "Mulan#5042", quantity = 1 }, { player = "Awitro#7867", quantity = 1 } }, 6)
 
-
-
-
---[[ src/functions/utils/split.lua ]]--
-
-function textUtil.split(inputstr, sep)
-  if sep == nil then
-    sep = "%s"
-  end
-  local t = {}
-  for str in string.gmatch(inputstr, "([^" .. sep .. "]+)") do
-    table.insert(t, str)
-  end
-  return t
-end
 
 
 
@@ -13648,73 +12085,6 @@ function ui.addTrophie(id, event, player, playerTarget, x, y, width, height, alp
     x + width - 32, y + height - 23, 25, 16, 0, true, 0, 0)
   clubhouse.area(player,"profile",id .. "00000000", "<a href='event:" .. event .. "'><font size='20'><br> <br> </font></a>", x, y, width, height, 0, true, 0, 0)
 end
-
-
-
---[[ src/ui/addWindow/addWindow.lua ]]--
-
-function ui.addWindow(id, text, player, x, y, width, height, alpha, corners, closeButton, buttonText, showCornerImage)
-  local numericId = tonumber(id)
-  if numericId == 23 or numericId == 30 or numericId == 31 then
-    clubhouse.launcher(player, numericId)
-    return {}
-  elseif numericId == 266 then
-    clubhouse.each(player, function(name) clubhouse.document(name, "real_rules") end)
-    return {}
-  end
-  id = tostring(id)
-  ui.addTextArea(id .. "0", "", player, x + 1, y + 1, width - 2, height - 2, 0x8a583c, 0x8a583c, alpha, true)
-  ui.addTextArea(id .. "00", "", player, x + 3, y + 3, width - 6, height - 6, 0x2b1f19, 0x2b1f19, alpha, true)
-  ui.addTextArea(id .. "000", "", player, x + 4, y + 4, width - 8, height - 8, 0xc191c, 0xc191c, alpha, true)
-  ui.addTextArea(id .. "0000", "", player, x + 5, y + 5, width - 10, height - 10, 0x2d5a61, 0x2d5a61, alpha, true)
-  ui.addTextArea(id .. "00000", text, player, x + 5, y + 6, width - 10, height - 12, 0x142b2e, 0x142b2e, alpha, true)
-  local imageId = {}
-
-  if corners then
-    if showCornerImage[1] == true then
-      table.insert(imageId, tfm.exec.addImage("155cbe97a3f.png", "&1", x - 7, (y + height) - 22, player))
-    end
-
-    if showCornerImage[2] == true then
-      table.insert(imageId, tfm.exec.addImage("155cbe99c72.png", "&1", x - 7, y - 7, player))
-    end
-
-    if showCornerImage[3] == true then
-      table.insert(imageId, tfm.exec.addImage("155cbe9bc9b.png", "&1", (x + width) - 20, (y + height) - 22, player))
-    end
-
-    if showCornerImage[4] == true then
-      table.insert(imageId, tfm.exec.addImage("155cbea943a.png", "&1", (x + width) - 20, y - 7, player))
-    end
-  end
-
-  if closeButton then
-    ui.addTextArea(id .. "000000", "", player, x + 8, y + height - 22, width - 16, 13, 0x7a8d93, 0x7a8d93, alpha, true)
-    ui.addTextArea(id .. "0000000", "", player, x + 9, y + height - 21, width - 16, 13, 0xe1619, 0xe1619, alpha, true)
-    ui.addTextArea(id .. "00000000", "", player, x + 9, y + height - 21, width - 17, 12, 0x314e57, 0x314e57, alpha, true)
-    ui.addTextArea(id .. "", buttonText, player, x + 9, y + height - 24, width - 17, nil, 0x314e57, 0x314e57, 0, true)
-  end
-
-  return imageId
-end
-
-
-
---[[ src/ui/addWindow/buttonNextOrPrev.lua ]]--
-
-function clubhouse.pageButton(id, name, x, y, width, height, alpha, text)
-  id = tostring(id)
-  ui.addTextArea(id .. "0000000000", "", name, x + 8, y + height - 22, width - 16, 13, 0x7a8d93, 0x7a8d93, alpha, true)
-  ui.addTextArea(id .. "00000000000", "", name, x + 9, y + height - 21, width - 16, 13, 0xe1619, 0xe1619, alpha, true)
-  ui.addTextArea(id .. "000000000000", "", name, x + 9, y + height - 21, width - 17, 12, 0x314e57, 0x314e57, alpha, true)
-  ui.addTextArea(id .. "0000000000000", text, name, x + 9, y + height - 24, width - 17, nil, 0x314e57, 0x314e57, 0, true)
-end
-
-
-
---[[ src/ui/addWindow/keybindsUI.lua ]]--
-
-
 
 
 
@@ -14054,18 +12424,13 @@ function clubhouse.profile(name, playerTarget)
 end
 
 function clubhouse.closeProfile(name, skipRestore)
-  if not profileState[name] and not uiState.isOpenProfile[name] and #(uiState.playerAchievementsImages[name] or {})==0 then return end
+  if not profileState[name] and not uiState.isOpenProfile[name] then return end
   clubhouse.clear(name, "profile")
   uiState.isOpenProfile[name] = false
 
   -- Profile and trophy text areas are all owned by the profile view.
   profileState[name] = nil
 
-  for i = 1, #(uiState.playerAchievementsImages[name] or {}) do
-    tfm.exec.removeImage(uiState.playerAchievementsImages[name][i])
-  end
-
-  uiState.playerAchievementsImages[name] = {}
   if not skipRestore then clubhouse.restoreLobbyControls(name) end
 end
 
@@ -14084,44 +12449,10 @@ end
 
 
 
---[[ src/ui/addWindow/selectMap/selectMapPointersNavigation.lua ]]--
-
-function clubhouse.mapNavigation(name, page, maxPage)
-  local str = ""
-  for i = 1, maxPage do
-    if page == i then
-      str = "" .. str .. " <j>•<n>"
-    else
-      str = "" .. str .. " <a href='event:nextSelectMap" .. i .. "'>•</a>"
-    end
-  end
-
-  ui.addTextArea(9999999999, "<p align='center'><font size='18px'>" .. str .. "", name, 347, 300, 200, 20, 0x161616,
-    0x161616, 0, true)
-end
-
-
-
 --[[ src/ui/addWindow/selectMap/selectMapUi.lua ]]--
 
 function clubhouse.mapSelector(name)
   clubhouse.selector(name, false)
-end
-
-
-
---[[ src/ui/addWindow/settings/pages/settingsPageOne.lua ]]--
-
-function clubhouse.settingsPageOne(name)
-  clubhouse.settings(name)
-end
-
-
-
---[[ src/ui/addWindow/settings/pages/settingsPageTwo.lua ]]--
-
-function clubhouse.settingsPageTwo(name)
-  clubhouse.settings(name)
 end
 
 
@@ -14198,142 +12529,10 @@ end
 function clubhouse.showScores(viewer)
   -- Arrivals render only their own panel; phase cleanup remains room-wide.
   if gameState.phase ~= "gameStart" then clubhouse.clear(nil,"score");return end
-  -- Retire the old map-relative score textareas, including Real Mode counters.
-  for _,id in ipairs({0,1,899899,8998991}) do ui.removeTextArea(id) end
   local entries = buildScoreEntries()
   if not entries then return end
   clubhouse.drawScores(entries,viewer)
 end
-end
-
-
-
---[[ src/ui/addWindow/skillTreeUI.lua ]]--
-
-local SKILLS = {
-  root = {
-    name = "Root Growth",
-    desc = "Increases ground grip",
-    baseCost = 5,
-    costPerLevel = 3,
-    requires = nil
-  },
-  branch = {
-    name = "Branch Extend",
-    desc = "Shamans: +1 object range/lvl",
-    baseCost = 8,
-    costPerLevel = 4,
-    requires = "root"
-  },
-  leaf = { name = "Leaf Armor", desc = "-10% fall damage/lvl", baseCost = 12, costPerLevel = 5, requires = "branch" },
-  fruit = { name = "Fruit Harvest", desc = "+1 pt every 3 rounds", baseCost = 20, costPerLevel = 10, requires = "leaf" },
-}
-
-local CONFIG = {
-  TEXT_AREA_ID = 900,
-  STARTING_POINTS = 10,
-  MAX_SKILL_LEVEL = 5,
-  UI_POS = { x = 200, y = 100, w = 420, h = 280 },
-  COLORS = {
-    bg = '#1a1a2e',
-    text = '#FFFFFF',
-    accent = '#4a4a6a',
-    gold = '#FFD700',
-    success = '#4CAF50',
-    locked = '#666666',
-    warning = '#FF9800',
-    error = '#FF6B6B'
-  },
-  DEBUG = false
-}
-
--- Quick lookup table for O(1) ID access where needed
-local SKILL_LOOKUP = {}
-for i = 1, #SKILLS do
-  SKILL_LOOKUP[SKILLS[i].id] = SKILLS[i]
-end
-
--- LOCAL DATA STORE (Fully compatible, no restricted APIs)
-local PLAYER_DATA = {}
-
-local function initPlayerSkillsData(playerName)
-  PLAYER_DATA[playerName] = {
-    points = CONFIG.STARTING_POINTS,
-    unlocked = {},
-    fruitRounds = 0
-  }
-  for i = 1, #SKILLS do
-    local skill = SKILLS[i]
-    PLAYER_DATA[playerName].unlocked[skill.id] = { level = 0, unlocked = (skill.requires == nil) }
-  end
-  if CONFIG.DEBUG then print("[DEBUG] Initialized data for " .. playerName) end
-end
-
-local function getData(playerName)
-  if not PLAYER_DATA[playerName] then
-    initPlayerSkillsData(playerName)
-  end
-  return PLAYER_DATA[playerName]
-end
-
-local function getSkillCost(id, lvl)
-  local s = SKILL_LOOKUP[id]
-  return s and (s.baseCost + (lvl * s.costPerLevel)) or math.huge
-end
-
---Definition
-local function buildUI(playerName)
-  local data = getData(playerName)
-  local pts = data.points or 0
-  local lines = {}
-
-  -- Header
-  lines[1] = "<p align='center'><font size='16px'>Skill Tree<br>"
-
-
-  for i = 1, #SKILLS do
-    local skill = SKILLS[i]
-    local id = skill.id
-    local sData = data.unlocked[id] or { level = 0, unlocked = false }
-    local cost = getSkillCost(id, sData.level)
-    local canBuy = pts >= cost and not (sData.level >= CONFIG.MAX_SKILL_LEVEL)
-    local hasReq = not skill.requires or (data.unlocked[skill.requires]
-      and data.unlocked[skill.requires].level > 0)
-
-    local btn
-    if not hasReq or not sData.unlocked then
-      btn = "<font color='" .. CONFIG.COLORS.locked .. "'>LOCKED</font>"
-    elseif sData.level >= CONFIG.MAX_SKILL_LEVEL then
-      btn = "<font color='" .. CONFIG.COLORS.success .. "'>MAXED</font>"
-    elseif canBuy then
-      btn = string.format("<a href='event:buy:%s'><font color='" .. CONFIG.COLORS.success .. "'>[BUY %d]</font></a>", id,
-        cost)
-    else
-      btn = string.format("<font color='" .. CONFIG.COLORS.warning .. "'>[Need %d]</font>", cost - pts)
-    end
-
-    --[[
-        lines[2] = string.format("%s %s <font size='8' color='#AAA'>(Lv.%d)</font><br/>
-                                              <font size='7' color='#CCC'>&nbsp;&nbsp;%s</font><br/>",
-                                              btn, skill.name, sData.level, skill.desc)
-        ]]
-  end
-
-  lines[3] = "<br/><p align='center'><a href='event:refresh'><font color='" ..
-      CONFIG.COLORS.accent ..
-      "'>[⟳ Refresh]</font></a> | <a href='event:close'><font color='" ..
-      toHex(CONFIG.COLORS.error) .. "'>[×]</font></a></p>"
-
-  ui.addTextArea(CONFIG.TEXT_AREA_ID,
-    table.concat(lines),
-    playerName,
-    CONFIG.UI_POS.x,
-    CONFIG.UI_POS.y,
-    CONFIG.UI_POS.w,
-    CONFIG.UI_POS.h,
-    CONFIG.COLORS.bg,
-    CONFIG.COLORS.text,
-    0.85, true)
 end
 
 
@@ -14453,11 +12652,9 @@ clubhouse.strings["ball.category.empty"]={en="No balls yet",fr="Aucun ballon",br
 clubhouse.pageRequests = {}
 clubhouse.nextPageRequest = 1000000
 clubhouse.strings["navigation.prompt"]={en="Enter a page number (1–{pages}).",fr="Saisis un numéro de page (1–{pages}).",br="Digite o número da página (1–{pages}).",pl="Wpisz numer strony (1–{pages}).",ar="أدخل رقم الصفحة (1–{pages})."}
-clubhouse.strings["navigation.invalid"]={en="Invalid page. Enter a whole number from 1 to {pages}.",fr="Page invalide. Saisis un nombre entier entre 1 et {pages}.",br="Página inválida. Digite um número inteiro entre 1 e {pages}.",pl="Nieprawidłowa strona. Wpisz liczbę całkowitą od 1 do {pages}.",ar="صفحة غير صالحة. أدخل عدداً صحيحاً من 1 إلى {pages}."}
 clubhouse.strings["navigation.cancel"]={en="Cancel",fr="Annuler",br="Cancelar",pl="Anuluj",ar="إلغاء"}
 clubhouse.strings["navigation.confirm"]={en="Go",fr="Valider",br="Ir",pl="Przejdź",ar="انتقل"}
 clubhouse.strings["navigation.invalidCompact"]={en="Invalid page (1–{pages}).",fr="Page invalide (1–{pages}).",br="Página inválida (1–{pages}).",pl="Nieprawidłowa strona (1–{pages}).",ar="صفحة غير صالحة (1–{pages})."}
-clubhouse.strings["navigation.erase"]={en="Erase",fr="Effacer",br="Apagar",pl="Usuń",ar="حذف"}
 
 -- Each player's last accepted input; one player's clicks never throttle another.
 clubhouse.inputAt = {}
@@ -14811,7 +13008,7 @@ function clubhouse.pageInputCallback(name,callback,keyboard)
     elseif key=="selector" and uiState.selectMapOpen[name] then clubhouse.selectorPage(name,false,page)
     elseif key=="selector_balls" and uiState.selectBallOpen[name] then clubhouse.selectorPage(name,true,page)
     elseif key=="ranking" then clubhouse.rankingCallback(name,"rankingPage"..page)
-    elseif key=="settings" and uiState.settings[name] and (roomConfig.permissions[name] or 1)>=2 then uiState.settingsMode[name]=false;uiState.pagePlayerSettings[name]=({1,4,2,3})[page];clubhouse.settings(name) end
+    elseif key=="settings" and uiState.settings[name] and (roomConfig.permissions[name] or 1)>=2 then uiState.settingsMode[name]=false;uiState.pagePlayerSettings[name]=({1,3,2})[page];clubhouse.settings(name) end
   elseif action=="back" or action:match("^%d$") then
     -- Editing has its own per-request delay; confirmation uses the player's click delay.
     local now=os.time()
@@ -14843,12 +13040,6 @@ function clubhouse.pageInputKey(name,key,down)
 end
 
 
-clubhouse.strings["display.background"]={en="Map backgrounds (personal)",fr="Arrière-plans (affichage individuel)",br="Fundos dos mapas (individual)",pl="Tła map (ustawienie osobiste)",ar="خلفيات الخرائط (إعداد شخصي)"}
-clubhouse.strings["display.indicator"]={en="Wall indicators (personal)",fr="Indicateurs des murs (affichage individuel)",br="Indicadores das paredes (individual)",pl="Wskaźniki ścian (ustawienie osobiste)",ar="مؤشرات الجدران (إعداد شخصي)"}
-clubhouse.strings["display.personal"]={en="Personal display — only affects you",fr="Affichage personnel : uniquement pour toi",br="Exibição pessoal: afeta apenas você",pl="Ustawienia widoku tylko dla ciebie",ar="إعدادات عرض شخصية تؤثر عليك فقط"}
-clubhouse.strings["display.session"]={en="Kept until you leave the room",fr="Conservé jusqu’à ton départ du salon",br="Mantido até você sair da sala",pl="Zachowane do opuszczenia pokoju",ar="تُحفظ حتى مغادرة الغرفة"}
-clubhouse.strings["display.hidden"]={en="Hidden",fr="Masqués",br="Ocultos",pl="Ukryte",ar="مخفية"}
-clubhouse.strings["display.visible"]={en="Visible",fr="Visibles",br="Visíveis",pl="Widoczne",ar="مرئية"}
 
 clubhouse.strings["defaultMap.title"]={en="Default map (room)",fr="Map par défaut (salon)"}
 clubhouse.strings["defaultMap.back"]={en="Back to Game settings",fr="Retour aux paramètres de jeu"}
@@ -15122,5226 +13313,6 @@ end
 
 
 
---[[ src/ui/floorVisuals.lua ]]--
-
--- Render-only geometry IDs generated offline; comparisons use numbers directly.
--- H is not a circle dimension. Native defaults and XML order remain significant.
-floorVisuals = {
-  -- Temporarily off. Set to true to draw the floor textures over map grounds again.
-  enabled = false,
-  image = "1a0f8bd45b3.png",
-  materials = {
-    [0] = {"1a10bba80c8.png",110,110},
-    [1] = {"1a10bba9838.png",108,108},
-    [2] = {"1a10bbaafa9.png",109,109},
-    [3] = {"1a10bbac71a.png",40,40},
-    [4] = {"1a10bbade8b.png",110,110},
-    [5] = {"1a10bbaf5fb.png",40,40},
-    [6] = {"1a10bbb0d6e.png",40,40},
-    [7] = {"1a10bbb24de.png",60,60},
-    [8] = {"1a10bbb3c50.png",110,110},
-    [10] = {"1a10bbb53c2.png",40,40},
-    [11] = {"1a10bbb6b32.png",40,40},
-    [17] = {"1a10bbb82a5.png",40,40},
-    [18] = {"1a10bbb9a17.png",40,40},
-    [20] = {"1a10bbbb189.png",40,40},
-  },
-  layouts = {
-    ["11"] = {"1a1221c8437.png",0,350},
-    ["116;101;132;104;126;110;122;114;117;111;120"] = {"1a122210ede.png",-91,251},
-    ["12"] = {"1a1221c8437.png",0,350},
-    ["125;100;146;106;140;109;138;124;127;113;137;118;131"] = {"1a12220dff5.png",-75,224},
-    ["125;103;143;102;145;105;141;115;135;121;129;123;128"] = {"1a12220f769.png",-94,224},
-    ["13"] = {"1a1221c9ba9.png",0,350},
-    ["133;124;142;99;150;108;148;107;149;127;139;112;130;147;119;136;144"] = {"1a12221264b.png",-85,224},
-    ["134;257"] = {"1a12218c985.png",-12,338},
-    ["151;166;178;201;231;242;258;268;285;288;299;306"] = {"1a1221de3e0.png",0,350},
-    ["151;166;178;201;231;242;258;268;286"] = {"1a1221d6eaa.png",0,350},
-    ["151;166;178;201;231;245"] = {"1a1221d9d8c.png",0,350},
-    ["152;171;205;241;259;275;292;305"] = {"1a122200cf5.png",0,350},
-    ["152;171;205;241;259;276"] = {"1a1221e87f8.png",0,350},
-    ["152;171;205;244"] = {"1a1221eb6d9.png",0,350},
-    ["153;173;206;236;265;283;289;301;311"] = {"1a1221dcc6e.png",0,350},
-    ["153;173;206;236;265;284"] = {"1a1221d861a.png",0,350},
-    ["154;195;248;281;290;307"] = {"1a1221ff586.png",0,350},
-    ["154;195;248;282"] = {"1a1221e9f6a.png",0,350},
-    ["155;304;204;179;293;247;266;237;277"] = {"1a122198513.png",-125,238},
-    ["157;172;203;238;261;278;291;302"] = {"1a122226e7c.png",-5,326},
-    ["157;172;203;238;264;280"] = {"1a12221f946.png",-5,326},
-    ["159;176;202;239"] = {"1a12220822b.png",0,350},
-    ["160;197;246;272;297;310"] = {"1a1221db4fd.png",0,350},
-    ["161;233;287;309"] = {"1a1221fde11.png",0,350},
-    ["162;198;243;274;296;308"] = {"1a12222570a.png",-4,326},
-    ["165;230"] = {"1a12222282b.png",-4,326},
-    ["167;216;270;300"] = {"1a122167f72.png",0,350},
-    ["167;216;271"] = {"1a122160a3d.png",0,350},
-    ["167;232"] = {"1a12216391d.png",0,350},
-    ["168;214;269;298"] = {"1a12220999e.png",5,350},
-    ["169;208;235;220;267;273;164"] = {"1a122195631.png",-91,235},
-    ["174;262"] = {"1a1222210b8.png",-3,326},
-    ["175;260;303"] = {"1a1221667ff.png",0,350},
-    ["175;263"] = {"1a1221621ad.png",0,350},
-    ["180"] = {"1a1221e2a33.png",-10,350},
-    ["181"] = {"1a122196da0.png",0,312},
-    ["182"] = {"1a12218256e.png",-400,355},
-    ["184"] = {"1a122196da0.png",0,320},
-    ["185"] = {"1a1221bf78b.png",-10,370},
-    ["186"] = {"1a122196da0.png",0,350},
-    ["187;186"] = {"1a1221b24a3.png",-1,348},
-    ["188"] = {"1a12221552d.png",0,365},
-    ["189;379"] = {"1a1221e7088.png",-400,330},
-    ["190"] = {"1a12220c881.png",-60,350},
-    ["191"] = {"1a12216f4a7.png",-200,360},
-    ["192"] = {"1a12218f86a.png",0,355},
-    ["194"] = {"1a122203c11.png",1,351},
-    ["196;156;240"] = {"1a12218b214.png",-62,349},
-    ["199;294"] = {"1a122223f9a.png",-3,326},
-    ["200;295"] = {"1a12216508f.png",0,350},
-    ["210"] = {"1a12222e3b3.png",-1,350},
-    ["211"] = {"1a1221e12c4.png",0,350},
-    ["212"] = {"1a1221b5371.png",0,312},
-    ["213"] = {"1a122180dfd.png",-400,355},
-    ["215"] = {"1a1221b5371.png",0,320},
-    ["217"] = {"1a1221be019.png",0,370},
-    ["218"] = {"1a1221b5371.png",0,350},
-    ["218;229"] = {"1a122189aa3.png",0,350},
-    ["219;218"] = {"1a122199c83.png",-1,348},
-    ["221"] = {"1a122213db9.png",0,365},
-    ["222;381"] = {"1a1221e5916.png",-400,330},
-    ["223"] = {"1a12216dd36.png",-200,360},
-    ["225"] = {"1a12218e0f7.png",0,355},
-    ["227;226"] = {"1a12220b112.png",-400,355},
-    ["228"] = {"1a122202468.png",1,351},
-    ["249"] = {"1a12222fb25.png",-1,350},
-    ["250"] = {"1a12220534b.png",0,351},
-    ["253;252"] = {"1a1221b3bfe.png",-1,348},
-    ["254"] = {"1a122216ca1.png",0,365},
-    ["279;251;158;183"] = {"1a122206aba.png",5,350},
-    ["3"] = {"1a1221b8253.png",0,350},
-    ["37"] = {"1a12219274a.png",-1,350},
-    ["378"] = {"1a122219b81.png",0,272},
-    ["38"] = {"1a12219274a.png",0,350},
-    ["380"] = {"1a122218410.png",0,272},
-    ["382"] = {"1a12221b2f2.png",0,272},
-    ["383"] = {"1a122185451.png",0,350},
-    ["384"] = {"1a122183ce0.png",0,350},
-    ["385"] = {"1a1221dfb51.png",0,350},
-    ["386"] = {"1a1221c266f.png",0,350},
-    ["387"] = {"1a1221c0efe.png",0,350},
-    ["388"] = {"1a1221c3de2.png",0,350},
-    ["39"] = {"1a12219274a.png",0,350},
-    ["4"] = {"1a1221c6cc6.png",0,350},
-    ["41"] = {"1a122190fda.png",0,350},
-    ["42"] = {"1a1221cf973.png",0,350},
-    ["43"] = {"1a1221cf973.png",0,350},
-    ["46"] = {"1a122193ebb.png",0,350},
-    ["47"] = {"1a122193ebb.png",0,350},
-    ["5"] = {"1a1221c6cc6.png",0,350},
-    ["54"] = {"1a1221798c1.png",0,350},
-    ["55"] = {"1a1221798c1.png",0,350},
-    ["58"] = {"1a122178151.png",0,350},
-    ["59"] = {"1a122178151.png",0,350},
-    ["60"] = {"1a12217b035.png",0,350},
-    ["62"] = {"1a1221d5738.png",-50,355},
-    ["63"] = {"1a1221d3fc5.png",0,355},
-    ["66"] = {"1a12217526b.png",-1,351},
-    ["67"] = {"1a122173afb.png",0,353},
-    ["68"] = {"1a1221769de.png",0,350},
-    ["7"] = {"1a1221b6ae1.png",0,350},
-    ["71"] = {"1a12216ae55.png",0,350},
-    ["71;53;56"] = {"1a122172389.png",0,347},
-    ["72"] = {"1a12217f68a.png",0,345},
-    ["73;69;76"] = {"1a1221ce202.png",-121,227},
-    ["74"] = {"1a1221696e2.png",0,350},
-    ["74;224"] = {"1a12217c7a9.png",-400,350},
-    ["74;57"] = {"1a122170c18.png",0,347},
-    ["75;84;70"] = {"1a1221ccb00.png",-167,214},
-    ["77"] = {"1a12221e1d3.png",400,375},
-    ["78"] = {"1a12221ca62.png",200,375},
-    ["79"] = {"1a12216c5c5.png",0,350},
-    ["79;255"] = {"1a12217df19.png",-400,350},
-    ["8"] = {"1a1221c5554.png",0,350},
-    ["82"] = {"1a12222cc43.png",0,350},
-    ["83"] = {"1a122186bc1.png",0,350},
-    ["85"] = {"1a122188332.png",0,350},
-    ["86"] = {"1a1221d2854.png",-5,350},
-    ["87"] = {"1a122229d5f.png",0,346},
-    ["88"] = {"1a1221d10e3.png",-10,350},
-    ["89"] = {"1a1222285ed.png",0,346},
-    ["9"] = {"1a1221c5554.png",0,350},
-    ["90"] = {"1a12222b4d0.png",0,346},
-    ["92"] = {"1a1221bb138.png",0,350},
-    ["93"] = {"1a1221b99c5.png",-200,350},
-    ["94"] = {"1a1221b99c5.png",0,350},
-    ["95"] = {"1a1221cb31b.png",-200,350},
-    ["96"] = {"1a1221cb31b.png",0,350},
-    ["97"] = {"1a1221bc8a9.png",-50,350},
-    ["98"] = {"1a1221e41a4.png",-130,350},
-  },
-  maps = {
-    -- Collision: show sand without the wooden catcher below in every variant.
-    [7984858] = {"1a1221696e2.png",0,350,"74;224"},
-    [7984859] = {"1a12216c5c5.png",0,350,"79;255"},
-    [7984860] = {"1a1221696e2.png",0,350,"74;224"},
-    [7984937] = {"1a12288b1d0.png",-400,355,"193"},
-    [7984938] = {"1a122889a5f.png",0,355,"256"},
-    [7984939] = {"1a12287987f.png",-50,265,"64;61;62"},
-    [7984940] = {"1a12287810f.png",-50,265,"63;65;61"},
-    [7984970] = {"1a12287ded0.png",0,103,"383;19;17;22;15"},
-    [7984971] = {"1a12287c75f.png",0,105,"384;24;25;23;26"},
-    [7984972] = {"1a12287f644.png",0,105,"385;28;18;32;29;20;33;30;21;34;27;16;31"},
-    [7984973] = {"1a12287afee.png",0,105,"384;28;18;29;20;30;21;27;16"},
-    [7984974] = {"1a122886b7a.png",0,300,"321;337;322;338;323;339;324;340;325;341;326;342;327;343;328;344"},
-    [7984976] = {"1a122885409.png",0,300,"313;345;329;362;314;346;330;363;315;347;331;364;316;348;332;365;317;349;333;366;318;350;334;367;319;351;335;368;320;352;336;369"},
-    [7984977] = {"1a1228882fb.png",0,300,"321;354;337;370;322;355;338;371;323;356;339;372;324;357;340;373;325;358;341;374;326;359;342;375;327;360;343;376;328;361;344;377"},
-    [7984978] = {"1a122883c96.png",0,300,"321;337;354;322;338;355;323;339;356;324;340;357;325;341;358;326;342;359;327;343;360;328;344;361"},
-    [7985038] = {"1a122882526.png",400,375,"80;77"},
-    [7985039] = {"1a122880db5.png",200,375,"81;78"},
-    [7985069] = {"1a12286c582.png",-62,322,"196;170;209;207;177;353;312;156;240"},
-    [7985076] = {"1a122870bd7.png",-125,238,"155;304;204;179;293;247;266;237;277"},
-    [7985077] = {"1a12286dcf2.png",-91,193,"169;1;10;91;208;235;220;267;273;164"},
-    [7985078] = {"1a12286f463.png",-95,-71,"186;163;234"},
-    [7985196] = {"1a12286ae10.png",0,249,"68;1;10;14"},
-    [7985198] = {"1a12286969f.png",-1,250,"66;2"},
-    [7985263] = {"1a122875228.png",-1,250,"187;186;1;1"},
-    [7985264] = {"1a122873ab8.png",-1,250,"219;218;6;6"},
-    [7985265] = {"1a12287699b.png",-1,250,"253;252;1;14;10;1;14;10"},
-    [7985266] = {"1a122872347.png",-1,250,"219;218;1;10;1;10"},
-    [7985277] = {"1a122867f2e.png",0,248,"67;1;10"},
-  },
-  -- Per-X buckets avoid a full registry search or runtime index construction.
-  -- Entry: ID, base eligibility, type, Y, L, H, collision, eight P fields.
-  groundsByX = {
-    [-20] = {{61,0,5,765,60,1000,1,0,0,0,0,0,0,0,0}},
-    [-5] = {{99,1,11,310,165,70,3,0,0,0.05,0.1,50,0,0,0}},
-    [5] = {{100,1,11,310,165,70,3,0,0,0.05,0.1,50,0,0,0},{101,1,11,350,160,116,3,0,0,0.05,0.1,50,0,0,0},{312,0,13,364,42,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [10] = {{102,1,11,335,208,95,3,0,0,0.05,0.1,50,0,0,0}},
-    [46] = {{151,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [46.5] = {{152,1,12,375,93,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [69] = {{153,1,12,375,138,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [77.75] = {{154,1,12,375,155.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [88] = {{155,1,12,375,400,145,3,0,0,0.1,0.2,20,0,0,0}},
-    [90] = {{156,1,12,400,303,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [98.75] = {{157,1,12,365,202.422,50,3,0,0,0.3,0.2,7.961074362698096,0,0,0}},
-    [100] = {{158,1,12,370,190,40,3,0,0,0.1,0.2,0,0,0,0},{159,1,12,370,200,40,3,0,0,0.1,0.2,0,0,0,0}},
-    [103.5] = {{160,1,12,375,207,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [105] = {{103,1,11,350,100,95,3,0,0,0.05,0.1,-60,0,0,0}},
-    [124.625] = {{161,1,12,375,249.25,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [140] = {{69,1,7,370,500,145,3,0,0,0.5,0.2,17,0,0,0}},
-    [148.75] = {{162,1,12,365,301.779,50,3,0,0,0.3,0.2,5.304154882499465,0,0,0}},
-    [150] = {{313,0,13,450,150,0,3,0,0,0.3,0.2,0,0,0,0},{314,0,13,460,150,0,3,0,0,0.3,0.2,0,0,0,0},{315,0,13,470,150,0,3,0,0,0.3,0.2,0,0,0,0},{316,0,13,480,150,0,3,0,0,0.3,0.2,0,0,0,0},{317,0,13,490,150,0,3,0,0,0.3,0.2,0,0,0,0},{318,0,13,500,150,0,3,0,0,0.3,0.2,0,0,0,0},{319,0,13,510,150,0,3,0,0,0.3,0.2,0,0,0,0},{320,0,13,520,150,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [160] = {{104,1,11,370,202,56,3,0,0,0.05,0.1,-40,0,0,0},{163,0,12,184,20,700,1,0,0,0.1,0.2,45,0,0,0}},
-    [165] = {{35,1,3,375,54,50,3,0,0,0,20,0,0,0,0},{164,1,12,400,480,175,3,0,0,0.1,0.2,20,0,0,0}},
-    [175] = {{105,1,11,360,210,95,3,0,0,0.05,0.1,20,0,0,0}},
-    [185] = {{106,1,11,365,170,85,3,0,0,0.05,0.1,-40,0,0,0}},
-    [190] = {{107,1,11,365,165,90,3,0,0,0.05,0.1,-40,0,0,0}},
-    [197.5] = {{165,1,12,365,399,50,3,0,0,0.3,0.2,4,0,0,0},{166,1,12,375,139,50,3,0,0,0.3,0.2,0,0,0,0},{167,1,12,375,395,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [200] = {{168,1,12,370,390,40,3,0,0,0.1,0.2,0,0,0,0},{321,0,13,500,200,0,3,0,0,0.3,0.2,0,0,0,0},{322,0,13,510,200,0,3,0,0,0.3,0.2,0,0,0,0},{323,0,13,520,200,0,3,0,0,0.3,0.2,0,0,0,0},{324,0,13,530,200,0,3,0,0,0.3,0.2,0,0,0,0},{325,0,13,540,200,0,3,0,0,0.3,0.2,0,0,0,0},{326,0,13,550,200,0,3,0,0,0.3,0.2,0,0,0,0},{327,0,13,560,200,0,3,0,0,0.3,0.2,0,0,0,0},{328,0,13,570,200,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [215] = {{70,1,7,364,750,146,3,0,0,0.5,0.2,12,0,0,0}},
-    [240] = {{169,1,12,395,475,104,3,0,0,0.1,0.2,0,0,0,0}},
-    [247.5] = {{36,1,3,375,81,50,3,0,0,0,20,0,0,0,0}},
-    [262] = {{170,0,12,405,67,100,3,0,0,0.1,0.2,10,0,0,0}},
-    [270] = {{108,1,11,365,170,90,3,0,0,0.05,0.1,35,0,0,0}},
-    [276] = {{171,1,12,375,238,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [290] = {{109,1,11,350,170,90,3,0,0,0.05,0.1,20,0,0,0}},
-    [296.25] = {{172,1,12,365,202.422,50,3,0,0,0.3,0.2,-7.961074362698096,0,0,0},{173,1,12,375,208.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [297.5] = {{174,1,12,365,598.641,50,3,0,0,0.3,0.2,2.6577717930275626,0,0,0},{175,1,12,375,595,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [300] = {{110,1,11,390,225,145,3,0,0,0.3,0.2,20,0,0,0},{176,1,12,370,200,40,3,0,0,0.1,0.2,0,0,0,0}},
-    [305] = {{53,1,4,380,190,65,3,0,0,20,0.2,0,0,0,0}},
-    [328] = {{177,0,12,404,67,100,3,0,0,0.1,0.2,-10,0,0,0}},
-    [337] = {{111,1,11,439,136,112,3,0,0,0.05,0.1,20,0,0,0}},
-    [345] = {{112,1,11,365,185,100,3,0,0,0.05,0.1,-30,0,0,0}},
-    [349] = {{178,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [350] = {{113,1,11,360,170,85,3,0,0,0.05,0.1,-30,0,0,0}},
-    [352] = {{15,0,2,145,10,30,1,0,0,0,1.2,50,0,0,0}},
-    [355] = {{114,1,11,355,155,86,3,0,0,0.05,0.1,-30,0,0,0},{115,1,11,370,210,95,3,0,0,0.05,0.1,-50,0,0,0}},
-    [359] = {{16,0,2,146,10,22,1,0,0,0,1.2,50,0,0,0}},
-    [360] = {{179,1,12,440,210,132,3,0,0,0.1,0.2,0,0,0,0}},
-    [382] = {{17,0,2,129,10,42,1,0,0,0,1.2,70,0,0,0}},
-    [383] = {{18,0,2,134,10,41,1,0,0,0,1.2,-110,0,0,0}},
-    [399] = {{37,1,3,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{66,1,6,401,800,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [400] = {{1,0,1,350,10,200,1,0,0,0,0.2,0,0,0,0},{2,0,1,351,10,200,1,0,0,0,0.2,0,0,0,0},{3,1,1,360,800,20,3,0,0,0,0.1,0,0,0,0},{4,1,1,400,800,100,3,0,0,0,0.2,0,0,0,0},{5,1,1,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{38,1,3,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{39,1,3,400,800,100,3,0,0,0.2,500,0,0,0,0},{54,1,4,400,800,100,3,0,0,370,0,0,0,0,0},{55,1,4,400,800,100,3,0,0,9999,0.2,0,0,0,0},{62,1,5,465,900,220,3,0,0,0.3,0.1,0,0,0,0},{71,1,7,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{72,1,7,400,800,110,3,0,0,0.1,0.2,0,0,0,0},{73,1,7,420,800,100,3,0,0,0.1,0.2,0,0,0,0},{86,1,8,375,810,50,3,0,0,0.3,0.2,0,0,0,0},{87,1,8,400,800,108,3,0,0,0.1,0.2,0,0,0,0},{92,1,10,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{93,1,10,400,1200,100,3,0,0,0.2,0,0,0,0,0},{116,1,11,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{180,1,12,360,820,20,3,0,0,3,0.1,0,0,0,0},{181,1,12,362,800,100,3,0,0,0.1,0.2,0,0,0,0},{182,1,12,365,1600,20,3,0,0,0.3,0.2,0,0,0,0},{183,1,12,370,410,40,3,0,0,0.1,0.2,0,0,0,0},{184,1,12,370,800,100,3,0,0,0.1,0.2,0,0,0,0},{185,1,12,375,820,10,3,0,0,0,0.3,0,0,0,0},{186,1,12,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{187,1,12,401,802,105,3,0,0,0.1,0.2,0,0,0,0},{188,1,12,430,800,130,3,0,0,0.1,0.2,0,0,0,0},{189,1,12,430,1600,200,3,0,0,0.1,0.1,0,0,0,0},{190,1,12,450,920,200,3,0,0,0.3,0.2,0,0,0,0},{191,1,12,460,1200,200,3,0,0,0.3,0.2,0,0,0,0},{192,1,12,475,800,240,3,0,0,0.1,0.2,0,0,0,0},{193,0,12,555,1600,400,3,0,0,0,0.2,0,0,0,0},{378,1,17,362,800,180,3,0,0,0.1,0.2,0,0,0,0},{379,1,17,430,1200,200,3,0,0,0.1,0.1,0,0,0,0},{383,1,18,400,800,100,3,0,0,0.1,0.2,0,0,0,0},{386,1,20,400,800,100,3,0,0,500,0.2,0,0,0,0},{389,1,21,370,800,20,3,0,0,0.1,0,0,0,0,0}},
-    [401] = {{194,1,12,356,800,10,3,0,0,0.3,0.2,0,0,0,0}},
-    [407.25] = {{195,1,12,375,375.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [418] = {{19,0,2,129,10,42,1,0,0,0,1.2,-70,0,0,0}},
-    [420] = {{20,0,2,133,10,41,1,0,0,0,1.2,-70,0,0,0}},
-    [427.5] = {{40,1,3,375,54,50,3,0,0,0,20,0,0,0,0}},
-    [439] = {{196,1,12,397,175,95,3,0,0,0.1,0.2,0,0,0,0}},
-    [444.375] = {{197,1,12,375,312.75,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [445] = {{117,1,11,355,155,86,3,0,0,0.05,0.1,30,0,0,0}},
-    [446.25] = {{198,1,12,365,301.779,50,3,0,0,0.3,0.2,-5.304154882499465,0,0,0}},
-    [447] = {{21,0,2,146,10,22,1,0,0,0,1.2,-50,0,0,0}},
-    [447.5] = {{199,1,12,365,898.426,50,3,0,0,0.3,0.2,1.7676059709212621,0,0,0},{200,1,12,375,895,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [448] = {{22,0,2,145,10,30,1,0,0,0,1.2,-50,0,0,0}},
-    [450] = {{118,1,11,360,170,85,3,0,0,0.05,0.1,30,0,0,0},{329,0,13,450,150,0,3,0,0,0.3,0.2,0,0,0,0},{330,0,13,460,150,0,3,0,0,0.3,0.2,0,0,0,0},{331,0,13,470,150,0,3,0,0,0.3,0.2,0,0,0,0},{332,0,13,480,150,0,3,0,0,0.3,0.2,0,0,0,0},{333,0,13,490,150,0,3,0,0,0.3,0.2,0,0,0,0},{334,0,13,500,150,0,3,0,0,0.3,0.2,0,0,0,0},{335,0,13,510,150,0,3,0,0,0.3,0.2,0,0,0,0},{336,0,13,520,150,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [451] = {{201,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [455] = {{119,1,11,365,185,100,3,0,0,0.05,0.1,30,0,0,0}},
-    [463] = {{120,1,11,438,136,112,3,0,0,0.05,0.1,-20,0,0,0}},
-    [470] = {{121,1,11,340,208,95,3,0,0,0.05,0.1,20,0,0,0}},
-    [495] = {{56,1,4,380,190,65,3,0,0,20,0.2,0,0,0,0}},
-    [500] = {{122,1,11,390,225,145,3,0,0,0.3,0.2,-20,0,0,0},{202,1,12,370,200,40,3,0,0,0.1,0.2,0,0,0,0}},
-    [502.5] = {{203,1,12,365,199.946,50,3,0,0,0.3,0.2,8.061805942395898,0,0,0}},
-    [520] = {{204,1,12,430,200,132,3,0,0,0.1,0.2,-10,0,0,0}},
-    [524] = {{205,1,12,375,238,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [524.75] = {{206,1,12,375,140.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [530] = {{123,1,11,365,208,95,3,0,0,0.05,0.1,-30,0,0,0}},
-    [540] = {{124,1,11,350,160,90,3,0,0,0.05,0.1,-20,0,0,0}},
-    [545] = {{207,0,12,404,67,100,3,0,0,0.1,0.2,10,0,0,0},{208,1,12,425,200,55,3,0,0,0.1,0.2,-160,0,0,0}},
-    [552] = {{23,0,2,145,10,30,1,0,0,0,1.2,50,0,0,0}},
-    [582] = {{24,0,2,129,10,42,1,0,0,0,1.2,-110,0,0,0}},
-    [594] = {{209,0,12,405,67,100,3,0,0,0.1,0.2,-10,0,0,0}},
-    [595] = {{88,1,8,376,1210,52,3,0,0,0.3,0.2,0,0,0,0}},
-    [598] = {{210,1,12,400,1198,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [599] = {{41,1,3,400,1198,100,3,0,0,0.1,0.2,0,0,0,0},{67,1,6,403,1198,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [600] = {{6,0,1,350,10,200,1,0,0,0,0.2,0,0,0,0},{7,1,1,360,1200,20,3,0,0,0.1,0.1,0,0,0,0},{8,1,1,400,1200,100,3,0,0,0,0.2,0,0,0,0},{9,1,1,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{42,1,3,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{43,1,3,400,1200,100,3,0,0,0.2,500,0,0,0,0},{57,1,4,380,590,65,3,0,0,20,0.2,0,0,0,0},{58,1,4,400,1200,100,3,0,0,370,0,0,0,0,0},{59,1,4,400,1200,100,3,0,0,9999,0.2,0,0,0,0},{63,1,5,465,1200,220,3,0,0,0.3,0.1,0,0,0,0},{74,1,7,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{75,1,7,420,1200,100,3,0,0,0.1,0.2,0,0,0,0},{89,1,8,400,1200,108,3,0,0,0.1,0.2,0,0,0,0},{91,0,9,370,250,50,1,0,0,0,0,0,0,0,0},{94,1,10,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{95,1,10,400,1600,100,3,0,0,0.2,0,0,0,0,0},{125,1,11,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{211,1,12,360,1200,20,3,0,0,3,0.1,0,0,0,0},{212,1,12,362,1200,100,3,0,0,0.1,0.2,0,0,0,0},{213,1,12,365,2000,20,3,0,0,0.3,0.2,0,0,0,0},{214,1,12,370,390,40,3,0,0,0.1,0.2,0,0,0,0},{215,1,12,370,1200,100,3,0,0,0.1,0.2,0,0,0,0},{216,1,12,375,390,50,3,0,0,0.3,0.2,0,0,0,0},{217,1,12,375,1200,10,3,0,0,0,0.3,0,0,0,0},{218,1,12,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{219,1,12,401,1202,105,3,0,0,0.1,0.2,0,0,0,0},{220,1,12,420,160,60,3,0,0,0.1,0.2,-180,0,0,0},{221,1,12,430,1200,130,3,0,0,0.1,0.2,0,0,0,0},{222,1,12,430,2000,200,3,0,0,0.2,0.1,0,0,0,0},{223,1,12,460,1600,200,3,0,0,0.3,0.2,0,0,0,0},{224,1,12,460,2000,120,3,0,0,0.3,0.2,0,0,0,0},{225,1,12,475,1200,240,3,0,0,0.1,0.2,0,0,0,0},{226,1,12,505,1390,300,3,0,0,0.3,0.2,0,0,0,0},{227,1,12,505,2000,300,3,0,0,0.3,0.2,0,0,0,0},{337,0,13,500,200,0,3,0,0,0.3,0.2,0,0,0,0},{338,0,13,510,200,0,3,0,0,0.3,0.2,0,0,0,0},{339,0,13,520,200,0,3,0,0,0.3,0.2,0,0,0,0},{340,0,13,530,200,0,3,0,0,0.3,0.2,0,0,0,0},{341,0,13,540,200,0,3,0,0,0.3,0.2,0,0,0,0},{342,0,13,550,200,0,3,0,0,0.3,0.2,0,0,0,0},{343,0,13,560,200,0,3,0,0,0.3,0.2,0,0,0,0},{344,0,13,570,200,0,3,0,0,0.3,0.2,0,0,0,0},{380,1,17,362,1200,180,3,0,0,0.1,0.2,0,0,0,0},{381,1,17,430,1600,200,3,0,0,0.2,0.1,0,0,0,0},{384,1,18,400,1200,100,3,0,0,0.1,0.2,0,0,0,0},{387,1,20,400,1200,100,3,0,0,500,0.2,0,0,0,0},{390,1,21,370,1200,20,3,0,0,0.1,0,0,0,0,0}},
-    [601] = {{228,1,12,356,1200,10,3,0,0,0.3,0.2,0,0,0,0}},
-    [602] = {{229,1,12,401,1200,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [602.5] = {{230,1,12,365,399,50,3,0,0,0.3,0.2,-4,0,0,0},{231,1,12,375,139,50,3,0,0,0.3,0.2,0,0,0,0},{232,1,12,375,395,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [604.125] = {{233,1,12,375,581.75,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [618] = {{25,0,2,129,10,42,1,0,0,0,1.2,110,0,0,0}},
-    [640] = {{126,1,11,370,202,56,3,0,0,0.05,0.1,40,0,0,0},{234,0,12,184,20,700,1,0,0,0.1,0.2,-45,0,0,0}},
-    [641.25] = {{44,1,3,375,81,50,3,0,0,0,20,0,0,0,0}},
-    [645] = {{235,1,12,425,200,55,3,0,0,0.1,0.2,160,0,0,0}},
-    [648] = {{26,0,2,145,10,30,1,0,0,0,1.2,-50,0,0,0}},
-    [660] = {{76,1,7,370,500,145,3,0,0,0.5,0.2,-17,0,0,0},{127,1,11,350,160,90,3,0,0,0.05,0.1,20,0,0,0}},
-    [670] = {{128,1,11,365,208,95,3,0,0,0.05,0.1,30,0,0,0}},
-    [675.25] = {{236,1,12,375,140.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [690] = {{237,1,12,430,200,132,3,0,0,0.1,0.2,10,0,0,0}},
-    [697.5] = {{238,1,12,365,199.946,50,3,0,0,0.3,0.2,-8.061805942395898,0,0,0}},
-    [700] = {{239,1,12,370,200,40,3,0,0,0.1,0.2,0,0,0,0}},
-    [730] = {{129,1,11,340,208,95,3,0,0,0.05,0.1,-20,0,0,0}},
-    [745] = {{130,1,11,365,185,100,3,0,0,0.05,0.1,-30,0,0,0}},
-    [750] = {{131,1,11,360,170,85,3,0,0,0.05,0.1,-30,0,0,0},{240,1,12,400,280,100,3,0,0,0.1,0.2,0,0,0,0},{345,0,13,450,150,0,3,0,0,0.3,0.2,0,0,0,0},{346,0,13,460,150,0,3,0,0,0.3,0.2,0,0,0,0},{347,0,13,470,150,0,3,0,0,0.3,0.2,0,0,0,0},{348,0,13,480,150,0,3,0,0,0.3,0.2,0,0,0,0},{349,0,13,490,150,0,3,0,0,0.3,0.2,0,0,0,0},{350,0,13,500,150,0,3,0,0,0.3,0.2,0,0,0,0},{351,0,13,510,150,0,3,0,0,0.3,0.2,0,0,0,0},{352,0,13,520,150,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [751] = {{241,1,12,375,88,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [751.5] = {{242,1,12,375,87,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [752.5] = {{243,1,12,365,299.29,50,3,0,0,0.3,0.2,5.348845721106635,0,0,0}},
-    [753.5] = {{244,1,12,375,93,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [754] = {{245,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [759] = {{27,0,2,146,10,22,1,0,0,0,1.2,50,0,0,0}},
-    [772.5] = {{45,1,3,375,54,50,3,0,0,0,20,0,0,0,0}},
-    [783] = {{28,0,2,134,10,41,1,0,0,0,1.2,-110,0,0,0}},
-    [788.375] = {{246,1,12,375,213.25,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [790] = {{247,1,12,440,210,120,3,0,0,0.1,0.2,0,0,0,0}},
-    [792] = {{353,0,13,364,42,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [792.75] = {{248,1,12,375,375.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [795] = {{132,1,11,350,160,116,3,0,0,0.05,0.1,-50,0,0,0}},
-    [799] = {{249,1,12,400,1600,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [800] = {{10,0,1,350,10,200,1,0,0,0,0.2,0,0,0,0},{11,1,1,400,1600,100,3,0,0,0,0.2,0,0,0,0},{12,1,1,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{46,1,3,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{47,1,3,400,1600,100,3,0,0,0.2,500,0,0,0,0},{60,1,4,400,1600,100,3,0,0,370,0,0,0,0,0},{68,1,6,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{77,1,7,400,800,50,3,0,0,0.1,0.2,0,0,0,0},{78,1,7,400,1200,50,3,0,0,0.1,0.2,0,0,0,0},{79,1,7,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{80,0,7,800,800,100,3,0,0,0.1,0.2,0,0,0,0},{81,0,7,800,1200,100,3,0,0,0.1,0.2,0,0,0,0},{90,1,8,400,1600,108,3,0,0,0.1,0.2,0,0,0,0},{96,1,10,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{97,1,10,400,1700,100,3,0,0,0.1,0.2,0,0,0,0},{98,1,10,400,1860,100,3,0,0,0.2,0,0,0,0,0},{133,1,11,410,1600,100,3,0,0,0.1,0.2,0,0,0,0},{250,1,12,356,1600,10,3,0,0,0.3,0.2,0,0,0,0},{251,1,12,370,410,40,3,0,0,0.1,0.2,0,0,0,0},{252,1,12,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{253,1,12,401,1602,105,3,0,0,0.1,0.2,0,0,0,0},{254,1,12,430,1600,130,3,0,0,0.1,0.2,0,0,0,0},{255,1,12,460,2400,120,3,0,0,0.3,0.2,0,0,0,0},{256,0,12,555,1600,400,3,0,0,0.2,0.2,0,0,0,0},{382,1,17,362,1600,180,3,0,0,0.1,0.2,0,0,0,0},{385,1,18,400,1600,100,3,0,0,0.1,0.2,0,0,0,0},{388,1,20,400,1600,100,3,0,0,500,0.2,0,0,0,0}},
-    [804] = {{134,1,11,388,1610,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [805] = {{82,1,7,400,1610,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [807] = {{257,1,12,391,1638,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [820] = {{29,0,2,133,10,41,1,0,0,0,1.2,-70,0,0,0},{64,0,5,765,60,1000,1,0,0,0,0,0,0,0,0}},
-    [845] = {{135,1,11,370,210,95,3,0,0,0.05,0.1,50,0,0,0}},
-    [847] = {{30,0,2,146,10,22,1,0,0,0,1.2,-50,0,0,0}},
-    [848.5] = {{258,1,12,375,87,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [849] = {{259,1,12,375,88,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [855] = {{136,1,11,365,185,100,3,0,0,0.05,0.1,30,0,0,0}},
-    [860] = {{137,1,11,360,170,85,3,0,0,0.05,0.1,30,0,0,0}},
-    [900] = {{13,1,1,400,1800,100,3,0,0,0,0.2,0,0,0,0},{83,1,7,400,1800,100,3,0,0,0.1,0.2,0,0,0,0},{260,1,12,375,590,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [902.5] = {{261,1,12,365,199.946,50,3,0,0,0.3,0.2,8.061805942395898,0,0,0},{262,1,12,365,598.641,50,3,0,0,0.3,0.2,-2.6577717930275626,0,0,0},{263,1,12,375,595,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [903.75] = {{264,1,12,365,202.422,50,3,0,0,0.3,0.2,7.961074362698096,0,0,0},{265,1,12,375,208.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [920] = {{138,1,11,350,170,90,3,0,0,0.05,0.1,-20,0,0,0},{266,1,12,430,200,132,3,0,0,0.1,0.2,-10,0,0,0}},
-    [935] = {{139,1,11,350,160,90,3,0,0,0.05,0.1,-20,0,0,0}},
-    [964] = {{267,1,12,395,480,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [985] = {{84,1,7,364,750,146,3,0,0,0.5,0.2,-12,0,0,0}},
-    [997.5] = {{268,1,12,375,139,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1000] = {{269,1,12,370,390,40,3,0,0,0.1,0.2,0,0,0,0},{270,1,12,375,390,50,3,0,0,0.3,0.2,0,0,0,0},{354,0,13,500,200,0,3,0,0,0.3,0.2,0,0,0,0},{355,0,13,510,200,0,3,0,0,0.3,0.2,0,0,0,0},{356,0,13,520,200,0,3,0,0,0.3,0.2,0,0,0,0},{357,0,13,530,200,0,3,0,0,0.3,0.2,0,0,0,0},{358,0,13,540,200,0,3,0,0,0.3,0.2,0,0,0,0},{359,0,13,550,200,0,3,0,0,0.3,0.2,0,0,0,0},{360,0,13,560,200,0,3,0,0,0.3,0.2,0,0,0,0},{361,0,13,570,200,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [1002.5] = {{271,1,12,375,395,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1011.62] = {{272,1,12,375,213.25,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1022] = {{140,1,11,365,170,85,3,0,0,0.05,0.1,40,0,0,0}},
-    [1025] = {{141,1,11,360,210,95,3,0,0,0.05,0.1,-20,0,0,0}},
-    [1035] = {{48,1,3,375,54,50,3,0,0,0,20,0,0,0,0}},
-    [1045] = {{273,1,12,400,480,175,3,0,0,0.1,0.2,-20,0,0,0}},
-    [1047.5] = {{274,1,12,365,299.29,50,3,0,0,0.3,0.2,-5.348845721106635,0,0,0}},
-    [1050] = {{362,0,13,450,150,0,3,0,0,0.3,0.2,0,0,0,0},{363,0,13,460,150,0,3,0,0,0.3,0.2,0,0,0,0},{364,0,13,470,150,0,3,0,0,0.3,0.2,0,0,0,0},{365,0,13,480,150,0,3,0,0,0.3,0.2,0,0,0,0},{366,0,13,490,150,0,3,0,0,0.3,0.2,0,0,0,0},{367,0,13,500,150,0,3,0,0,0.3,0.2,0,0,0,0},{368,0,13,510,150,0,3,0,0,0.3,0.2,0,0,0,0},{369,0,13,520,150,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [1055] = {{142,1,11,350,160,90,3,0,0,0.05,0.1,20,0,0,0}},
-    [1076] = {{275,1,12,375,238,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1078.5] = {{276,1,12,375,243,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1090] = {{277,1,12,430,200,132,3,0,0,0.1,0.2,10,0,0,0}},
-    [1095] = {{143,1,11,350,100,95,3,0,0,0.05,0.1,60,0,0,0}},
-    [1097.5] = {{278,1,12,365,199.946,50,3,0,0,0.3,0.2,-8.061805942395898,0,0,0}},
-    [1100] = {{279,1,12,370,190,40,3,0,0,0.1,0.2,0,0,0,0}},
-    [1101.25] = {{280,1,12,365,202.422,50,3,0,0,0.3,0.2,-7.961074362698096,0,0,0}},
-    [1119.75] = {{281,1,12,375,150.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1122.25] = {{282,1,12,375,155.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1128.5] = {{283,1,12,375,133,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1131] = {{284,1,12,375,138,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1140] = {{144,1,11,365,185,100,3,0,0,0.05,0.1,-30,0,0,0}},
-    [1149] = {{285,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1151.5] = {{286,1,12,375,97,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1158.75] = {{49,1,3,375,81,50,3,0,0,0,20,0,0,0,0}},
-    [1159] = {{31,0,2,146,10,22,1,0,0,0,1.2,50,0,0,0}},
-    [1183] = {{32,0,2,134,10,41,1,0,0,0,1.2,-110,0,0,0}},
-    [1190] = {{145,1,11,335,208,95,3,0,0,0.05,0.1,-50,0,0,0}},
-    [1195.88] = {{287,1,12,375,581.75,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1200] = {{14,0,1,350,10,200,1,0,0,0,0.2,0,0,0,0}},
-    [1205] = {{146,1,11,310,165,70,3,0,0,0.05,0.1,-50,0,0,0}},
-    [1220] = {{33,0,2,133,10,41,1,0,0,0,1.2,-70,0,0,0},{65,0,5,765,60,1000,1,0,0,0,0,0,0,0,0}},
-    [1247] = {{34,0,2,146,10,22,1,0,0,0,1.2,-50,0,0,0}},
-    [1250] = {{147,1,11,365,185,100,3,0,0,0.05,0.1,30,0,0,0}},
-    [1251] = {{288,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1271.5] = {{289,1,12,375,133,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1280.25] = {{290,1,12,375,150.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1300] = {{85,1,7,400,2600,100,3,0,0,0.1,0.2,0,0,0,0}},
-    [1303.75] = {{291,1,12,365,202.422,50,3,0,0,0.3,0.2,7.961074362698096,0,0,0}},
-    [1324] = {{292,1,12,375,238,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1325] = {{148,1,11,365,170,90,3,0,0,0.05,0.1,-35,0,0,0}},
-    [1340] = {{293,1,12,445,310,132,3,0,0,0.1,0.2,0,0,0,0}},
-    [1352.5] = {{294,1,12,365,898.426,50,3,0,0,0.3,0.2,-1.7676059709212621,0,0,0},{295,1,12,375,895,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1353.75] = {{296,1,12,365,301.779,50,3,0,0,0.3,0.2,5.304154882499465,0,0,0}},
-    [1355.62] = {{297,1,12,375,312.75,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1365] = {{50,1,3,375,54,50,3,0,0,0,20,0,0,0,0}},
-    [1400] = {{298,1,12,370,390,40,3,0,0,0.1,0.2,0,0,0,0},{370,0,13,500,200,0,3,0,0,0.3,0.2,0,0,0,0},{371,0,13,510,200,0,3,0,0,0.3,0.2,0,0,0,0},{372,0,13,520,200,0,3,0,0,0.3,0.2,0,0,0,0},{373,0,13,530,200,0,3,0,0,0.3,0.2,0,0,0,0},{374,0,13,540,200,0,3,0,0,0.3,0.2,0,0,0,0},{375,0,13,550,200,0,3,0,0,0.3,0.2,0,0,0,0},{376,0,13,560,200,0,3,0,0,0.3,0.2,0,0,0,0},{377,0,13,570,200,0,3,0,0,0.3,0.2,0,0,0,0}},
-    [1402.5] = {{299,1,12,375,139,50,3,0,0,0.3,0.2,0,0,0,0},{300,1,12,375,395,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1405] = {{149,1,11,365,165,90,3,0,0,0.05,0.1,40,0,0,0}},
-    [1496.25] = {{301,1,12,375,208.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1501.25] = {{302,1,12,365,202.422,50,3,0,0,0.3,0.2,-7.961074362698096,0,0,0}},
-    [1502.5] = {{303,1,12,375,595,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1538] = {{304,1,12,445,400,145,3,0,0,0.1,0.2,-10,0,0,0}},
-    [1552.5] = {{51,1,3,375,81,50,3,0,0,0,20,0,0,0,0}},
-    [1553.5] = {{305,1,12,375,93,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1554] = {{306,1,12,375,92,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1600] = {{150,1,11,310,165,70,3,0,0,0.05,0.1,-50,0,0,0}},
-    [1609.75] = {{307,1,12,375,380.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1627.5] = {{52,1,3,375,54,50,3,0,0,0,20,0,0,0,0}},
-    [1651.25] = {{308,1,12,365,301.779,50,3,0,0,0.3,0.2,-5.304154882499465,0,0,0}},
-    [1675.38] = {{309,1,12,375,249.25,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1696.5] = {{310,1,12,375,207,50,3,0,0,0.3,0.2,0,0,0,0}},
-    [1727.25] = {{311,1,12,375,145.5,50,3,0,0,0.3,0.2,0,0,0,0}},
-  }
-}
--- Re-exported maps keep their existing personal floor corrections.
-floorVisuals.maps[7985691] = floorVisuals.maps[7985196]
-floorVisuals.maps[7985692] = floorVisuals.maps[7985277]
-floorVisuals.maps[7985698] = floorVisuals.maps[7985069]
-floorVisuals.maps[7985701] = floorVisuals.maps[7985077]
-floorVisuals.maps[7985702] = floorVisuals.maps[7985078]
-floorVisuals.maps[7985727] = floorVisuals.maps[7984939]
-floorVisuals.maps[7985728] = floorVisuals.maps[7984940]
-floorVisuals.maps[7985739] = floorVisuals.maps[7984970]
-floorVisuals.maps[7985740] = floorVisuals.maps[7984972]
-floorVisuals.maps[7985741] = floorVisuals.maps[7984973]
-floorVisuals.maps[7985753] = floorVisuals.maps[7984937]
-do
-  local xml, pieces, layout, mapCode, sidePieces
-  local viewers = {}
-  local simpleNeonWidths = {[7985079]=1600, [7985080]=1200, [7985081]=800}
-  local defaultFriction = {[1]=0,[2]=0,[3]=0,[4]=20,[7]=0.1,[9]=0,[11]=0.05,[15]=0,[21]=0}
-  local defaultRestitution = {[2]=1.2,[3]=20,[9]=0,[10]=0,[11]=0.1,[15]=0,[19]=0,[20]=0,[21]=0}
-
-  function floorVisuals.newGame()
-    -- The engine has already discarded the previous map's images.
-    xml, pieces, layout, mapCode, sidePieces, viewers = nil, nil, nil, nil, nil, {}
-  end
-
-  function floorVisuals.clearPlayer(name)
-    for _, id in ipairs(viewers[name] or {}) do tfm.exec.removeImage(id) end
-    viewers[name] = nil
-  end
-
-  -- Numeric keys avoid host-dependent number-to-string formatting.
-  local function normalizeCode(value)
-    if type(value) == 'string' then
-      value = value:match('^%s*@?(%d+)%s*$') or value:match('^%s*@?(%d+)%.0+%s*$')
-      value = value and tonumber(value)
-    end
-    if type(value) == 'number' and value > 0 and value < math.huge
-        and value == math.floor(value) then return value end
-  end
-
-  function floorVisuals.setXML(value, code, sourceCode)
-    code = normalizeCode(code) or normalizeCode(sourceCode)
-    if xml == value and mapCode == code then return end
-    local names = {}
-    for name in pairs(viewers) do names[#names+1] = name end
-    for _, name in ipairs(names) do floorVisuals.clearPlayer(name) end
-    xml, pieces, layout, mapCode, sidePieces = value, nil, nil, code, nil
-  end
-
-  local function number(value, default)
-    if value == nil then return default end
-    local n = tonumber(value)
-    if n and n > -math.huge and n < math.huge then return n end
-  end
-
-  local function physics(value, kind)
-    -- Defaults follow the native platform type. Missing trailing fields keep
-    -- their defaults; an omitted P is not treated as eight physical zeroes.
-    local p = {0,0,defaultFriction[kind] or 0.3,defaultRestitution[kind] or 0.2,0,0,0,0}
-    if value ~= nil then
-      local i = 0
-      for part in (value .. ','):gmatch('(.-),') do
-        i = i + 1
-        if i > 8 then return end
-        if part ~= '' then
-          local n = number(part)
-          if not n then return end
-          p[i] = n
-        end
-      end
-    end
-    return p
-  end
-
-  local function ground(a)
-    local x = number(a.X, 0)
-    local candidates = x and floorVisuals.groundsByX[x]
-    if not candidates then return end
-    local kind, y, w = number(a.T, 0), number(a.Y, 0), number(a.L, 10)
-    local h = kind == 13 and 0 or number(a.H, 10)
-    local collision = number(a.c, kind == 8 and 2 or 1)
-    if not kind or not y or not w or not h or not collision or w <= 0 or (kind ~= 13 and h <= 0) then return end
-    -- Native c=0/c=1 both collide with mice and objects; absent c uses the
-    -- platform default (Cloud is object-only). Preserve other collision modes.
-    if collision == 0 then collision = 1 end
-    local p
-    for _, entry in ipairs(candidates) do
-      if entry[3] == kind and entry[4] == y and entry[5] == w
-          and entry[6] == h and entry[7] == collision then
-        if not p then
-          p = physics(a.P, kind)
-          if not p or p[1] ~= 0 then return end
-        end
-        local same = true
-        for i=1,8 do
-          if entry[7+i] ~= p[i] then same = false; break end
-        end
-        if same then return entry, x, p end
-      end
-    end
-  end
-
-  local function simpleNeonSide(a, width)
-    -- Locate the posts bounding Simple Neon's exterior gaps. Central dividers,
-    -- decorative outlines and moving ramps are not image anchors.
-    local x = number(a.X)
-    if not width or (x ~= 0 and x ~= width) or number(a.T) ~= 12
-        or number(a.Y) ~= 351 or number(a.L) ~= 10 or number(a.H) ~= 200 then return end
-    local collision = number(a.c, 1)
-    if collision ~= 0 and collision ~= 1 then return end
-    local p = physics(a.P, 12)
-    if not p or p[1] ~= 0 or p[2] ~= 0 or p[3] ~= 0 or p[4] ~= 0.2
-        or p[5] ~= 0 or p[6] ~= 0 or p[7] ~= 0 or p[8] ~= 0 then return end
-    return {x, number(a.Y), number(a.L), number(a.H)}
-  end
-
-  local function simpleNeonOuterEdge(a, width)
-    local x = number(a.X)
-    if (x ~= -120 and x ~= width+120) or number(a.T) ~= 12
-        or number(a.Y) ~= 200 or number(a.L) ~= 2000 or number(a.H) ~= 10
-        or number(a.c) ~= 2 then return end
-    local p = physics(a.P, 12)
-    if not p or p[1] ~= 0 or p[2] ~= 0 or p[3] ~= 0.1 or p[4] ~= 0.2
-        or p[5] ~= -90 or p[6] ~= 0 or p[7] ~= 0 or p[8] ~= 0 then return end
-    -- Rotated walls use H as their horizontal thickness.
-    if x < 0 then return 0, x+number(a.H)/2 end
-    return width, x-number(a.H)/2
-  end
-
-  local function materialType(kind, p)
-    if kind ~= 12 and kind ~= 14 then return kind end
-    if p[4] >= 1 then return 2 end
-    if p[3] <= 0.05 then return 1 end
-    if p[3] >= 1 then return 4 end
-    return 0
-  end
-
-  local function validLayout(value)
-    return type(value) == 'table' and type(value[1]) == 'string' and value[1] ~= ''
-      and type(value[2]) == 'number' and value[2] > -math.huge and value[2] < math.huge
-      and type(value[3]) == 'number' and value[3] > -math.huge and value[3] < math.huge
-  end
-
-  local function geometry()
-    if pieces then return pieces end
-    pieces, sidePieces = {}, {}
-    local ids, sideXs, outerEdges = {}, {}, {}
-    local sideWidth = mapCode and simpleNeonWidths[mapCode]
-    local corrected = mapCode and floorVisuals.maps[mapCode]
-    local allowed, correctedIds
-    if validLayout(corrected) and type(corrected[4]) == 'string' and corrected[4] ~= '' then
-      allowed, correctedIds = {}, {}
-      for id in corrected[4]:gmatch('%d+') do allowed[tonumber(id)] = true end
-    end
-    local grounds = (xml or ''):match('<S>(.-)</S>') or ''
-    for tag in grounds:gmatch('<S%s+([^>]+)>') do
-      local a = {}
-      for k, quote, value in tag:gmatch('([%w_]+)%s*=%s*([\'"])(.-)%2') do a[k] = value end
-      if sideWidth then
-        local edgeX, edge = simpleNeonOuterEdge(a, sideWidth)
-        if edgeX then outerEdges[edgeX] = edge end
-        local side = simpleNeonSide(a, sideWidth)
-        if side and not sideXs[side[1]] then
-          sideXs[side[1]] = true
-          sidePieces[#sidePieces+1] = side
-        end
-      end
-      local entry, x, p = ground(a)
-      if entry then
-        local id, kind = entry[1], entry[3]
-        if entry[2] == 1 and kind ~= 13 and (a.m ~= nil or kind == 14) then
-          pieces[#pieces+1] = {x, entry[4], entry[5], entry[6], p[5]*math.pi/180, materialType(kind,p)}
-          ids[#ids+1] = id
-        end
-        if allowed and allowed[id] then correctedIds[#correctedIds+1] = id end
-      end
-    end
-    -- Fill only the exterior gap, at the adjacent XML floor's height. The
-    -- image is horizontal and stops at both wall faces; no collision is added.
-    for _, side in ipairs(sidePieces) do
-      local edge = outerEdges[side[1]]
-      side[4] = 0
-      if edge then
-        for _, floor in ipairs(pieces) do
-          if floor[5] == 0 and floor[1]-floor[3]/2 <= side[1]+side[3]/2
-              and floor[1]+floor[3]/2 >= side[1]-side[3]/2 then
-            local inner = side[1] + (side[1] == 0 and -1 or 1)*side[3]/2
-            side[1], side[2] = (edge+inner)/2, floor[2]
-            side[3], side[4] = math.abs(inner-edge), floor[4]
-            break
-          end
-        end
-      end
-    end
-    if correctedIds and table.concat(correctedIds, ';') == corrected[4] then
-      layout = corrected
-    elseif #pieces > 0 then
-      local uploaded = floorVisuals.layouts[table.concat(ids, ';')]
-      if validLayout(uploaded) then layout = uploaded end
-    end
-    return pieces
-  end
-
-  function floorVisuals.show(name)
-    if not floorVisuals.enabled then return end
-    if not name or not tfm.get.room.playerList[name] or viewers[name] or not xml then return end
-    local ids = {}
-    local grounds = geometry()
-    local trampoline = floorVisuals.materials[2]
-    if trampoline and trampoline[1] and trampoline[1] ~= '' then
-      for _, p in ipairs(sidePieces) do
-        if p[4] > 0 then
-          local id = tfm.exec.addImage(trampoline[1], '?1001', p[1], p[2], name,
-            p[3]/trampoline[2], p[4]/trampoline[3], 0, 1, 0.5, 0.5)
-          if id then ids[#ids+1] = id end
-        end
-      end
-    end
-    if layout then
-      local id = tfm.exec.addImage(layout[1], '?1001', layout[2], layout[3], name,
-        1, 1, 0, 1, 0, 0)
-      if id then ids[#ids+1] = id end
-    else
-      for _, p in ipairs(grounds) do
-        local asset, w, h = floorVisuals.image, 32, 32
-        local material = floorVisuals.materials[p[6]]
-        if material and material[1] and material[1] ~= '' then
-          asset, w, h = material[1], material[2], material[3]
-        end
-        if asset and asset ~= '' then
-          local id = tfm.exec.addImage(asset, '?1001', p[1], p[2], name,
-            p[3]/w, p[4]/h, p[5], 1, 0.5, 0.5)
-          if id then ids[#ids+1] = id end
-        end
-      end
-    end
-    viewers[name] = ids
-  end
-end
-
-
-
---[[ src/ui/mapBackgrounds.lua ]]--
-
--- Uploaded backgrounds, matched against the final local PNG pixels.
--- Each scene is defined once; its geometry aliases and published codes share
--- the same table. Keep distinct scenes separate even when artwork is identical.
-mapBackgrounds = {}
-do
-local catalog, published = {}, {}
-
--- 4T-4-vivantes/water-cannon
-do
-  local scene = {
-    hideBorders=true,
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c125ad.png", -1380, -1000, 1},
-      {"1a0d9c7fd5d.png", 800, -1000, 1},
-    },
-  }
-  catalog["511300641-6322-52"] = scene
-  published["@7984843"] = scene
-end
-
--- 4T-3-vivantes/water-cannon
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da18d36b.png", -1380, -1000, 1},
-      {"1a0da1875a5.png", 600, -1000, 1},
-    },
-  }
-  catalog["1317108441-58308-47"] = scene
-  published["@7984845"] = scene
-end
-
--- 4T-2-vivantes/water-cannon
-do
-  local scene = {
-    hideBorders=true,
-    width=800, height=400,
-    pieces={
-      {"1a0cfa9fb01.png", -1380, -1000, 1},
-      {"1a0cfa76687.png", 400, -1000, 1},
-    },
-  }
-  catalog["1787514854-44520-42"] = scene
-  published["@7984841"] = scene
-end
-
--- 4T-4-vivantes/ice-barrier
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d4f522.png", -1380, -1000, 1},
-      {"1a0d9d5229d.png", -1380, 200, 1},
-      {"1a0d9d55183.png", 800, -1000, 1},
-      {"1a0d9d37ca7.png", 800, 200, 1},
-    },
-  }
-  catalog["1255615608-31934-36"] = scene
-  published["@7985236"] = scene
-end
-
--- 4T-3-vivantes/ice-barrier
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bd12cc.png", -1380, -1000, 1},
-      {"1a0da39771b.png", -1380, 200, 1},
-      {"1a0da39d4e1.png", 600, -1000, 1},
-      {"1a0da39a600.png", 600, 200, 1},
-    },
-  }
-  catalog["33464961-16018-30"] = scene
-  published["@7985238"] = scene
-end
-
--- 4T-2-vivantes/ice-barrier
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfc119f7.png", -1380, -1000, 1},
-      {"1a0cfc017fa.png", -1380, 200, 1},
-      {"1a0cfc0a49f.png", 400, -1000, 1},
-      {"1a0da60a9d2.png", 400, 200, 1},
-    },
-  }
-  catalog["1621442174-60348-22"] = scene
-  published["@7985234"] = scene
-end
-
--- 4T-4-vivantes/sky-circles
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9cb6219.png", -1380, -1000, 1},
-      {"1a0d9cf29f8.png", -1380, 200, 1},
-      {"1a0d9ce9d46.png", 800, -1000, 1},
-      {"1a0d9d044e6.png", 800, 200, 1},
-    },
-  }
-  catalog["2104810837-42608-39"] = scene
-  published["@7985219"] = scene
-  catalog["1761457080-42548-39"] = scene
-  published["@7985745"] = scene
-end
-
--- 4T-3-vivantes/sky-circles
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da207295.png", -1380, -1000, 1},
-      {"1a0da1f41cd.png", -1380, 200, 1},
-      {"1a0da20d05b.png", 600, -1000, 1},
-      {"1a0da1f70b6.png", 600, 200, 1},
-    },
-  }
-  catalog["718434695-26197-33"] = scene
-  published["@7985220"] = scene
-  catalog["1535649143-26137-33"] = scene
-  published["@7985746"] = scene
-end
-
--- 4T-2-vivantes/sky-circles
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfac1ebe.png", -1380, -1000, 1},
-      {"1a0cfadd65b.png", -1380, 200, 1},
-      {"1a0cfae6470.png", 400, -1000, 1},
-      {"1a0cfab8b8e.png", 400, 200, 1},
-    },
-  }
-  catalog["1487777147-1304-24"] = scene
-  published["@7984824"] = scene
-end
-
--- 4T-4-vivantes/sky-trampolines
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9ce85d1.png", -1380, -1000, 1},
-      {"1a0d9d02d6e.png", -1380, 200, 1},
-      {"1a0d9cfb835.png", 800, -1000, 1},
-      {"1a0d9cb4aa6.png", 800, 200, 1},
-    },
-  }
-  catalog["989426023-86-50"] = scene
-  published["@7984870"] = scene
-end
-
--- 4T-3-vivantes/sky-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da614de9.png", -1380, -1000, 1},
-      {"1a0da61abad.png", -1380, 200, 1},
-      {"1a0da61f30b.png", 600, -1000, 1},
-      {"1a0da61dc19.png", 600, 200, 1},
-    },
-  }
-  catalog["888612367-42418-41"] = scene
-  published["@7984871"] = scene
-end
-
--- 4T-2-vivantes/sky-trampolines
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfad49af.png", -1380, -1000, 1},
-      {"1a0cfadbede.png", -1380, 200, 1},
-      {"1a0cfae4cff.png", 400, -1000, 1},
-      {"1a0cfac0752.png", 400, 200, 1},
-    },
-  }
-  catalog["1381927082-14116-29"] = scene
-  published["@7984868"] = scene
-end
-
--- 4T-4-vivantes/bounce-diamonds
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da063e5a.png", -1380, -1000, 1},
-      {"1a0da05df67.png", -1380, 200, 1},
-      {"1a0da09a7f9.png", 800, -1000, 1},
-      {"1a0da0932c6.png", 800, 200, 1},
-    },
-  }
-  catalog["1241378045-39248-39"] = scene
-  published["@7984902"] = scene
-end
-
--- 4T-3-vivantes/bounce-diamonds
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da48e2c4.png", -1380, -1000, 1},
-      {"1a0da486d8f.png", -1380, 200, 1},
-      {"1a0da479a8d.png", 600, -1000, 1},
-      {"1a0da47255e.png", 600, 200, 1},
-    },
-  }
-  catalog["1863983187-20962-32"] = scene
-  published["@7984903"] = scene
-end
-
--- 4T-4-vivantes/black-water
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da09d6de.png", -1380, -1000, 1},
-      {"1a0da097917.png", -1380, 200, 1},
-      {"1a0da094a37.png", -290, 200, 1},
-      {"1a0da0961a9.png", 800, -1000, 1},
-      {"1a0da09bf73.png", 800, 200, 1},
-      {"1a0da099087.png", 1890, 200, 1},
-    },
-  }
-  catalog["29804111-31793-36"] = scene
-  published["@7984883"] = scene
-end
-
--- 4T-3-vivantes/black-water
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4c86ef.png", -1380, -1000, 1},
-      {"1a0da4911a2.png", -1380, 200, 1},
-      {"1a0da48fa30.png", -390, 200, 1},
-      {"1a0da488612.png", 600, -1000, 1},
-      {"1a0da480fc1.png", 600, 200, 1},
-      {"1a0da4c5ffe.png", 1590, 200, 1},
-    },
-  }
-  catalog["1379230538-16022-30"] = scene
-  published["@7984884"] = scene
-end
-
--- 4T-2-vivantes/black-water
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe4b86f.png", -1380, -1000, 1},
-      {"1a0cfe3b5d3.png", -1380, 200, 1},
-      {"1a0cfe4427d.png", 400, -1000, 1},
-      {"1a0d9971752.png", 400, 200, 1},
-    },
-  }
-  catalog["642011180-58165-21"] = scene
-  published["@7984881"] = scene
-end
-
--- 4T-4-vivantes/top-player
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9caa449.png", -1380, -1000, 1},
-      {"1a0d9ca2f0c.png", -1380, 200, 1},
-      {"1a0d9c92d29.png", -290, 200, 1},
-      {"1a0d9cabbb4.png", 800, -1000, 1},
-      {"1a0d9c8b7f0.png", 800, 200, 1},
-      {"1a0d9c9a25e.png", 1890, 200, 1},
-    },
-  }
-  catalog["1601554952-40537-39"] = scene
-  published["@7984863"] = scene
-end
-
--- 4T-3-vivantes/top-player
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da19bdd3.png", -1380, -1000, 1},
-      {"1a0da190243.png", -1380, 200, 1},
-      {"1a0da198eeb.png", 600, -1000, 1},
-      {"1a0da1977a4.png", 600, 200, 1},
-    },
-  }
-  catalog["266979220-29267-35"] = scene
-  published["@7984864"] = scene
-end
-
--- 4T-2-vivantes/top-player
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa708d7.png", -1380, -1000, 1},
-      {"1a0cfa985c5.png", -1380, 200, 1},
-      {"1a0cfaa58c3.png", 400, -1000, 1},
-      {"1a0cfab2e26.png", 400, 200, 1},
-    },
-  }
-  catalog["445253453-126-24"] = scene
-  published["@7984861"] = scene
-end
-
--- 4T-3-vivantes/water-barrier
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da194894.png", -1380, -1000, 1},
-      {"1a0da17a29a.png", -1380, 200, 1},
-      {"1a0da19312d.png", 600, -1000, 1},
-      {"1a0da1817cf.png", 600, 200, 1},
-    },
-  }
-  catalog["983469419-23770-34"] = scene
-  published["@7985233"] = scene
-end
-
--- 4T-2-vivantes/water-barrier
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfaae806.png", -1380, -1000, 1},
-      {"1a0cfa93f6e.png", -1380, 200, 1},
-      {"1a0cfa6c3ba.png", 400, -1000, 1},
-      {"1a0cfa6ac81.png", 400, 200, 1},
-    },
-  }
-  catalog["1016735131-64892-24"] = scene
-  published["@7984820"] = scene
-end
-
--- 4T-4-vivantes/cowebs
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da0581a1.png", -1380, -1000, 1},
-      {"1a0da0654fa.png", -1380, 200, 1},
-      {"1a0da05f6c9.png", -290, 200, 1},
-      {"1a0da06b2ca.png", 800, -1000, 1},
-      {"1a0da08d500.png", 800, 200, 1},
-      {"1a0da089067.png", 1890, 200, 1},
-    },
-  }
-  catalog["1963181140-43286-41"] = scene
-  published["@7984889"] = scene
-end
-
--- 4T-3-vivantes/cowebs
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4580b6.png", -1380, -1000, 1},
-      {"1a0da3fda40.png", -1380, 200, 1},
-      {"1a0da45f496.png", 600, -1000, 1},
-      {"1a0da3f4d45.png", 600, 200, 1},
-    },
-  }
-  catalog["1945054654-25171-34"] = scene
-  published["@7984890"] = scene
-end
-
--- 4T-2-vivantes/cowebs
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe26dad.png", -1380, -1000, 1},
-      {"1a0cfe1e108.png", -1380, 200, 1},
-      {"1a0cfe2e2e5.png", 400, -1000, 1},
-      {"1a0cfe3581e.png", 400, 200, 1},
-    },
-  }
-  catalog["1993190275-64997-24"] = scene
-  published["@7984887"] = scene
-end
-
--- 4T-4-vivantes/ice-angle
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d50bac.png", -1380, -1000, 1},
-      {"1a0d9d5af4c.png", -1380, 200, 1},
-      {"1a0d9d53a15.png", 800, -1000, 1},
-      {"1a0d9d5806c.png", 800, 200, 1},
-    },
-  }
-  catalog["581305930-42398-40"] = scene
-  published["@7985209"] = scene
-  catalog["642706815-42338-40"] = scene
-  published["@7985705"] = scene
-end
-
--- 4T-3-vivantes/ice-angle
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bbb29f.png", -1380, -1000, 1},
-      {"1a0d9bc280b.png", -1380, 200, 1},
-      {"1a0d9bcb510.png", 600, -1000, 1},
-      {"1a0d9bd2a41.png", 600, 200, 1},
-    },
-  }
-  catalog["794736983-24134-33"] = scene
-  published["@7985210"] = scene
-  catalog["1435866066-24074-33"] = scene
-  published["@7985706"] = scene
-end
-
--- 4T-2-vivantes/ice-angle
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfc02f6f.png", -1380, -1000, 1},
-      {"1a0cfc1a69e.png", -1380, 200, 1},
-      {"1a0cfc0bc0e.png", 400, -1000, 1},
-      {"1a0cfbfa2b9.png", 400, 200, 1},
-    },
-  }
-  catalog["340925034-5743-26"] = scene
-  published["@7985211"] = scene
-  catalog["221226205-5683-26"] = scene
-  published["@7985707"] = scene
-end
-
--- 4T-4-vivantes/spin-trampolines
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9ce571e.png", -1380, -1000, 1},
-      {"1a0d9cf7072.png", -1380, 200, 1},
-      {"1a0d9cb1bbe.png", 800, -1000, 1},
-      {"1a0d9cf58dc.png", 800, 200, 1},
-    },
-  }
-  catalog["1059313160-43904-40"] = scene
-  published["@7984879"] = scene
-end
-
--- 4T-3-vivantes/spin-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1df99c.png", -1380, -1000, 1},
-      {"1a0da1d9d60.png", -1380, 200, 1},
-      {"1a0da1e6ed3.png", 600, -1000, 1},
-      {"1a0da1a4a72.png", 600, 200, 1},
-    },
-  }
-  catalog["3028665-24963-33"] = scene
-  published["@7984880"] = scene
-end
-
--- 4T-4-vivantes/the-floor-is-lava
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f8b6a5aa.png", -1380, -1000, 1},
-      {"1a0f8b6bd17.png", -1380, 200, 1},
-      {"1a0f8b6d48c.png", 800, -1000, 1},
-      {"1a0f8b6ec08.png", 800, 200, 1},
-    },
-  }
-  catalog["1499850571-53211-44"] = scene
-  published["@7985247"] = scene
-end
-
--- 4T-3-vivantes/the-floor-is-lava
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f8b647ea.png", -1380, -1000, 1},
-      {"1a0f8b65f60.png", -1380, 200, 1},
-      {"1a0f8b676c4.png", 600, -1000, 1},
-      {"1a0f8b68e41.png", 600, 200, 1},
-    },
-  }
-  catalog["1086810883-32255-36"] = scene
-  published["@7985248"] = scene
-end
-
--- 4T-2-vivantes/the-floor-is-lava
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f8b5ed00.png", -1380, -1000, 1},
-      {"1a0f8b60198.png", -1380, 200, 1},
-      {"1a0f8b618f6.png", 400, -1000, 1},
-      {"1a0f8b6307a.png", 400, 200, 1},
-    },
-  }
-  catalog["969611748-13931-29"] = scene
-  published["@7985245"] = scene
-end
-
--- 4T-4-vivantes/choco-waters
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da0683dc.png", -1380, -1000, 1},
-      {"1a0da08a6dc.png", -1380, 200, 1},
-      {"1a0da0903e7.png", 800, -1000, 1},
-      {"1a0da060e43.png", 800, 200, 1},
-    },
-  }
-  catalog["1846317034-31705-36"] = scene
-  published["@7984898"] = scene
-end
-
--- 4T-3-vivantes/choco-waters
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da634d5d.png", -1380, -1000, 1},
-      {"1a0da46b021.png", -1380, 200, 1},
-      {"1a0da630705.png", 600, -1000, 1},
-      {"1a0da460c03.png", 600, 200, 1},
-    },
-  }
-  catalog["2131679833-16288-30"] = scene
-  published["@7984899"] = scene
-end
-
--- 4T-2-vivantes/choco-waters
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe386ef.png", -1380, -1000, 1},
-      {"1a0cfe2fa54.png", -1380, 200, 1},
-      {"1a0cfe20fe1.png", 400, -1000, 1},
-      {"1a0cfe1845e.png", 400, 200, 1},
-    },
-  }
-  catalog["511231862-58082-21"] = scene
-  published["@7984896"] = scene
-end
-
--- 4T-4-vivantes/twin-trampolines
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c9738a.png", -1380, -1000, 1},
-      {"1a0d9c8fe4c.png", -1380, 200, 1},
-      {"1a0d9ca002a.png", 800, -1000, 1},
-      {"1a0d9ca8cd7.png", 800, 200, 1},
-    },
-  }
-  catalog["691402623-63900-47"] = scene
-  published["@7985227"] = scene
-end
-
--- 4T-3-vivantes/twin-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d999a819.png", -1380, -1000, 1},
-      {"1a0d9968cd3.png", -1380, 200, 1},
-      {"1a0d9978c81.png", 600, -1000, 1},
-      {"1a0da611f0c.png", 600, 200, 1},
-    },
-  }
-  catalog["1458537000-50256-42"] = scene
-  published["@7985228"] = scene
-end
-
--- 4T-2-vivantes/twin-trampolines
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa89dfb.png", -1380, -1000, 1},
-      {"1a0cfa6d9e9.png", -1380, 200, 1},
-      {"1a0cfab1652.png", 400, -1000, 1},
-      {"1a0cfaa29dc.png", 400, 200, 1},
-    },
-  }
-  catalog["996910509-36323-37"] = scene
-  published["@7985229"] = scene
-end
-
--- 4T-3-vivantes/black-pond
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4cfc27.png", -1380, -1000, 1},
-      {"1a0da4c49e2.png", -1380, 200, 1},
-      {"1a0d9c16bdb.png", 600, -1000, 1},
-      {"1a0da4c9e63.png", 600, 200, 1},
-    },
-  }
-  catalog["1122741249-15945-30"] = scene
-  published["@7984911"] = scene
-end
-
--- 4T-2-vivantes/black-pond
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe3cd4f.png", -1380, -1000, 1},
-      {"1a0d996a251.png", -1380, 200, 1},
-      {"1a0d9972ebb.png", 400, -1000, 1},
-      {"1a0cfe459f2.png", 400, 200, 1},
-    },
-  }
-  catalog["958423611-58125-21"] = scene
-  published["@7984908"] = scene
-end
-
--- 4T-4-vivantes/no-jump
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d1d3f1.png", -1380, -1000, 1},
-      {"1a0d9d0a2a7.png", -1380, 200, 1},
-      {"1a0d9d27ac5.png", 800, -1000, 1},
-      {"1a0d9d117d6.png", 800, 200, 1},
-    },
-  }
-  catalog["871101487-11952-28"] = scene
-  published["@7984855"] = scene
-end
-
--- 4T-3-vivantes/no-jump
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da324dfb.png", -1380, -1000, 1},
-      {"1a0da620a84.png", -1380, 200, 1},
-      {"1a0da31bec5.png", 600, -1000, 1},
-      {"1a0da62396e.png", 600, 200, 1},
-    },
-  }
-  catalog["1189449156-3744-25"] = scene
-  published["@7984856"] = scene
-end
-
--- 4T-2-vivantes/no-jump
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfae3593.png", -1380, -1000, 1},
-      {"1a0cfada775.png", -1380, 200, 1},
-      {"1a0cfaeaac2.png", 400, -1000, 1},
-      {"1a0cfad3243.png", 400, 200, 1},
-    },
-  }
-  catalog["795542110-53313-19"] = scene
-  published["@7984853"] = scene
-end
-
--- 4T-3-vivantes/honeymoon
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da3ded98.png", -1380, -1000, 1},
-      {"1a0da39ec5b.png", -1380, 200, 1},
-      {"1a0da3d60ee.png", 600, -1000, 1},
-      {"1a0da3cd4f3.png", 600, 200, 1},
-    },
-  }
-  catalog["1023816945-42085-40"] = scene
-  published["@7984907"] = scene
-end
-
--- 4T-2-vivantes/honeymoon
-do
-  local scene = {
-    hideBorders=true,
-    width=800, height=400,
-    pieces={
-      {"1a0cfc1be17.png", -1380, -1000, 1},
-      {"1a0cfbfba2e.png", -1380, 200, 1},
-      {"1a0cfc046da.png", 400, -1000, 1},
-      {"1a0cfc13188.png", 400, 200, 1},
-    },
-  }
-  catalog["1224312110-23038-33"] = scene
-  published["@7984904"] = scene
-end
-
--- 4T-4-vivantes/collision
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da08ec7c.png", -1380, -1000, 1},
-      {"1a0da066c79.png", -1380, 200, 1},
-      {"1a0da05b080.png", 800, -1000, 1},
-      {"1a0da059916.png", 800, 200, 1},
-    },
-  }
-  catalog["1347981057-24025-33"] = scene
-  published["@7984859"] = scene
-end
-
--- 4T-3-vivantes/collision
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3f64af.png", -1380, -1000, 1},
-      {"1a0da4698b2.png", -1380, 200, 1},
-      {"1a0da459713.png", 600, -1000, 1},
-      {"1a0da3ff1b0.png", 600, 200, 1},
-    },
-  }
-  catalog["1016435664-7889-27"] = scene
-  published["@7984860"] = scene
-end
-
--- 4T-2-vivantes/collision
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe1f87c.png", -1380, -1000, 1},
-      {"1a0cfc264f9.png", -1380, 200, 1},
-      {"1a0cfe2851d.png", 400, -1000, 1},
-      {"1a0cfe36f7e.png", 400, 200, 1},
-    },
-  }
-  catalog["1887650777-65058-24"] = scene
-  published["@7984857"] = scene
-end
-
--- 4T-4-vivantes/snowy-mountains
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9cfa0be.png", -1380, -1000, 1},
-      {"1a0d9cefb14.png", -1380, 200, 1},
-      {"1a0d9cf1295.png", 800, -1000, 1},
-      {"1a0d9d015ff.png", 800, 200, 1},
-    },
-  }
-  catalog["119963061-30534-61"] = scene
-  published["@7984920"] = scene
-end
-
--- 4T-3-vivantes/snowy-mountains
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da61655f.png", -1380, -1000, 1},
-      {"1a0da61c657.png", -1380, 200, 1},
-      {"1a0da617cd3.png", 600, -1000, 1},
-      {"1a0da613679.png", 600, 200, 1},
-    },
-  }
-  catalog["903368474-7303-52"] = scene
-  published["@7984921"] = scene
-  catalog["1146830841-7243-52"] = scene
-  published["@7985747"] = scene
-end
-
--- 4T-2-vivantes/snowy-mountains
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da604c0f.png", -1380, -1000, 1},
-      {"1a0da607af0.png", -1380, 200, 1},
-      {"1a0cfab7417.png", 400, -1000, 1},
-      {"1a0da601d29.png", 400, 200, 1},
-    },
-  }
-  catalog["1537626368-41603-40"] = scene
-  published["@7984918"] = scene
-end
-
--- 4T-4-vivantes/halloween
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d5f59d.png", -1380, -1000, 1},
-      {"1a0da04396b.png", -1380, 200, 1},
-      {"1a0da03db9c.png", 800, -1000, 1},
-      {"1a0da03662a.png", 800, 200, 1},
-    },
-  }
-  catalog["1350155980-24112-33"] = scene
-  published["@7985206"] = scene
-end
-
--- 4T-3-vivantes/halloween
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bdea0a.png", -1380, -1000, 1},
-      {"1a0d9bd592c.png", -1380, 200, 1},
-      {"1a0d9bc6eae.png", 600, -1000, 1},
-      {"1a0d9bce3eb.png", 600, 200, 1},
-    },
-  }
-  catalog["1300850221-13470-29"] = scene
-  published["@7985207"] = scene
-  catalog["1126888717-13410-29"] = scene
-  published["@7985703"] = scene
-end
-
--- 4T-2-vivantes/halloween
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfc1604d.png", -1380, -1000, 1},
-      {"1a0cfc05e46.png", -1380, 200, 1},
-      {"1a0cfbfe919.png", 400, -1000, 1},
-      {"1a0cfc0ed69.png", 400, 200, 1},
-    },
-  }
-  catalog["1840287158-64752-24"] = scene
-  published["@7985208"] = scene
-  catalog["319101049-64692-24"] = scene
-  published["@7985704"] = scene
-end
-
--- 4T-4-vivantes/spooky-no-jump
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9caee4d.png", -1380, -1000, 1},
-      {"1a0d9cfe70f.png", -1380, 200, 1},
-      {"1a0d9ce4085.png", -290, 200, 1},
-      {"1a0d9ca5df0.png", 800, -1000, 1},
-      {"1a0d9cecc26.png", 800, 200, 1},
-      {"1a0d9cb044f.png", 1890, 200, 1},
-    },
-  }
-  catalog["1903731991-9313-27"] = scene
-  published["@7985221"] = scene
-  catalog["1114293743-9253-27"] = scene
-  published["@7985748"] = scene
-end
-
--- 4T-3-vivantes/spooky-no-jump
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d99a05db.png", -1380, -1000, 1},
-      {"1a0d99978dd.png", -1380, 200, 1},
-      {"1a0d997ea49.png", 600, -1000, 1},
-      {"1a0d998ec4a.png", 600, 200, 1},
-    },
-  }
-  catalog["121079253-64048-23"] = scene
-  published["@7985222"] = scene
-  catalog["626352872-63988-23"] = scene
-  published["@7985749"] = scene
-end
-
--- 4T-2-vivantes/spooky-no-jump
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da5f6310.png", -1380, -1000, 1},
-      {"1a0da5fa7f3.png", -1380, 200, 1},
-      {"1a0da5fd6d2.png", 400, -1000, 1},
-      {"1a0da5ef267.png", 400, 200, 1},
-    },
-  }
-  catalog["825754486-53026-19"] = scene
-  published["@7985223"] = scene
-  catalog["440302046-52966-19"] = scene
-  published["@7985750"] = scene
-end
-
--- 4T-4-vivantes/eclipse
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da037d90.png", -1380, -1000, 1},
-      {"1a0da04aea4.png", -1380, 200, 1},
-      {"1a0d9d60d0a.png", 800, -1000, 1},
-      {"1a0da0450dd.png", 800, 200, 1},
-    },
-  }
-  catalog["185798889-27811-58"] = scene
-  published["@7985265"] = scene
-end
-
--- 4T-3-vivantes/eclipse
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da462373.png", -1380, -1000, 1},
-      {"1a0da3dd628.png", -1380, 200, 1},
-      {"1a0da3e62cd.png", 600, -1000, 1},
-      {"1a0da62ef98.png", 600, 200, 1},
-    },
-  }
-  catalog["746451074-63130-47"] = scene
-  published["@7985266"] = scene
-end
-
--- 4T-2-vivantes/eclipse
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfc177bc.png", -1380, -1000, 1},
-      {"1a0cfc1efbb.png", -1380, 200, 1},
-      {"1a0cfc10284.png", 400, -1000, 1},
-      {"1a0cfc075c4.png", 400, 200, 1},
-    },
-  }
-  catalog["875528437-44205-40"] = scene
-  published["@7985263"] = scene
-end
-
--- 4T-4-vivantes/tube-cannon
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c8a085.png", -1380, -1000, 1},
-      {"1a0d9ca179a.png", -1380, 200, 1},
-      {"1a0d9c915ba.png", 800, -1000, 1},
-      {"1a0d9c98af0.png", 800, 200, 1},
-    },
-  }
-  catalog["981421898-508-50"] = scene
-  published["@7985224"] = scene
-  catalog["950609513-448-50"] = scene
-  published["@7985751"] = scene
-end
-
--- 4T-3-vivantes/tube-cannon
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9993282.png", -1380, -1000, 1},
-      {"1a0d998a5d4.png", -1380, 200, 1},
-      {"1a0d999bf85.png", 600, -1000, 1},
-      {"1a0d998192b.png", 600, 200, 1},
-    },
-  }
-  catalog["99676748-33139-37"] = scene
-  published["@7985225"] = scene
-end
-
--- 4T-2-vivantes/tube-cannon
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa96e4f.png", -1380, -1000, 1},
-      {"1a0cfa8b2c2.png", -1380, 200, 1},
-      {"1a0cfa6f159.png", 400, -1000, 1},
-      {"1a0cfaa4143.png", 400, 200, 1},
-    },
-  }
-  catalog["1353436214-9908-28"] = scene
-  published["@7985226"] = scene
-  catalog["1462627473-9848-28"] = scene
-  published["@7985752"] = scene
-end
-
--- 4T-4-vivantes/ice-collision
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d4506c.png", -1380, -1000, 1},
-      {"1a0d9d40955.png", -1380, 200, 1},
-      {"1a0d9d46718.png", -290, 200, 1},
-      {"1a0d9d33651.png", 800, -1000, 1},
-      {"1a0d9d3ab8b.png", 800, 200, 1},
-      {"1a0d9d4c4db.png", 1890, 200, 1},
-    },
-  }
-  catalog["66564796-6556-26"] = scene
-  published["@7984934"] = scene
-end
-
--- 4T-3-vivantes/ice-collision
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da38a430.png", -1380, -1000, 1},
-      {"1a0da6250d0.png", -1380, 200, 1},
-      {"1a0da62d826.png", -390, 200, 1},
-      {"1a0da37736f.png", 600, -1000, 1},
-      {"1a0da62c0b4.png", 600, 200, 1},
-      {"1a0da37e8a3.png", 1590, 200, 1},
-    },
-  }
-  catalog["703387704-61332-22"] = scene
-  published["@7984935"] = scene
-end
-
--- 4T-2-vivantes/ice-collision
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfbf5c76.png", -1380, -1000, 1},
-      {"1a0cfb01f35.png", -1380, 200, 1},
-      {"1a0cfbed127.png", -490, 200, 1},
-      {"1a0cfb0abd9.png", 400, -1000, 1},
-      {"1a0cfaf1ffc.png", 400, 200, 1},
-      {"1a0cfbf73db.png", 1290, 200, 1},
-    },
-  }
-  catalog["1822746474-53285-19"] = scene
-  published["@7984932"] = scene
-  catalog["347962187-53225-19"] = scene
-  published["@7985712"] = scene
-end
-
--- 4T-4-vivantes/ice-booster
-do
-  local scene = {
-    hideBorders=true,
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d34dc8.png", -1380, -1000, 1},
-      {"1a0d9d47e88.png", -1380, 200, 1},
-      {"1a0d9d3c2fb.png", -290, 200, 1},
-      {"1a0d9d36539.png", 800, -1000, 1},
-      {"1a0d9d4dc4d.png", 800, 200, 1},
-      {"1a0d9d420c3.png", 1890, 200, 1},
-    },
-  }
-  catalog["265867957-54335-42"] = scene
-  published["@7984944"] = scene
-  catalog["1139607387-54275-42"] = scene
-  published["@7985710"] = scene
-end
-
--- 4T-3-vivantes/ice-booster
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da398e8e.png", -1380, -1000, 1},
-      {"1a0da3930d0.png", -1380, 200, 1},
-      {"1a0da39c068.png", -390, 200, 1},
-      {"1a0da378adb.png", 600, -1000, 1},
-      {"1a0da394841.png", 600, 200, 1},
-      {"1a0da395fa6.png", 1590, 200, 1},
-    },
-  }
-  catalog["943467518-34411-35"] = scene
-  published["@7984945"] = scene
-  catalog["1702147513-34351-35"] = scene
-  published["@7985711"] = scene
-end
-
--- 4T-2-vivantes/ice-booster
-do
-  local scene = {
-    hideBorders=true,
-    width=800, height=400,
-    pieces={
-      {"1a0cfb0c348.png", -1380, -1000, 1},
-      {"1a0cfb0369d.png", -1380, 200, 1},
-      {"1a0cfc18f32.png", -490, 200, 1},
-      {"1a0cfbee750.png", 400, -1000, 1},
-      {"1a0da609260.png", 400, 200, 1},
-      {"1a0cfbf8b50.png", 1290, 200, 1},
-    },
-  }
-  catalog["48666429-20590-30"] = scene
-  published["@7984942"] = scene
-  catalog["860128120-20530-30"] = scene
-  published["@7985708"] = scene
-end
-
--- 4T-3-vivantes/light-dark
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da30bcde.png", -1380, -1000, 1},
-      {"1a0da31321d.png", -1380, 200, 1},
-      {"1a0da326561.png", 600, -1000, 1},
-      {"1a0da36e6c6.png", 600, 200, 1},
-    },
-  }
-  catalog["1363039590-65305-46"] = scene
-  published["@7984949"] = scene
-  catalog["1419898323-65245-46"] = scene
-  published["@7985734"] = scene
-end
-
--- 4T-2-vivantes/light-dark
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfaf3770.png", -1380, -1000, 1},
-      {"1a0cfb04f66.png", -1380, 200, 1},
-      {"1a0cfb0dabb.png", 400, -1000, 1},
-      {"1a0cfbefea4.png", 400, 200, 1},
-    },
-  }
-  catalog["628568408-39818-37"] = scene
-  published["@7984946"] = scene
-  catalog["1833869786-39758-37"] = scene
-  published["@7985731"] = scene
-end
-
--- 4T-4-vivantes/volley-2-0
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da6393b1.png", -1380, -1000, 1},
-      {"1a0d9c88909.png", -1380, 200, 1},
-      {"1a0d9ca7563.png", 800, -1000, 1},
-      {"1a0da63ab1e.png", 800, 200, 1},
-    },
-  }
-  catalog["1531039119-33629-36"] = scene
-  published["@7984955"] = scene
-  catalog["118937509-33569-36"] = scene
-  published["@7985754"] = scene
-end
-
--- 4T-3-vivantes/volley-2-0
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da18ead4.png", -1380, -1000, 1},
-      {"1a0da17ba0c.png", -1380, 200, 1},
-      {"1a0da188d06.png", 600, -1000, 1},
-      {"1a0da182f3e.png", 600, 200, 1},
-    },
-  }
-  catalog["1610133592-12440-28"] = scene
-  published["@7984956"] = scene
-end
-
--- 4T-2-vivantes/volley-2-0
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfaa1269.png", -1380, -1000, 1},
-      {"1a0cfaafedc.png", -1380, 200, 1},
-      {"1a0cfa77e05.png", 400, -1000, 1},
-      {"1a0cfa956ed.png", 400, 200, 1},
-    },
-  }
-  catalog["1894748033-61372-22"] = scene
-  published["@7984953"] = scene
-end
-
--- 4T-4-vivantes/pink-date
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da6437cf.png", -1380, -1000, 1},
-      {"1a0da6408e6.png", -1380, 200, 1},
-      {"1a0da63f173.png", 800, -1000, 1},
-      {"1a0da63da07.png", 800, 200, 1},
-      {"1a0d9d2c109.png", 334, 112, 1, layer="!1000"},
-      {"1a0d9d2c109.png", 734, 112, 1, layer="!1000"},
-      {"1a0d9d2c109.png", 1134, 112, 1, layer="!1000"},
-    },
-  }
-  catalog["1826231665-52288-44"] = scene
-  published["@7984972"] = scene
-  catalog["1470174632-52228-44"] = scene
-  published["@7985740"] = scene
-end
-
--- 4T-3-vivantes/pink-date
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2f8c29.png", -1380, -1000, 1},
-      {"1a0da30015c.png", -1380, 200, 1},
-      {"1a0da320787.png", 600, -1000, 1},
-      {"1a0da3047b1.png", 600, 200, 1},
-      {"1a0d9d2c109.png", 334, 112, 1, layer="!1000"},
-      {"1a0d9d2c109.png", 734, 112, 1, layer="!1000"},
-    },
-  }
-  catalog["461852483-28897-35"] = scene
-  published["@7984973"] = scene
-  catalog["1723483403-28837-35"] = scene
-  published["@7985741"] = scene
-end
-
--- 4T-2-vivantes/pink-date
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfabc373.png", -1380, -1000, 1},
-      {"1a0cfad035f.png", -1380, 200, 1},
-      {"1a0cfae053c.png", 400, -1000, 1},
-      {"1a0cfabd86c.png", 400, 200, 1},
-      {"1a0da329437.png", 323, 106, 1, layer="!1000"},
-    },
-  }
-  catalog["1589179725-5173-26"] = scene
-  published["@7984970"] = scene
-  catalog["2136584251-5113-26"] = scene
-  published["@7985739"] = scene
-end
-
--- 4T-4-vivantes/kralizmox
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d29237.png", -1380, -1000, 1},
-      {"1a0d9d3076e.png", -1380, 200, 1},
-      {"1a0d9d0d186.png", -290, 200, 1},
-      {"1a0d9d12f55.png", 800, -1000, 1},
-      {"1a0d9d1a47a.png", 800, 200, 1},
-      {"1a0d9d14943.png", 1890, 200, 1},
-    },
-  }
-  catalog["1935028562-15846-29"] = scene
-  published["@7985261"] = scene
-  catalog["1502437371-15736-29"] = scene
-  published["@7985722"] = scene
-end
-
--- 4T-3-vivantes/kralizmox
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da380017.png", -1380, -1000, 1},
-      {"1a0da385de1.png", -1380, 200, 1},
-      {"1a0da37a245.png", 600, -1000, 1},
-      {"1a0da374486.png", 600, 200, 1},
-      {"1a0da38ea7d.png", 1590, 200, 1},
-    },
-  }
-  catalog["1550811378-4572-25"] = scene
-  published["@7985262"] = scene
-  catalog["1706917923-4462-25"] = scene
-  published["@7985723"] = scene
-end
-
--- 4T-2-vivantes/kralizmox
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfb07cf6.png", -1380, -1000, 1},
-      {"1a0cfaed9ae.png", -1380, 200, 1},
-      {"1a0cfbf2d8e.png", 400, -1000, 1},
-      {"1a0cfaf4ee7.png", 400, 200, 1},
-    },
-  }
-  catalog["961490928-61509-22"] = scene
-  published["@7985259"] = scene
-  catalog["1292876676-61399-22"] = scene
-  published["@7985720"] = scene
-end
-
--- 4T-4-vivantes/the-rainbow
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c9b9d4.png", -1380, -1000, 1},
-      {"1a0d9c9449c.png", -1380, 200, 1},
-      {"1a0d9cad324.png", 800, -1000, 1},
-      {"1a0d9c8cf60.png", 800, 200, 1},
-    },
-  }
-  catalog["45162040-19306-77"] = scene
-  published["@7984977"] = scene
-end
-
--- 4T-3-vivantes/the-rainbow
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da19a657.png", -1380, -1000, 1},
-      {"1a0d9984811.png", -1380, 200, 1},
-      {"1a0da1a340e.png", 600, -1000, 1},
-      {"1a0d998d4bc.png", 600, 200, 1},
-    },
-  }
-  catalog["77715627-38410-60"] = scene
-  published["@7984978"] = scene
-end
-
--- 4T-2-vivantes/the-rainbow
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa72038.png", -1380, -1000, 1},
-      {"1a0cfa8ca2e.png", -1380, 200, 1},
-      {"1a0cfab452a.png", 400, -1000, 1},
-      {"1a0cfa99d33.png", 400, 200, 1},
-    },
-  }
-  catalog["674080404-61395-45"] = scene
-  published["@7984974"] = scene
-end
-
--- 4T-4-vivantes/platforms
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da642059.png", -1380, -1000, 1},
-      {"1a0da63c294.png", 800, -1000, 1},
-    },
-  }
-  catalog["1831244232-61344-74"] = scene
-  published["@7984981"] = scene
-  published["@7985274"] = scene
-  published["@7985278"] = scene
-end
-
--- 4T-3-vivantes/platforms
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2fbb0b.png", -1380, -1000, 1},
-      {"1a0da2f45d7.png", 600, -1000, 1},
-    },
-  }
-  catalog["1912369198-19949-58"] = scene
-  published["@7984982"] = scene
-  published["@7985275"] = scene
-end
-
--- 4T-2-vivantes/platforms
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfae7be5.png", -1380, -1000, 1},
-      {"1a0cfad7888.png", 400, -1000, 1},
-    },
-  }
-  catalog["1960478565-49471-44"] = scene
-  published["@7984979"] = scene
-  published["@7985272"] = scene
-end
-
--- 4T-4-vivantes/some-chords
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9ce6e5e.png", -1380, -1000, 1},
-      {"1a0d9cb332d.png", -290, -1000, 1},
-      {"1a0d9cffe88.png", -1380, 200, 1},
-      {"1a0d9cf8b06.png", 800, -1000, 1},
-      {"1a0d9cee395.png", 800, 200, 1},
-    },
-  }
-  catalog["1910961868-17324-29"] = scene
-  published["@7984985"] = scene
-end
-
--- 4T-3-vivantes/some-chords
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1e112c.png", -1380, -1000, 1},
-      {"1a0da619441.png", -1380, 200, 1},
-      {"1a0da1db34d.png", 600, -1000, 1},
-      {"1a0da1a61e8.png", 600, 200, 1},
-    },
-  }
-  catalog["1375202986-5802-25"] = scene
-  published["@7984986"] = scene
-end
-
--- 4T-2-vivantes/some-chords
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da606394.png", -1380, -1000, 1},
-      {"1a0da5fee4f.png", -1380, 200, 1},
-      {"1a0da6005bd.png", 400, -1000, 1},
-      {"1a0da6034a9.png", 400, 200, 1},
-    },
-  }
-  catalog["1997224107-59875-21"] = scene
-  published["@7984983"] = scene
-end
-
--- 4T-3-vivantes/quad-cannons
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2f175c.png", -1380, -1000, 1},
-      {"1a0da2fa392.png", -1380, 200, 1},
-      {"1a0da2f2e59.png", -390, 200, 1},
-      {"1a0da2116af.png", 600, -1000, 1},
-      {"1a0da2f5d3b.png", 600, 200, 1},
-      {"1a0da3018c9.png", 1590, 200, 1},
-    },
-  }
-  catalog["1289164141-42145-42"] = scene
-  published["@7985008"] = scene
-end
-
--- 4T-2-vivantes/quad-cannons
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfadedc0.png", -1380, -1000, 1},
-      {"1a0cfaba608.png", -1380, 200, 1},
-      {"1a0cfac362d.png", 400, -1000, 1},
-      {"1a0cfad6125.png", 400, 200, 1},
-    },
-  }
-  catalog["1418215341-33635-39"] = scene
-  published["@7985005"] = scene
-end
-
--- 4T-4-vivantes/default-map
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da056a3f.png", -1380, -1000, 1},
-      {"1a0da053b4b.png", -1380, 200, 1},
-      {"1a0da0523d2.png", 800, -1000, 1},
-      {"1a0da050c6d.png", 800, 200, 1},
-    },
-  }
-  catalog["919598699-28963-34"] = scene
-  published["@7985199"] = scene
-  catalog["1580846165-28903-34"] = scene
-  published["@7985695"] = scene
-end
-
--- 4T-3-vivantes/default-map
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3f06eb.png", -1380, -1000, 1},
-      {"1a0da463ae6.png", -1380, 200, 1},
-      {"1a0da40208f.png", 600, -1000, 1},
-      {"1a0da3f9394.png", 600, 200, 1},
-    },
-  }
-  catalog["833579328-15288-29"] = scene
-  published["@7985200"] = scene
-  catalog["1189620073-15228-29"] = scene
-  published["@7985696"] = scene
-end
-
--- 4T-2-vivantes/default-map
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe2cb72.png", -1380, -1000, 1},
-      {"1a0cfe2563d.png", -1380, 200, 1},
-      {"1a0cfc24d79.png", 400, -1000, 1},
-      {"1a0cfe1c995.png", 400, 200, 1},
-    },
-  }
-  catalog["910414154-55942-20"] = scene
-  published["@7984815"] = scene
-end
-
--- 4T-4-vivantes/impostor
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d43839.png", -1380, -1000, 1},
-      {"1a0d9d2ab07.png", -1380, 200, 1},
-      {"1a0d9d495f9.png", 800, -1000, 1},
-      {"1a0d9d3da72.png", 800, 200, 1},
-    },
-  }
-  catalog["1072698299-41822-40"] = scene
-  published["@7985025"] = scene
-  catalog["1225132644-41762-40"] = scene
-  published["@7985718"] = scene
-end
-
--- 4T-3-vivantes/impostor
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3901ee.png", -1380, -1000, 1},
-      {"1a0da375bf5.png", -1380, 200, 1},
-      {"1a0da37d135.png", 600, -1000, 1},
-      {"1a0da382efb.png", 600, 200, 1},
-    },
-  }
-  catalog["1638070039-21137-32"] = scene
-  published["@7985026"] = scene
-  catalog["49834937-21077-32"] = scene
-  published["@7985719"] = scene
-end
-
--- 4T-2-vivantes/impostor
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfbf44ff.png", -1380, -1000, 1},
-      {"1a0cfaef11e.png", -1380, 200, 1},
-      {"1a0cfb109a7.png", 400, -1000, 1},
-      {"1a0cfaf6655.png", 400, 200, 1},
-    },
-  }
-  catalog["1704795425-5839-26"] = scene
-  published["@7985023"] = scene
-  catalog["1934195952-5779-26"] = scene
-  published["@7985716"] = scene
-end
-
--- 4T-4-vivantes/ocean
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d073bb.png", -1380, -1000, 1},
-      {"1a0d9d1005f.png", -1380, 200, 1},
-      {"1a0d9d2d888.png", -290, 200, 1},
-      {"1a0d9d0e8f1.png", 800, -1000, 1},
-      {"1a0d9d08b2f.png", 800, 200, 1},
-      {"1a0d9d17599.png", 1890, 200, 1},
-    },
-  }
-  catalog["1527176577-11680-28"] = scene
-  published["@7985036"] = scene
-  catalog["25727508-11620-28"] = scene
-  published["@7985737"] = scene
-end
-
--- 4T-3-vivantes/ocean
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da305f1b.png", -1380, -1000, 1},
-      {"1a0da317870.png", -1380, 200, 1},
-      {"1a0da30ebc7.png", -390, 200, 1},
-      {"1a0da307687.png", 600, -1000, 1},
-      {"1a0da318fd6.png", 600, 200, 1},
-      {"1a0da6221ec.png", 1590, 200, 1},
-    },
-  }
-  catalog["1077430992-681-24"] = scene
-  published["@7985037"] = scene
-  catalog["1496907046-621-24"] = scene
-  published["@7985738"] = scene
-end
-
--- 4T-2-vivantes/ocean
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfad1acc.png", -1380, -1000, 1},
-      {"1a0cfae1d46.png", -1380, 200, 1},
-      {"1a0cfabefd8.png", 400, -1000, 1},
-      {"1a0cfad9006.png", 400, 200, 1},
-    },
-  }
-  catalog["1096865655-58884-21"] = scene
-  published["@7985034"] = scene
-  catalog["1492849711-58824-21"] = scene
-  published["@7985735"] = scene
-end
-
--- 4T-4-vivantes/dusty-journey
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da046843.png", -1380, -1000, 1},
-      {"1a0da03f31a.png", -1380, 200, 1},
-      {"1a0da039503.png", 800, -1000, 1},
-      {"1a0da04c615.png", 800, 200, 1},
-    },
-  }
-  catalog["1587188712-8732-48"] = scene
-  published["@7985076"] = scene
-end
-
--- 4T-3-vivantes/dusty-journey
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bfdcb5.png", -1380, -1000, 1},
-      {"1a0d9be73e1.png", -1380, 200, 1},
-      {"1a0d9bf5003.png", 600, -1000, 1},
-      {"1a0d9be0043.png", 600, 200, 1},
-    },
-  }
-  catalog["2017524639-41915-38"] = scene
-  published["@7985077"] = scene
-  catalog["233082460-41855-38"] = scene
-  published["@7985701"] = scene
-end
-
--- 4T-2-vivantes/dusty-journey
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da60c14f.png", -1380, -1000, 1},
-      {"1a0cfc08d2d.png", -1380, 200, 1},
-      {"1a0cfc20732.png", 400, -1000, 1},
-      {"1a0cfc0008b.png", 400, 200, 1},
-    },
-  }
-  catalog["1251134541-30818-34"] = scene
-  published["@7985078"] = scene
-  catalog["995439254-30758-34"] = scene
-  published["@7985702"] = scene
-end
-
--- 4T-4-vivantes/departure
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da0421ed.png", -1380, -1000, 1},
-      {"1a0da04f4fa.png", -1380, 200, 1},
-      {"1a0da033746.png", 800, -1000, 1},
-      {"1a0da0552bb.png", 800, 200, 1},
-    },
-  }
-  catalog["1148044508-23278-56"] = scene
-  published["@7985066"] = scene
-end
-
--- 4T-3-vivantes/departure
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bff425.png", -1380, -1000, 1},
-      {"1a0d9be2d8e.png", -1380, 200, 1},
-      {"1a0d9c080d5.png", 600, -1000, 1},
-      {"1a0d9bedad3.png", 600, 200, 1},
-    },
-  }
-  catalog["41367870-34427-57"] = scene
-  published["@7985068"] = scene
-  catalog["1767026455-34367-57"] = scene
-  published["@7985697"] = scene
-end
-
--- 4T-2-vivantes/departure
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe23ecb.png", -1380, -1000, 1},
-      {"1a0cfe3409d.png", -1380, 200, 1},
-      {"1a0cfe2b400.png", 400, -1000, 1},
-      {"1a0cfc2360d.png", 400, 200, 1},
-    },
-  }
-  catalog["420110573-34559-56"] = scene
-  published["@7985069"] = scene
-  catalog["463209164-34499-56"] = scene
-  published["@7985698"] = scene
-end
-
--- 4T-4-vivantes/simple-neon
-do
-  local scene = {
-    hideBorders=true,
-    width=1600, height=400,
-    pieces={
-      {"1a0cfa4699a.png", -1380, -1000, 1},
-      {"1a0cfa48103.png", -1380, 200, 1},
-      {"1a0cfa49880.png", 800, -1000, 1},
-      {"1a0cfa4afea.png", 800, 200, 1},
-    },
-  }
-  catalog["1173766353-12112-50"] = scene
-  published["@7985079"] = scene
-end
-
--- 4T-3-vivantes/simple-neon
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0cfa40bda.png", -1380, -1000, 1},
-      {"1a0cfa42349.png", -1380, 200, 1},
-      {"1a0cfa43abf.png", 600, -1000, 1},
-      {"1a0cfa4522b.png", 600, 200, 1},
-    },
-  }
-  catalog["140145077-57552-43"] = scene
-  published["@7985080"] = scene
-end
-
--- 4T-2-vivantes/simple-neon
-do
-  local scene = {
-    hideBorders=true,
-    width=800, height=400,
-    pieces={
-      {"1a0cfa3dcff.png", -1380, -1000, 1},
-      {"1a0cfa3f466.png", 400, -1000, 1},
-    },
-  }
-  catalog["600319957-37260-36"] = scene
-  published["@7985081"] = scene
-end
-
--- 4T-4-vivantes/dragon-water
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da04dd86.png", -1380, -1000, 1},
-      {"1a0da03ac7b.png", -1380, 200, 1},
-      {"1a0da047fb7.png", -290, 200, 1},
-      {"1a0da040a7e.png", 800, -1000, 1},
-      {"1a0da0320dc.png", 800, 200, 1},
-    },
-  }
-  catalog["1561675655-39058-38"] = scene
-  published["@7985203"] = scene
-  catalog["844335126-38998-38"] = scene
-  published["@7985699"] = scene
-end
-
--- 4T-3-vivantes/dragon-water
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bec36a.png", -1380, -1000, 1},
-      {"1a0d9be1620.png", -1380, 200, 1},
-      {"1a0d9bf677a.png", 600, -1000, 1},
-      {"1a0d9c06968.png", 600, 200, 1},
-    },
-  }
-  catalog["963275648-11394-28"] = scene
-  published["@7985204"] = scene
-  catalog["1878781212-11334-28"] = scene
-  published["@7985700"] = scene
-end
-
--- 4T-2-vivantes/dragon-water
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe3292b.png", -1380, -1000, 1},
-      {"1a0da60d8b7.png", -1380, 200, 1},
-      {"1a0cfe1b21f.png", 400, -1000, 1},
-      {"1a0cfc21ea3.png", 400, 200, 1},
-    },
-  }
-  catalog["354914538-62695-23"] = scene
-  published["@7985205"] = scene
-end
-
--- 4T-4-vivantes/cherry-blossom
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da069b52.png", -1380, -1000, 1},
-      {"1a0da091b53.png", -290, -1000, 1},
-      {"1a0da062770.png", -1380, 200, 1},
-      {"1a0da08bd9b.png", 800, -1000, 1},
-      {"1a0da05c7fa.png", 800, 200, 1},
-      {"1a0f839747c.png", 367.7314211212516, 249.02216427640155, 0.0651890482398957},
-      {"1a0f839747c.png", 767.7314211212516, 249.02216427640155, 0.0651890482398957},
-      {"1a0f839747c.png", 1167.7314211212515, 249.02216427640155, 0.0651890482398957},
-    },
-  }
-  catalog["1290976541-39740-39"] = scene
-  published["@7985196"] = scene
-  catalog["204127888-39680-39"] = scene
-  published["@7985691"] = scene
-end
-
--- 4T-3-vivantes/cherry-blossom
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da6335f7.png", -1380, -1000, 1},
-      {"1a0da637c42.png", -1380, 200, 1},
-      {"1a0da631e7a.png", 600, -1000, 1},
-      {"1a0da6364cf.png", 600, 200, 1},
-    },
-  }
-  catalog["313291704-5628-26"] = scene
-end
-
--- 4T-2-vivantes/cherry-blossom
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfe19b6a.png", -1380, -1000, 1},
-      {"1a0cfe311cc.png", -1380, 200, 1},
-      {"1a0cfe39e5d.png", 400, -1000, 1},
-      {"1a0cfe29c95.png", 400, 200, 1},
-      {"1a0f839747c.png", 367.7314211212516, 250.02216427640155, 0.0651890482398957},
-    },
-  }
-  catalog["1818935705-57608-21"] = scene
-  published["@7985198"] = scene
-end
-
--- 4T-4-vivantes/yin-yang
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c85a33.png", -1380, -1000, 1},
-      {"1a0d9c1f889.png", -1380, 200, 1},
-      {"1a0d9c10d84.png", 800, -1000, 1},
-      {"1a0d9c7e649.png", 800, 200, 1},
-    },
-  }
-  catalog["1988855872-39799-60"] = scene
-  published["@7985094"] = scene
-  catalog["1946423146-39739-60"] = scene
-  published["@7985755"] = scene
-end
-
--- 4T-3-vivantes/yin-yang
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0cfe4715f.png", -1380, -1000, 1},
-      {"1a0d996d0fe.png", -1380, 200, 1},
-      {"1a0cfe4e755.png", 600, -1000, 1},
-      {"1a0cfe3fc36.png", 600, 200, 1},
-    },
-  }
-  catalog["240200155-30989-57"] = scene
-  published["@7985095"] = scene
-  catalog["1897691905-30929-57"] = scene
-  published["@7985756"] = scene
-end
-
--- 4T-2-vivantes/yin-yang
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa68f80.png", -1380, -1000, 1},
-      {"1a0cfaad071.png", -1380, 200, 1},
-      {"1a0cfa674df.png", 400, -1000, 1},
-      {"1a0cfa927f8.png", 400, 200, 1},
-    },
-  }
-  catalog["1680660502-41790-38"] = scene
-  published["@7985096"] = scene
-end
-
--- 4T-4-vivantes/ice-wheel
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d394c2.png", -1380, -1000, 1},
-      {"1a0d9d3f1dc.png", -1380, 200, 1},
-      {"1a0d9d31ee3.png", 800, -1000, 1},
-      {"1a0d9d4ad65.png", 800, 200, 1},
-    },
-  }
-  catalog["1288090053-6033-52"] = scene
-  published["@7985097"] = scene
-  catalog["974401590-5973-52"] = scene
-  published["@7985714"] = scene
-end
-
--- 4T-3-vivantes/ice-wheel
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9af487d.png", -1380, -1000, 1},
-      {"1a0d9afbdb6.png", -1380, 200, 1},
-      {"1a0d9bb54dc.png", 600, -1000, 1},
-      {"1a0d9baf741.png", 600, 200, 1},
-    },
-  }
-  catalog["1319047903-40208-40"] = scene
-  published["@7985098"] = scene
-  catalog["1404601758-40148-40"] = scene
-  published["@7985715"] = scene
-end
-
--- 4T-2-vivantes/ice-wheel
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfb12111.png", -1380, -1000, 1},
-      {"1a0cfaf0886.png", -1380, 200, 1},
-      {"1a0cfb09648.png", 400, -1000, 1},
-      {"1a0cfb00b97.png", 400, 200, 1},
-    },
-  }
-  catalog["1610576830-17161-31"] = scene
-  published["@7985099"] = scene
-end
-
--- 4T-4-vivantes/sabiro-fishes
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0cfaaa331.png", -1380, -1000, 1},
-      {"1a0cfa9e384.png", -1380, 200, 1},
-      {"1a0cfaab889.png", -290, 200, 1},
-      {"1a0cfa65d70.png", 800, -1000, 1},
-      {"1a0cfa74f1c.png", 800, 200, 1},
-      {"1a0cfa91084.png", 1890, 200, 1},
-    },
-  }
-  catalog["1830686295-54297-43"] = scene
-  published["@7985216"] = scene
-  catalog["1945474209-54237-43"] = scene
-  published["@7985742"] = scene
-end
-
--- 4T-3-vivantes/sabiro-fishes
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da5ec380.png", -1380, -1000, 1},
-      {"1a0cfa8f916.png", -1380, 200, 1},
-      {"1a0cfa9cc12.png", -390, 200, 1},
-      {"1a0da5edaf5.png", 600, -1000, 1},
-      {"1a0cfa737ac.png", 600, 200, 1},
-      {"1a0cfaa879f.png", 1590, 200, 1},
-    },
-  }
-  catalog["906250125-29265-34"] = scene
-  published["@7985217"] = scene
-  catalog["474086449-29205-34"] = scene
-  published["@7985743"] = scene
-end
-
--- 4T-2-vivantes/sabiro-fishes
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfa582f0.png", -1380, -1000, 1},
-      {"1a0cfa59aad.png", -1380, 200, 1},
-      {"1a0cfa5b1d1.png", 400, -1000, 1},
-      {"1a0cfa5c93e.png", 400, 200, 1},
-    },
-  }
-  catalog["136691248-7037-26"] = scene
-  published["@7985218"] = scene
-end
-
--- 4T-4-vivantes/lava-bumpers
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0cfe3e4bc.png", -1380, -1000, 1},
-      {"1a0cfe4cfe9.png", -1380, 200, 1},
-      {"1a0d997462e.png", 800, -1000, 1},
-      {"1a0d996b98b.png", 800, 200, 1},
-    },
-  }
-  catalog["1339350618-13674-56"] = scene
-  published["@7985214"] = scene
-  catalog["345664733-13614-56"] = scene
-  published["@7985729"] = scene
-end
-
--- 4T-3-vivantes/lava-bumpers
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9afec95.png", -1380, -1000, 1},
-      {"1a0d9af8f46.png", -1380, 200, 1},
-      {"1a0d9af022e.png", 600, -1000, 1},
-      {"1a0d9bb25f4.png", 600, 200, 1},
-    },
-  }
-  catalog["871847179-59673-48"] = scene
-  published["@7985215"] = scene
-  catalog["589810116-59613-48"] = scene
-  published["@7985730"] = scene
-end
-
--- 4T-2-vivantes/lava-bumpers
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0cfbf1615.png", -1380, -1000, 1},
-      {"1a0cfb0f231.png", -1380, 200, 1},
-      {"1a0cfaec22f.png", 400, -1000, 1},
-      {"1a0cfb065e0.png", 400, 200, 1},
-    },
-  }
-  catalog["1189579043-23182-34"] = scene
-  published["@7985212"] = scene
-end
-
--- Normal-Large/water-barrier
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da194894.png", -1380, -1000, 1},
-      {"1a0da17a29a.png", -1380, 200, 1},
-      {"1a0da19312d.png", 600, -1000, 1},
-      {"1a0da1817cf.png", 600, 200, 1},
-    },
-  }
-  catalog["2122258609-4952-26"] = scene
-  published["@7985230"] = scene
-end
-
--- Normal-Large/sky-circles
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da207295.png", -1380, -1000, 1},
-      {"1a0da1f41cd.png", -1380, 200, 1},
-      {"1a0da20d05b.png", 600, -1000, 1},
-      {"1a0da1f70b6.png", 600, 200, 1},
-    },
-  }
-  catalog["1477308136-1901-24"] = scene
-  published["@7984825"] = scene
-end
-
--- Normal-Small/edge-trampolines
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da563b6c.png", -1380, -1000, 1},
-      {"1a0da57cabe.png", -1380, 200, 1},
-      {"1a0da56b0a5.png", 400, -1000, 1},
-      {"1a0da5a0e29.png", 400, 200, 1},
-    },
-  }
-  catalog["1091090761-8467-28"] = scene
-  published["@7984833"] = scene
-end
-
--- Normal-Large/edge-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3ed808.png", -1380, -1000, 1},
-      {"1a0da3dbeb7.png", -1380, 200, 1},
-      {"1a0da3d497b.png", 600, -1000, 1},
-      {"1a0da3e4b5e.png", 600, 200, 1},
-    },
-  }
-  catalog["1031981444-9635-28"] = scene
-  published["@7984834"] = scene
-end
-
--- Normal-Small/hidden-blocks
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da4f8db5.png", -1380, -1000, 1},
-      {"1a0da54c454.png", -1380, 200, 1},
-      {"1a0da544f16.png", 400, -1000, 1},
-      {"1a0da55f519.png", 400, 200, 1},
-    },
-  }
-  catalog["391272074-13488-28"] = scene
-  published["@7984831"] = scene
-end
-
--- Normal-Large/hidden-blocks
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3a03c8.png", -1380, -1000, 1},
-      {"1a0da3e7a42.png", -1380, 200, 1},
-      {"1a0da3e0509.png", 600, -1000, 1},
-      {"1a0da3cebb2.png", 600, 200, 1},
-    },
-  }
-  catalog["1735625165-27850-33"] = scene
-  published["@7984832"] = scene
-end
-
--- Normal-Large/water-cannon
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da18d36b.png", -1380, -1000, 1},
-      {"1a0da1875a5.png", 600, -1000, 1},
-    },
-  }
-  catalog["359639136-45139-42"] = scene
-  published["@7984842"] = scene
-end
-
--- Normal-Large/default
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3f06eb.png", -1380, -1000, 1},
-      {"1a0da463ae6.png", -1380, 200, 1},
-      {"1a0da40208f.png", 600, -1000, 1},
-      {"1a0da3f9394.png", 600, 200, 1},
-    },
-  }
-  catalog["1417298003-58668-21"] = scene
-  published["@7984816"] = scene
-end
-
--- Normal-Large/ice-barrier
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9bd12cc.png", -1380, -1000, 1},
-      {"1a0da39771b.png", -1380, 200, 1},
-      {"1a0da39d4e1.png", 600, -1000, 1},
-      {"1a0da39a600.png", 600, 200, 1},
-    },
-  }
-  catalog["1768448475-477-24"] = scene
-  published["@7985235"] = scene
-end
-
--- Normal-Small/choco-floor
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da59df42.png", -1380, -1000, 1},
-      {"1a0da578465.png", -1380, 200, 1},
-      {"1a0da5681c1.png", 400, -1000, 1},
-      {"1a0da5a6bec.png", 400, 200, 1},
-    },
-  }
-  catalog["245039273-56023-20"] = scene
-  published["@7984851"] = scene
-end
-
--- Normal-Large/choco-floor
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da489cbd.png", -1380, -1000, 1},
-      {"1a0da47b201.png", -1380, 200, 1},
-      {"1a0da475437.png", 600, -1000, 1},
-      {"1a0da482737.png", 600, 200, 1},
-    },
-  }
-  catalog["1657347141-1170-24"] = scene
-  published["@7984852"] = scene
-end
-
--- Normal-Large/no-jump
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da324dfb.png", -1380, -1000, 1},
-      {"1a0da620a84.png", -1380, 200, 1},
-      {"1a0da31bec5.png", 600, -1000, 1},
-      {"1a0da62396e.png", 600, 200, 1},
-    },
-  }
-  catalog["1301781552-53646-19"] = scene
-  published["@7984854"] = scene
-end
-
--- Normal-Large/collision
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3f64af.png", -1380, -1000, 1},
-      {"1a0da4698b2.png", -1380, 200, 1},
-      {"1a0da459713.png", 600, -1000, 1},
-      {"1a0da3ff1b0.png", 600, 200, 1},
-    },
-  }
-  catalog["1102018813-63164-23"] = scene
-  published["@7984858"] = scene
-end
-
--- Normal-Large/top-player
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da19bdd3.png", -1380, -1000, 1},
-      {"1a0da190243.png", -1380, 200, 1},
-      {"1a0da198eeb.png", 600, -1000, 1},
-      {"1a0da1977a4.png", 600, 200, 1},
-    },
-  }
-  catalog["1713614305-629-24"] = scene
-  published["@7984862"] = scene
-end
-
--- Normal-Small/inclined
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f839a371.png", -1375.8281250000002, -913.549584460219, 2.3177083333333335, scaleY=1.8067227343698549},
-    },
-  }
-  catalog["591573356-9885-27"] = scene
-  published["@7984865"] = scene
-end
-
--- Normal-Large/inclined
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f8398bfa.png", -1374.5859375, -1001.9739468778951, 2.578125, scaleY=1.9587569497125945},
-    },
-  }
-  catalog["407195134-12743-28"] = scene
-  published["@7984866"] = scene
-end
-
--- Normal-Large/sky-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da614de9.png", -1380, -1000, 1},
-      {"1a0da61abad.png", -1380, 200, 1},
-      {"1a0da61f30b.png", 600, -1000, 1},
-      {"1a0da61dc19.png", 600, 200, 1},
-    },
-  }
-  catalog["27868905-14468-30"] = scene
-  published["@7984869"] = scene
-end
-
--- Normal-Large/spin-trampolines
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1df99c.png", -1380, -1000, 1},
-      {"1a0da1d9d60.png", -1380, 200, 1},
-      {"1a0da1e6ed3.png", 600, -1000, 1},
-      {"1a0da1a4a72.png", 600, 200, 1},
-    },
-  }
-  catalog["854156443-1368-24"] = scene
-  published["@7984878"] = scene
-end
-
--- Normal-Large/black-water
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4c86ef.png", -1380, -1000, 1},
-      {"1a0da4911a2.png", -1380, 200, 1},
-      {"1a0da48fa30.png", -390, 200, 1},
-      {"1a0da488612.png", 600, -1000, 1},
-      {"1a0da480fc1.png", 600, 200, 1},
-      {"1a0da4c5ffe.png", 1590, 200, 1},
-    },
-  }
-  catalog["437068317-60893-22"] = scene
-  published["@7984882"] = scene
-end
-
--- Normal-Small/chaos
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da59f6b2.png", -1380, -1000, 1},
-      {"1a0da5a8360.png", -1380, 200, 1},
-      {"1a0da579bd5.png", 400, -1000, 1},
-      {"1a0da570e6e.png", 400, 200, 1},
-    },
-  }
-  catalog["1712287273-4398-52"] = scene
-  published["@7984885"] = scene
-end
-
--- Normal-Large/chaos
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da48b3e6.png", -1380, -1000, 1},
-      {"1a0da46df04.png", -1380, 200, 1},
-      {"1a0da483ea6.png", 600, -1000, 1},
-      {"1a0da47c973.png", 600, 200, 1},
-    },
-  }
-  catalog["1776885729-2174-51"] = scene
-  published["@7984886"] = scene
-end
-
--- Normal-Large/cowebs
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4580b6.png", -1380, -1000, 1},
-      {"1a0da3fda40.png", -1380, 200, 1},
-      {"1a0da45f496.png", 600, -1000, 1},
-      {"1a0da3f4d45.png", 600, 200, 1},
-    },
-  }
-  catalog["401819792-6781-27"] = scene
-  published["@7984888"] = scene
-end
-
--- Normal-Large/the-floor-is-lava
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f8b647ea.png", -1380, -1000, 1},
-      {"1a0f8b65f60.png", -1380, 200, 1},
-      {"1a0f8b676c4.png", 600, -1000, 1},
-      {"1a0f8b68e41.png", 600, 200, 1},
-    },
-  }
-  catalog["122964921-14474-29"] = scene
-  published["@7985246"] = scene
-end
-
--- Normal-Large/choco-waters
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da634d5d.png", -1380, -1000, 1},
-      {"1a0da46b021.png", -1380, 200, 1},
-      {"1a0da630705.png", 600, -1000, 1},
-      {"1a0da460c03.png", 600, 200, 1},
-    },
-  }
-  catalog["86253651-60805-22"] = scene
-  published["@7984897"] = scene
-end
-
--- Normal-Large/bounce-diamonds
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da48e2c4.png", -1380, -1000, 1},
-      {"1a0da486d8f.png", -1380, 200, 1},
-      {"1a0da479a8d.png", 600, -1000, 1},
-      {"1a0da47255e.png", 600, 200, 1},
-    },
-  }
-  catalog["1852460807-2562-25"] = scene
-  published["@7984901"] = scene
-end
-
--- Normal-Large/honeymoon
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da3ded98.png", -1380, -1000, 1},
-      {"1a0da39ec5b.png", -1380, 200, 1},
-      {"1a0da3d60ee.png", 600, -1000, 1},
-      {"1a0da3cd4f3.png", 600, 200, 1},
-    },
-  }
-  catalog["578030013-23555-33"] = scene
-  published["@7984905"] = scene
-end
-
--- Normal-Large/black-pond
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da4cfc27.png", -1380, -1000, 1},
-      {"1a0da4c49e2.png", -1380, 200, 1},
-      {"1a0d9c16bdb.png", 600, -1000, 1},
-      {"1a0da4c9e63.png", 600, 200, 1},
-    },
-  }
-  catalog["1860394395-60853-22"] = scene
-  published["@7984909"] = scene
-end
-
--- Normal-Small/kst-small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da55c634.png", -1380, -1000, 1},
-      {"1a0da4f763d.png", -1380, 200, 1},
-      {"1a0da4feb78.png", 400, -1000, 1},
-      {"1a0da553985.png", 400, 200, 1},
-    },
-  }
-  catalog["1453396622-15600-30"] = scene
-  published["@7984916"] = scene
-  catalog["3798621-15540-30"] = scene
-  published["@7985725"] = scene
-end
-
--- Normal-Large/kst-small
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3715b0.png", -1380, -1000, 1},
-      {"1a0da38d308.png", -1380, 200, 1},
-      {"1a0da316104.png", 600, -1000, 1},
-      {"1a0da372d0e.png", 600, 200, 1},
-    },
-  }
-  catalog["2004433308-15967-30"] = scene
-  published["@7984917"] = scene
-  catalog["28819732-15907-30"] = scene
-  published["@7985726"] = scene
-end
-
--- Normal-Small/date
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da59c80b.png", -1380, -1000, 1},
-      {"1a0da566a4d.png", -490, -1000, 1},
-      {"1a0da575602.png", -1380, 200, 1},
-      {"1a0da5a3d0c.png", 400, -1000, 1},
-      {"1a0da56c819.png", 400, 200, 1},
-    },
-  }
-  catalog["1758659694-5496-26"] = scene
-  published["@7984914"] = scene
-end
-
--- Normal-Large/date
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3f1e5d.png", -1380, -1000, 1},
-      {"1a0da4669c5.png", -390, -1000, 1},
-      {"1a0da45c5ac.png", -1380, 200, 1},
-      {"1a0da45dd1f.png", -390, 200, 1},
-      {"1a0da465259.png", 600, -1000, 1},
-      {"1a0da3fab01.png", 600, 200, 1},
-      {"1a0da403801.png", 1590, 200, 1},
-    },
-  }
-  catalog["682168558-8300-27"] = scene
-  published["@7984915"] = scene
-end
-
--- Normal-Large/snowy-mountains
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1de22a.png", -1380, -1000, 1},
-      {"1a0da1a90be.png", -1380, 200, 1},
-      {"1a0da1aa833.png", 600, -1000, 1},
-      {"1a0da1e9db3.png", 600, 200, 1},
-    },
-  }
-  catalog["1135688223-1185-50"] = scene
-  published["@7985680"] = scene
-end
-
--- Normal-Large/eclipse
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da462373.png", -1380, -1000, 1},
-      {"1a0da3dd628.png", -1380, 200, 1},
-      {"1a0da3e62cd.png", 600, -1000, 1},
-      {"1a0da62ef98.png", 600, 200, 1},
-    },
-  }
-  catalog["1810660744-45087-40"] = scene
-  published["@7985264"] = scene
-end
-
--- Normal-Small/small-bat-2
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da4d88cc.png", -1380, -1000, 1},
-      {"1a0da4d2b0c.png", -1380, 200, 1},
-      {"1a0da4ce4b5.png", 400, -1000, 1},
-      {"1a0da4dcf24.png", 400, 200, 1},
-    },
-  }
-  catalog["1737663745-52271-65"] = scene
-  published["@7984926"] = scene
-end
-
--- Normal-Large/small-bat-2
-do
-  local scene = {
-    width=1200, height=400,
-    -- The XML walls extend 95px beyond each side of the viewport.
-    borderSearchMargin=95,
-    pieces={
-      {"1a0da1e3fee.png", -1380, -1000, 1},
-      {"1a0da1eb522.png", -1380, 200, 1},
-      {"1a0da1f5946.png", 600, -1000, 1},
-      {"1a0da1fb70b.png", 600, 200, 1},
-    },
-  }
-  catalog["1868677844-55024-65"] = scene
-  published["@7984927"] = scene
-end
-
--- Normal-Large/ice-collision
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da38a430.png", -1380, -1000, 1},
-      {"1a0da6250d0.png", -1380, 200, 1},
-      {"1a0da62d826.png", -390, 200, 1},
-      {"1a0da37736f.png", 600, -1000, 1},
-      {"1a0da62c0b4.png", 600, 200, 1},
-      {"1a0da37e8a3.png", 1590, 200, 1},
-    },
-  }
-  catalog["1441136934-54034-19"] = scene
-  published["@7984933"] = scene
-  catalog["794103386-53974-19"] = scene
-  published["@7985713"] = scene
-end
-
--- Normal-Small/uranus-is-cold
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f83a30fc.png", -1136, -861, 2, scaleY=2},
-    },
-  }
-  catalog["360829589-43147-39"] = scene
-  published["@7984937"] = scene
-  catalog["1380693403-43046-39"] = scene
-  published["@7985753"] = scene
-end
-
--- Normal-Large/uranus-is-cold
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f83a30fc.png", -936, -861, 2, scaleY=2},
-    },
-  }
-  catalog["2047857447-48301-40"] = scene
-  published["@7984938"] = scene
-end
-
--- Normal-Small/lacostes
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da54956f.png", -1380, -1000, 1},
-      {"1a0da55221f.png", -1380, 200, 1},
-      {"1a0da4f6109.png", 400, -1000, 1},
-      {"1a0da55aec3.png", 400, 200, 1},
-    },
-  }
-  catalog["1650000931-34229-58"] = scene
-  published["@7984939"] = scene
-  catalog["1296964820-34169-58"] = scene
-  published["@7985727"] = scene
-end
-
--- Normal-Large/lacostes
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da36fe3f.png", -1380, -1000, 1},
-      {"1a0da30d451.png", -1380, 200, 1},
-      {"1a0da31eda4.png", -390, 200, 1},
-      {"1a0da31d63a.png", 600, -1000, 1},
-      {"1a0da314982.png", 600, 200, 1},
-      {"1a0da327cd5.png", 1590, 200, 1},
-    },
-  }
-  catalog["960938660-38938-60"] = scene
-  published["@7984940"] = scene
-  catalog["570761915-38878-60"] = scene
-  published["@7985728"] = scene
-end
-
--- Normal-Large/ice-booster
-do
-  local scene = {
-    hideBorders=true,
-    width=1200, height=400,
-    pieces={
-      {"1a0da398e8e.png", -1380, -1000, 1},
-      {"1a0da3930d0.png", -1380, 200, 1},
-      {"1a0da39c068.png", -390, 200, 1},
-      {"1a0da378adb.png", 600, -1000, 1},
-      {"1a0da394841.png", 600, 200, 1},
-      {"1a0da395fa6.png", 1590, 200, 1},
-    },
-  }
-  catalog["297192898-38457-36"] = scene
-  published["@7984943"] = scene
-  catalog["211868085-38397-36"] = scene
-  published["@7985709"] = scene
-end
-
--- Normal-Large/light-dark
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da30bcde.png", -1380, -1000, 1},
-      {"1a0da31321d.png", -1380, 200, 1},
-      {"1a0da326561.png", 600, -1000, 1},
-      {"1a0da36e6c6.png", 600, 200, 1},
-    },
-  }
-  catalog["1376289201-41597-38"] = scene
-  published["@7984947"] = scene
-  catalog["1549457542-41537-38"] = scene
-  published["@7985732"] = scene
-end
-
--- Normal-Small/cyberpink-2
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da576cf6.png", -1380, -1000, 1},
-      {"1a0da56df89.png", -1380, 200, 1},
-      {"1a0da56f701.png", 400, -1000, 1},
-      {"1a0da5a547d.png", 400, 200, 1},
-    },
-  }
-  catalog["243919337-61700-91"] = scene
-  published["@7984950"] = scene
-end
-
--- Normal-Large/cyberpink-2
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da46813a.png", -1380, -1000, 1},
-      {"1a0da3f35cd.png", -1380, 200, 1},
-      {"1a0da404f77.png", 600, -1000, 1},
-      {"1a0da3fc53b.png", 600, 200, 1},
-    },
-  }
-  catalog["629426588-48481-63"] = scene
-  published["@7984951"] = scene
-end
-
--- Normal-Large/volley-2-0
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da18ead4.png", -1380, -1000, 1},
-      {"1a0da17ba0c.png", -1380, 200, 1},
-      {"1a0da188d06.png", 600, -1000, 1},
-      {"1a0da182f3e.png", 600, 200, 1},
-    },
-  }
-  catalog["1186798916-64101-23"] = scene
-  published["@7984954"] = scene
-end
-
--- Normal-Small/soccer
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da4e1576.png", -1380, -1000, 1},
-      {"1a0da4ccd46.png", -1380, 200, 1},
-      {"1a0da4e2ce7.png", -490, 200, 1},
-      {"1a0da4db7b0.png", 400, -1000, 1},
-      {"1a0da4d715f.png", 400, 200, 1},
-      {"1a0da4d1395.png", 1290, 200, 1},
-    },
-  }
-  catalog["1264399342-41470-61"] = scene
-  published["@7984957"] = scene
-end
-
--- Normal-Large/soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1efb7b.png", -1380, -1000, 1},
-      {"1a0da1f12ea.png", -1380, 200, 1},
-      {"1a0da1e863b.png", -390, 200, 1},
-      {"1a0da1a794a.png", 600, -1000, 1},
-      {"1a0da1e287c.png", 600, 200, 1},
-      {"1a0da1dcab5.png", 1590, 200, 1},
-    },
-  }
-  catalog["939945828-42800-61"] = scene
-  published["@7984958"] = scene
-end
-
--- Normal-Large/pink-date
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2f8c29.png", -1380, -1000, 1},
-      {"1a0da30015c.png", -1380, 200, 1},
-      {"1a0da320787.png", 600, -1000, 1},
-      {"1a0da3047b1.png", 600, 200, 1},
-      {"1a0da329437.png", 523, 106, 1, layer="!1000"},
-    },
-  }
-  catalog["1244156286-2699-25"] = scene
-  published["@7984971"] = scene
-end
-
--- Normal-Large/kralizmox
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da380017.png", -1380, -1000, 1},
-      {"1a0da385de1.png", -1380, 200, 1},
-      {"1a0da37a245.png", 600, -1000, 1},
-      {"1a0da374486.png", 600, 200, 1},
-      {"1a0da38ea7d.png", 1590, 200, 1},
-    },
-  }
-  catalog["298514686-64647-23"] = scene
-  published["@7985260"] = scene
-  catalog["1514548737-64537-23"] = scene
-  published["@7985721"] = scene
-end
-
--- Normal-Large/the-rainbow
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da19a657.png", -1380, -1000, 1},
-      {"1a0da1a1e6a.png", -1380, 200, 1},
-      {"1a0da1a340e.png", 600, -1000, 1},
-      {"1a0da19eca9.png", 600, 200, 1},
-    },
-  }
-  catalog["789572205-44067-61"] = scene
-  published["@7984976"] = scene
-end
-
--- Normal-Large/platforms
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2fbb0b.png", -1380, -1000, 1},
-      {"1a0da2f45d7.png", 600, -1000, 1},
-    },
-  }
-  catalog["795274638-50126-44"] = scene
-  published["@7984980"] = scene
-  published["@7985273"] = scene
-end
-
--- Normal-Large/some-chords
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1e112c.png", -1380, -1000, 1},
-      {"1a0da619441.png", -1380, 200, 1},
-      {"1a0da1db34d.png", 600, -1000, 1},
-      {"1a0da1a61e8.png", 600, 200, 1},
-    },
-  }
-  catalog["1083064335-60707-21"] = scene
-  published["@7984984"] = scene
-end
-
--- Normal-Small/revamped-soccer
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da4ea221.png", -1380, -1000, 1},
-      {"1a0da4ed107.png", -1380, 200, 1},
-      {"1a0da4e8aaf.png", 400, -1000, 1},
-      {"1a0da4e5bcf.png", 400, 200, 1},
-    },
-  }
-  catalog["1357855601-17542-54"] = scene
-  published["@7984987"] = scene
-end
-
--- Normal-Large/revamped-soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da1ffd63.png", -1380, -1000, 1},
-      {"1a0da2014c9.png", -1380, 200, 1},
-      {"1a0da205b21.png", -390, 200, 1},
-      {"1a0da20a420.png", 600, -1000, 1},
-      {"1a0da20b901.png", 600, 200, 1},
-      {"1a0da20ff3d.png", 1590, 200, 1},
-    },
-  }
-  catalog["890188516-43622-40"] = scene
-  published["@7984988"] = scene
-end
-
--- Normal-Small/brazhell-soccer
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da5b566b.png", -1380, -1000, 1},
-      {"1a0da5c40e2.png", -1380, 200, 1},
-      {"1a0da5ab243.png", 400, -1000, 1},
-      {"1a0da5a9ad2.png", 400, 200, 1},
-    },
-  }
-  catalog["346073253-1976-48"] = scene
-  published["@7984993"] = scene
-end
-
--- Normal-Large/brazhell-soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da470de8.png", -1380, -1000, 1},
-      {"1a0da48cb55.png", -1380, 200, 1},
-      {"1a0da47f85a.png", 600, -1000, 1},
-      {"1a0da47831c.png", 600, 200, 1},
-    },
-  }
-  catalog["2129172144-3812-48"] = scene
-  published["@7984994"] = scene
-end
-
--- Normal-Large/no-jump-tower
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da31032f.png", -1380, -1000, 1},
-      {"1a0da311aa5.png", -1380, 200, 1},
-      {"1a0da323764.png", -390, 200, 1},
-      {"1a0da36b919.png", 600, -1000, 1},
-      {"1a0da308dfb.png", 600, 200, 1},
-      {"1a0da36cf72.png", 1590, 200, 1},
-    },
-  }
-  catalog["221055177-44576-40"] = scene
-  published["@7984996"] = scene
-end
-
--- Normal-Large/quad-cannons
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da2f175c.png", -1380, -1000, 1},
-      {"1a0da2fa392.png", -1380, 200, 1},
-      {"1a0da2f2e59.png", -390, 200, 1},
-      {"1a0da2116af.png", 600, -1000, 1},
-      {"1a0da2f5d3b.png", 600, 200, 1},
-      {"1a0da3018c9.png", 1590, 200, 1},
-    },
-  }
-  catalog["278744286-34291-39"] = scene
-  published["@7985006"] = scene
-end
-
--- Normal-Small/frozen-soccer
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da54f336.png", -1380, -1000, 1},
-      {"1a0da547df9.png", -1380, 200, 1},
-      {"1a0da4fbc94.png", -490, 200, 1},
-      {"1a0da557fdf.png", 400, -1000, 1},
-      {"1a0da560c91.png", 400, 200, 1},
-    },
-  }
-  catalog["1363422216-40765-63"] = scene
-  published["@7985239"] = scene
-end
-
--- Normal-Large/frozen-soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3d8fd3.png", -1380, -1000, 1},
-      {"1a0da3e33eb.png", -1380, 200, 1},
-      {"1a0da3d1a93.png", -390, 200, 1},
-      {"1a0da3e1c84.png", 600, -1000, 1},
-      {"1a0da3a32a5.png", 600, 200, 1},
-      {"1a0da3ea924.png", 1590, 200, 1},
-    },
-  }
-  catalog["1654785041-2624-51"] = scene
-  published["@7985240"] = scene
-end
-
--- Normal-Small/der-lifter
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da59b21f.png", -1380, -1000, 1},
-      {"1a0da5652e4.png", -1380, 200, 1},
-      {"1a0da5a25a0.png", 400, -1000, 1},
-      {"1a0da574071.png", 400, 200, 1},
-    },
-  }
-  catalog["1313682024-52738-42"] = scene
-  published["@7985013"] = scene
-end
-
--- Normal-Large/der-lifter
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da45ae42.png", -1380, -1000, 1},
-      {"1a0da400922.png", -1380, 200, 1},
-      {"1a0da3f7c20.png", 600, -1000, 1},
-      {"1a0da3eef7b.png", 600, 200, 1},
-    },
-  }
-  catalog["1411125234-53046-42"] = scene
-  published["@7985014"] = scene
-end
-
--- Normal-Small/handball
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da54dbc4.png", -1380, -1000, 1},
-      {"1a0da4fa528.png", -1380, 200, 1},
-      {"1a0da54668d.png", 400, -1000, 1},
-      {"1a0da55686c.png", 400, 200, 1},
-    },
-  }
-  catalog["459691539-54015-67"] = scene
-  published["@7985015"] = scene
-end
-
--- Normal-Large/handball
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3d7861.png", -1380, -1000, 1},
-      {"1a0da3e91b4.png", -1380, 200, 1},
-      {"1a0da3a1b71.png", 600, -1000, 1},
-      {"1a0da3d0325.png", 600, 200, 1},
-    },
-  }
-  catalog["104315601-10118-74"] = scene
-  published["@7985016"] = scene
-end
-
--- Normal-Large/portal-soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da30303d.png", -1380, -1000, 1},
-      {"1a0da2fd26f.png", -1380, 200, 1},
-      {"1a0da2fe9e8.png", 600, -1000, 1},
-      {"1a0da2f74b5.png", 600, 200, 1},
-    },
-  }
-  catalog["1979431917-44886-64"] = scene
-  published["@7985018"] = scene
-end
-
--- Normal-Large/cannon-soccer
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da485618.png", -1380, -1000, 1},
-      {"1a0da476bae.png", -1380, 200, 1},
-      {"1a0da47e0e3.png", 600, -1000, 1},
-      {"1a0da46f679.png", 600, 200, 1},
-    },
-  }
-  catalog["421354534-29679-58"] = scene
-  published["@7985020"] = scene
-end
-
--- Normal-Large/eeerie-basement
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3a4a1a.png", -1380, -1000, 1},
-      {"1a0da3ec09c.png", -1380, 200, 1},
-      {"1a0da3d320c.png", 600, -1000, 1},
-      {"1a0da3da743.png", 600, 200, 1},
-    },
-  }
-  catalog["1468357515-56117-90"] = scene
-  published["@7985022"] = scene
-end
-
--- Normal-Large/impostor
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da3901ee.png", -1380, -1000, 1},
-      {"1a0da375bf5.png", -1380, 200, 1},
-      {"1a0da37d135.png", 600, -1000, 1},
-      {"1a0da382efb.png", 600, 200, 1},
-    },
-  }
-  catalog["1133007324-6310-26"] = scene
-  published["@7985024"] = scene
-  catalog["799128197-6250-26"] = scene
-  published["@7985717"] = scene
-end
-
--- Normal-Large/ocean
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da305f1b.png", -1380, -1000, 1},
-      {"1a0da317870.png", -1380, 200, 1},
-      {"1a0da30ebc7.png", -390, 200, 1},
-      {"1a0da307687.png", 600, -1000, 1},
-      {"1a0da318fd6.png", 600, 200, 1},
-      {"1a0da6221ec.png", 1590, 200, 1},
-    },
-  }
-  catalog["1808227127-59299-21"] = scene
-  published["@7985035"] = scene
-  catalog["693524545-59239-21"] = scene
-  published["@7985736"] = scene
-end
-
--- Normal-Small/squad
-do
-  local scene = {
-    width=1600, height=800,
-    pieces={
-      {"1a0cfa4c764.png", -1380, -1000, 1},
-      {"1a0cfa4dece.png", -1380, 400, 1},
-      {"1a0cfa4f644.png", 800, -1000, 1},
-      {"1a0cfa50dba.png", 800, 400, 1},
-    },
-  }
-  catalog["1864146971-27340-59"] = scene
-  published["@7985038"] = scene
-end
-
--- Normal-Large/squad
-do
-  local scene = {
-    width=3200, height=800,
-    pieces={
-      {"1a0cfa52524.png", -1380, -1000, 1},
-      {"1a0cfa53c9e.png", 110, -1000, 1},
-      {"1a0cfa5540e.png", 1600, -1000, 1},
-      {"1a0cfa56b79.png", 3090, -1000, 1},
-    },
-  }
-  catalog["132745405-29924-60"] = scene
-  published["@7985039"] = scene
-end
-
--- Normal-Large/lava-bumpers
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0d9afec95.png", -1380, -1000, 1},
-      {"1a0d9af8f46.png", -1380, 200, 1},
-      {"1a0d9af022e.png", 600, -1000, 1},
-      {"1a0d9bb25f4.png", 600, 200, 1},
-    },
-  }
-  catalog["1258496599-30784-37"] = scene
-  published["@7985213"] = scene
-end
-
--- Mode-3T-3-vivantes/default
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0da17e8f8.png", -1380, -1000, 1},
-      {"1a0da18bbf9.png", -1380, 200, 1},
-      {"1a0da185e26.png", 900, -1000, 1},
-      {"1a0da1919bb.png", 900, 200, 1},
-    },
-  }
-  catalog["889308884-7140-26"] = scene
-  published["@7984818"] = scene
-  catalog["1056357966-7080-26"] = scene
-  published["@7985693"] = scene
-end
-
--- Mode-3T-3-vivantes/ice-barrier
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0da0b9539.png", -1380, -1000, 1},
-      {"1a0da0b1f13.png", -1380, 200, 1},
-      {"1a0da175c42.png", 900, -1000, 1},
-      {"1a0da0b7ce0.png", 900, 200, 1},
-    },
-  }
-  catalog["842369232-9200-27"] = scene
-  published["@7985237"] = scene
-end
-
--- Mode-3T-3-vivantes/sky-circles
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0da0bdaa3.png", -1380, -1000, 1},
-      {"1a0da0a7afe.png", -1380, 200, 1},
-      {"1a0da0a34a2.png", 900, -1000, 1},
-      {"1a0da0af030.png", 900, 200, 1},
-    },
-  }
-  catalog["1808169034-18073-30"] = scene
-  published["@7984827"] = scene
-  catalog["1697002861-18013-30"] = scene
-  published["@7985744"] = scene
-end
-
--- Mode-3T-3-vivantes/ice-collision
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0da0a926c.png", -1380, -1000, 1},
-      {"1a0da0aa9e3.png", -1380, 200, 1},
-      {"1a0da0b07a9.png", -240, 200, 1},
-      {"1a0da0b656f.png", 900, -1000, 1},
-      {"1a0da0bf213.png", 900, 200, 1},
-      {"1a0da0a4c1c.png", 2040, 200, 1},
-    },
-  }
-  catalog["293671015-59322-21"] = scene
-  published["@7984936"] = scene
-end
-
--- Mode-3T-3-vivantes/water-cannon
-do
-  local scene = {
-    hideBorders=true,
-    width=1800, height=400,
-    pieces={
-      {"1a0da0bc336.png", -1380, -1000, 1},
-      {"1a0da0a1d33.png", -1380, 200, 1},
-      {"1a0da0b4dfc.png", 900, -1000, 1},
-    },
-  }
-  catalog["1128677027-50880-44"] = scene
-  published["@7984844"] = scene
-end
-
--- Normal-Extra-Large/default
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f8b7036a.png", -1380, -1000, 1},
-      {"1a0f8b71ae4.png", -1380, 200, 1},
-      {"1a0f8b7324e.png", 900, -1000, 1},
-      {"1a0f8b749ce.png", 900, 200, 1},
-    },
-  }
-  catalog["1137924375-926-24"] = scene
-  catalog["1253208634-866-24"] = scene
-end
-
--- Real/default
-do
-  local scene = {
-    width=2600, height=400,
-    pieces={
-      {"1a0f8b76135.png", -1380, -1000, 1},
-      {"1a0f8b778a5.png", -1380, 200, 1},
-      {"1a0f8b7901c.png", -40, -1000, 1},
-      {"1a0f8b7a78b.png", 1300, -1000, 1},
-      {"1a0f8b7bf02.png", 2640, -1000, 1},
-    },
-  }
-  catalog["2079965383-13046-28"] = scene
-  catalog["1240057862-12986-28"] = scene
-end
-
--- Abyssal-Tide-backgrounds/four_two
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0dc9aa21d.png", -800, -760, 1},
-      {"1a0dc9ab99f.png", 400, -760, 1},
-    },
-  }
-  catalog["159660057-27943-57"] = scene
-  catalog["1913737348-27980-57"] = scene
-  published["@7985424"] = scene
-end
-
--- Abyssal-Tide-backgrounds/three_reduced
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc9a746f.png", -800, -741, 1},
-      {"1a0dc9a8abd.png", 600, -741, 1},
-    },
-  }
-  catalog["1133663579-30597-57"] = scene
-  catalog["1838298683-30634-57"] = scene
-  published["@7985425"] = scene
-end
-
--- Abyssal-Tide-backgrounds/normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc9a157b.png", -800, -777, 1},
-      {"1a0dc9a2cf1.png", -800, 123, 1},
-      {"1a0dc9a4467.png", 900, -777, 1},
-      {"1a0dc9a5bd4.png", 900, 123, 1},
-    },
-  }
-  catalog["873333026-32773-57"] = scene
-  catalog["765418331-32810-57"] = scene
-end
-
--- Abyssal-Tide-backgrounds/four
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0dc994358.png", -800, -771, 1},
-      {"1a0dc9959ec.png", 800, -771, 1},
-      {"1a0dc997160.png", 800, 129, 1},
-    },
-  }
-  catalog["965028882-27918-59"] = scene
-  catalog["1275534270-27955-59"] = scene
-  published["@7985426"] = scene
-end
-
--- Abyssal-Tide-backgrounds/three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc9988d0.png", -800, -809, 1},
-      {"1a0dc99a03a.png", -800, 91, 1},
-      {"1a0dc99b7b2.png", 900, -809, 1},
-      {"1a0dc99cf26.png", 900, 91, 1},
-    },
-  }
-  catalog["1077929057-62970-47"] = scene
-  catalog["665444351-63007-47"] = scene
-  published["@7985427"] = scene
-end
-
--- Abyssal-Tide-backgrounds/four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc99e69c.png", -800, -738, 1},
-      {"1a0dc99fe15.png", 600, -738, 1},
-    },
-  }
-  catalog["1341724065-61047-47"] = scene
-  catalog["1845722808-61084-47"] = scene
-  published["@7985428"] = scene
-end
-
--- Black-Hole-backgrounds/four_two
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0dc89e3bc.png", -800, -833, 1},
-      {"1a0dc89fb26.png", 400, -833, 1},
-    },
-  }
-  catalog["1910353760-63347-44"] = scene
-  catalog["788843255-479-45"] = scene
-  published["@7985419"] = scene
-end
-
--- Black-Hole-backgrounds/three_reduced
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc89b4df.png", -800, -729, 1},
-      {"1a0dc89cc57.png", 600, -729, 1},
-    },
-  }
-  catalog["199550533-21885-30"] = scene
-  catalog["657816765-24583-31"] = scene
-  published["@7985420"] = scene
-end
-
--- Black-Hole-backgrounds/normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc895710.png", -800, -852, 1},
-      {"1a0dc896e7b.png", -800, 48, 1},
-      {"1a0dc8985ed.png", 900, -852, 1},
-      {"1a0dc899d61.png", 900, 48, 1},
-    },
-  }
-  catalog["232960129-22122-30"] = scene
-  catalog["2038814688-24792-31"] = scene
-  catalog["437739133-24829-31"] = scene
-  published["@7984757"] = scene
-end
-
--- Black-Hole-backgrounds/four
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0dc8886c0.png", -800, -811, 1},
-      {"1a0dc889b80.png", -800, 89, 1},
-      {"1a0dc88b301.png", 800, -811, 1},
-    },
-  }
-  catalog["387200682-46857-60"] = scene
-  catalog["1434834853-46656-60"] = scene
-  published["@7985421"] = scene
-end
-
--- Black-Hole-backgrounds/three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc88ca69.png", -800, -781, 1},
-      {"1a0dc88e1d9.png", -800, 119, 1},
-      {"1a0dc88f953.png", 900, -781, 1},
-      {"1a0dc8910c0.png", 900, 119, 1},
-    },
-  }
-  catalog["813728279-1893-45"] = scene
-  catalog["1771095193-4600-46"] = scene
-  published["@7985422"] = scene
-end
-
--- Black-Hole-backgrounds/four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc89283d.png", -800, -840, 1},
-      {"1a0dc893fae.png", 600, -840, 1},
-    },
-  }
-  catalog["1712816736-1392-45"] = scene
-  catalog["906081015-4090-46"] = scene
-  published["@7985423"] = scene
-end
-
--- Neon-Reactor-backgrounds/four_two
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0dc872acb.png", -800, -689, 1},
-      {"1a0dc874321.png", 400, -689, 1},
-    },
-  }
-  catalog["462302972-59733-44"] = scene
-  catalog["134631325-59770-44"] = scene
-  published["@7985414"] = scene
-end
-
--- Neon-Reactor-backgrounds/three_reduced
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc86fc85.png", -800, -675, 1},
-      {"1a0dc871381.png", 600, -675, 1},
-    },
-  }
-  catalog["390912037-62809-44"] = scene
-  catalog["1157952105-62846-44"] = scene
-  published["@7985415"] = scene
-end
-
--- Neon-Reactor-backgrounds/normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc86ca2d.png", -800, -700, 1},
-      {"1a0dc86e194.png", 900, -700, 1},
-    },
-  }
-  catalog["1702101070-65391-44"] = scene
-  catalog["1557538685-65428-44"] = scene
-  published["@7984661"] = scene
-end
-
--- Neon-Reactor-backgrounds/four
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0dc860ea1.png", -800, -708, 1},
-      {"1a0dc862608.png", 800, -708, 1},
-    },
-  }
-  catalog["1346157954-39480-59"] = scene
-  catalog["1075748374-39517-59"] = scene
-  published["@7985416"] = scene
-end
-
--- Neon-Reactor-backgrounds/three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc863d78.png", -800, -789, 1},
-      {"1a0dc8654dd.png", -800, 111, 1},
-      {"1a0dc866c5d.png", 900, -789, 1},
-      {"1a0dc8683d2.png", 900, 111, 1},
-    },
-  }
-  catalog["1795429764-5001-47"] = scene
-  catalog["155760905-5038-47"] = scene
-  published["@7985417"] = scene
-end
-
--- Neon-Reactor-backgrounds/four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc869b42.png", -800, -733, 1},
-      {"1a0dc86b2ae.png", 600, -733, 1},
-    },
-  }
-  catalog["1951992032-4239-47"] = scene
-  catalog["159308069-4276-47"] = scene
-  published["@7985418"] = scene
-end
-
--- Sky-Temple-backgrounds/four_two
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0dc853b32.png", -800, -762, 1},
-      {"1a0dc8552a3.png", -800, 138, 1},
-      {"1a0dc856a23.png", 400, -762, 1},
-    },
-  }
-  catalog["1083277023-3767-47"] = scene
-  catalog["889198566-3708-47"] = scene
-  published["@7985409"] = scene
-end
-
--- Sky-Temple-backgrounds/three_reduced
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc84dd70.png", -800, -767, 1},
-      {"1a0dc84f4e6.png", -800, 133, 1},
-      {"1a0dc850c52.png", 600, -767, 1},
-      {"1a0dc8523c7.png", 600, 133, 1},
-    },
-  }
-  catalog["987540983-6330-47"] = scene
-  catalog["1234808513-6271-47"] = scene
-  published["@7985410"] = scene
-end
-
--- Sky-Temple-backgrounds/normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc847fac.png", -800, -734, 1},
-      {"1a0dc849721.png", -800, 166, 1},
-      {"1a0dc84ae8d.png", 900, -734, 1},
-      {"1a0dc84c607.png", 900, 166, 1},
-    },
-  }
-  catalog["1229807852-10305-47"] = scene
-  catalog["1205044676-10246-47"] = scene
-  published["@7984639"] = scene
-end
-
--- Sky-Temple-backgrounds/four
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0dc83694f.png", -800, -725, 1},
-      {"1a0dc837dd3.png", -800, 175, 1},
-      {"1a0dc83953a.png", 800, -725, 1},
-      {"1a0dc83acac.png", 800, 175, 1},
-    },
-  }
-  catalog["395127669-30380-56"] = scene
-  catalog["1398466806-30321-56"] = scene
-  published["@7985411"] = scene
-end
-
--- Sky-Temple-backgrounds/three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0dc83c41d.png", -800, -743, 1},
-      {"1a0dc83db95.png", -800, 157, 1},
-      {"1a0dc83f2f9.png", 900, -743, 1},
-      {"1a0dc840a6e.png", 900, 157, 1},
-    },
-  }
-  catalog["196709261-64437-45"] = scene
-  catalog["1171718915-64378-45"] = scene
-  published["@7985412"] = scene
-end
-
--- Sky-Temple-backgrounds/four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0dc8421e0.png", -800, -767, 1},
-      {"1a0dc843955.png", -800, 133, 1},
-      {"1a0dc8450c0.png", 600, -767, 1},
-      {"1a0dc846839.png", 600, 133, 1},
-    },
-  }
-  catalog["750588942-63816-45"] = scene
-  catalog["1712080561-63757-45"] = scene
-  published["@7985413"] = scene
-end
-
--- Storm Core / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f82938e5.png", -800, -802, 1},
-      {"1a0f8294f7d.png", 400, -802, 1},
-    },
-  }
-  catalog["2074728831-42326-38"] = scene
-  catalog["365057822-42363-38"] = scene
-  published["@7985429"] = scene
-end
-
--- Storm Core / normal_large
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f82908c2.png", -800, -791, 1},
-      {"1a0f82921eb.png", 600, -791, 1},
-    },
-  }
-  catalog["1273590666-10080-25"] = scene
-  catalog["764817311-10117-25"] = scene
-  published["@7985430"] = scene
-end
-
--- Storm Core / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f8284ecf.png", -800, -800, 1},
-      {"1a0f8286554.png", 800, -800, 1},
-    },
-  }
-  catalog["1145050908-40142-53"] = scene
-  catalog["1444996007-40179-53"] = scene
-  published["@7985431"] = scene
-end
-
--- Storm Core / three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f8287c1f.png", -800, -802, 1},
-      {"1a0f8289399.png", 900, -802, 1},
-    },
-  }
-  catalog["907925187-725-41"] = scene
-  catalog["721521547-762-41"] = scene
-  published["@7985432"] = scene
-end
-
--- Storm Core / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f828aaff.png", -800, -800, 1},
-      {"1a0f828c271.png", 600, -800, 1},
-    },
-  }
-  catalog["1691160087-394-41"] = scene
-  catalog["824567480-431-41"] = scene
-  published["@7985433"] = scene
-end
-
--- Storm Core / normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f8b7d67b.png", -800, -800, 1},
-      {"1a0f8b7ede4.png", 900, -800, 1},
-    },
-  }
-  catalog["1005367829-10203-25"] = scene
-  catalog["1594759802-10240-25"] = scene
-end
-
--- Magma Forge / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f82a997b.png", -800, -754, 1},
-      {"1a0f82aaf68.png", 400, -754, 1},
-    },
-  }
-  catalog["1730966166-46233-40"] = scene
-  catalog["43018101-46270-40"] = scene
-  published["@7985434"] = scene
-end
-
--- Magma Forge / normal_large
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f82a6875.png", -800, -797, 1},
-      {"1a0f82a7fe4.png", 600, -797, 1},
-    },
-  }
-  catalog["458222008-26071-32"] = scene
-  catalog["1222244804-26108-32"] = scene
-  published["@7985435"] = scene
-end
-
--- Magma Forge / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f829668e.png", -800, -756, 1},
-      {"1a0f8297e04.png", 800, -756, 1},
-      {"1a0f829956e.png", 800, 144, 1},
-    },
-  }
-  catalog["1705202265-26455-56"] = scene
-  catalog["1593871025-26492-56"] = scene
-  published["@7985436"] = scene
-end
-
--- Magma Forge / three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f829acdf.png", -800, -765, 1},
-      {"1a0f829c456.png", 900, -765, 1},
-    },
-  }
-  catalog["984482707-61743-44"] = scene
-  catalog["911373147-61780-44"] = scene
-  published["@7985437"] = scene
-end
-
--- Magma Forge / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f829dbbf.png", -800, -760, 1},
-      {"1a0f829f337.png", 600, -760, 1},
-    },
-  }
-  catalog["507428460-58064-44"] = scene
-  catalog["600161169-58101-44"] = scene
-  published["@7985438"] = scene
-end
-
--- Magma Forge / normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f82a0a99.png", -800, -759, 1},
-      {"1a0f82a220f.png", -800, 141, 1},
-      {"1a0f82a397b.png", 900, -759, 1},
-      {"1a0f82a50fc.png", 900, 141, 1},
-    },
-  }
-  catalog["386679188-27818-32"] = scene
-  catalog["1706816881-27855-32"] = scene
-end
-
--- Crystal Rift / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f833c658.png", -800, -794, 1},
-      {"1a0f833ddc8.png", 400, -794, 1},
-    },
-  }
-  catalog["767753377-48959-40"] = scene
-  catalog["1049806518-48996-40"] = scene
-  published["@7985439"] = scene
-end
-
--- Crystal Rift / normal_large
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f833688c.png", -800, -780, 1},
-      {"1a0f8337ff8.png", -800, 120, 1},
-      {"1a0f8339769.png", 600, -780, 1},
-      {"1a0f833aedb.png", 600, 120, 1},
-    },
-  }
-  catalog["998373879-22995-31"] = scene
-  catalog["263422715-23032-31"] = scene
-  published["@7985440"] = scene
-end
-
--- Crystal Rift / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f82ac6d7.png", -800, -782, 1},
-      {"1a0f82ade4a.png", -800, 118, 1},
-      {"1a0f82af5b5.png", 800, -782, 1},
-      {"1a0f82b0d24.png", 800, 118, 1},
-    },
-  }
-  catalog["66756022-20743-53"] = scene
-  catalog["1817984106-20780-53"] = scene
-  published["@7985441"] = scene
-end
-
--- Crystal Rift / three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f82b249f.png", -800, -793, 1},
-      {"1a0f82b3c08.png", -800, 107, 1},
-      {"1a0f83280c6.png", 900, -793, 1},
-      {"1a0f832964e.png", 900, 107, 1},
-    },
-  }
-  catalog["966837684-54975-42"] = scene
-  catalog["1988200167-55012-42"] = scene
-  published["@7985453"] = scene
-end
-
--- Crystal Rift / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f832acfa.png", -800, -802, 1},
-      {"1a0f832c46d.png", -800, 98, 1},
-      {"1a0f832dbde.png", 600, -802, 1},
-      {"1a0f832f37a.png", 600, 98, 1},
-    },
-  }
-  catalog["76088704-54372-42"] = scene
-  catalog["1737353348-54409-42"] = scene
-  published["@7985442"] = scene
-end
-
--- Crystal Rift / normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f8330ac0.png", -800, -799, 1},
-      {"1a0f8332229.png", -800, 101, 1},
-      {"1a0f83339ad.png", 900, -799, 1},
-      {"1a0f8335121.png", 900, 101, 1},
-    },
-  }
-  catalog["226361810-23439-31"] = scene
-  catalog["508284543-23476-31"] = scene
-end
-
--- Rose Garden / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f835ca43.png", -800, -739, 1},
-      {"1a0f835e1b3.png", -800, 161, 1},
-      {"1a0f835f924.png", 400, -739, 1},
-      {"1a0f8361095.png", 400, 161, 1},
-    },
-  }
-  catalog["1217429391-47988-40"] = scene
-  catalog["887062449-48025-40"] = scene
-  published["@7985443"] = scene
-end
-
--- Rose Garden / normal_large
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f8356c46.png", -800, -705, 1},
-      {"1a0f83586cf.png", -800, 195, 1},
-      {"1a0f8359b81.png", 600, -705, 1},
-      {"1a0f835b2ce.png", 600, 195, 1},
-    },
-  }
-  catalog["171090748-30688-33"] = scene
-  catalog["2049659322-30725-33"] = scene
-  published["@7985444"] = scene
-end
-
--- Rose Garden / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f833f541.png", -800, -737, 1},
-      {"1a0f8340ca5.png", -800, 163, 1},
-      {"1a0f8342416.png", 800, -737, 1},
-      {"1a0f8343b7d.png", 800, 163, 1},
-    },
-  }
-  catalog["422089550-31232-57"] = scene
-  catalog["1610631496-31269-57"] = scene
-  published["@7985445"] = scene
-end
-
--- Rose Garden / three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f83452ff.png", -800, -732, 1},
-      {"1a0f8346a6e.png", -800, 168, 1},
-      {"1a0f83481d9.png", 900, -732, 1},
-      {"1a0f8349942.png", 900, 168, 1},
-    },
-  }
-  catalog["64782262-1156-45"] = scene
-  catalog["1456495753-1193-45"] = scene
-  published["@7985446"] = scene
-end
-
--- Rose Garden / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f834b0ba.png", -800, -713, 1},
-      {"1a0f834c82b.png", -800, 187, 1},
-      {"1a0f834df9f.png", 600, -713, 1},
-      {"1a0f834f70f.png", 600, 187, 1},
-    },
-  }
-  catalog["1954301682-62190-45"] = scene
-  catalog["1494623454-62227-45"] = scene
-  published["@7985447"] = scene
-end
-
--- Rose Garden / normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f8350e86.png", -800, -772, 1},
-      {"1a0f8352600.png", -800, 128, 1},
-      {"1a0f8353d63.png", 900, -772, 1},
-      {"1a0f83554da.png", 900, 128, 1},
-    },
-  }
-  catalog["1010591868-32076-33"] = scene
-  catalog["711822481-32113-33"] = scene
-end
-
--- Orbital Station / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f837f860.png", -800, -671, 1},
-      {"1a0f83812fe.png", 400, -671, 1},
-    },
-  }
-  catalog["1154021664-41050-38"] = scene
-  catalog["209440766-41087-38"] = scene
-  published["@7985448"] = scene
-end
-
--- Orbital Station / normal_large
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f837c99a.png", -800, -673, 1},
-      {"1a0f837e0f2.png", 600, -673, 1},
-    },
-  }
-  catalog["1518405818-27700-33"] = scene
-  catalog["1059072731-27737-33"] = scene
-  published["@7985449"] = scene
-end
-
--- Orbital Station / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f836c7a0.png", -800, -631, 1},
-      {"1a0f836df0d.png", 800, -631, 1},
-    },
-  }
-  catalog["979178964-30070-57"] = scene
-  catalog["1892853333-30107-57"] = scene
-  published["@7985450"] = scene
-end
-
--- Orbital Station / three
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f836f678.png", -800, -651, 1},
-      {"1a0f8370de5.png", -800, 249, 1},
-      {"1a0f837255c.png", 900, -651, 1},
-      {"1a0f8373cca.png", 900, 249, 1},
-    },
-  }
-  catalog["1701076885-62009-45"] = scene
-  catalog["834340717-62046-45"] = scene
-  published["@7985451"] = scene
-end
-
--- Orbital Station / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0f837544c.png", -800, -645, 1},
-      {"1a0f8376bbc.png", 600, -645, 1},
-    },
-  }
-  catalog["1412787987-61468-45"] = scene
-  catalog["2079887264-61505-45"] = scene
-  published["@7985452"] = scene
-end
-
--- Orbital Station / normal_xl
-do
-  local scene = {
-    width=1800, height=400,
-    pieces={
-      {"1a0f837832f.png", -800, -696, 1},
-      {"1a0f8379a93.png", 900, -696, 1},
-      {"1a0f837b203.png", 900, 204, 1},
-    },
-  }
-  catalog["490462914-28147-33"] = scene
-  catalog["1960013262-28184-33"] = scene
-end
-
--- Bounce Diamonds / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f838d063.png", -1380, -1000, 1},
-      {"1a0cfe2275d.png", -1380, 200, 1},
-      {"1a0da60f02a.png", 400, -1000, 1},
-      {"1a0da61079f.png", 400, 200, 1},
-    },
-  }
-  catalog["1327270132-65364-24"] = scene
-  published["@7984900"] = scene
-end
-
--- Water Barrier / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9c20ff9.png", -1380, -1000, 1},
-      {"1a0f8395d13.png", -1380, 200, 1},
-      {"1a0d9c8719f.png", -290, 200, 1},
-      {"1a0d9c18354.png", 800, -1000, 1},
-      {"1a0d9c19ab7.png", 800, 200, 1},
-      {"1a0d9c9e8b3.png", 1890, 200, 1},
-    },
-  }
-  catalog["966444991-49547-44"] = scene
-  published["@7985231"] = scene
-end
-
--- Spin Trampolines / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da5fbf65.png", -1380, -1000, 1},
-      {"1a0da5f9082.png", -1380, 200, 1},
-      {"1a0da5f790c.png", 400, -1000, 1},
-      {"1a0f838e7e0.png", 400, 200, 1},
-    },
-  }
-  catalog["1545905817-821-24"] = scene
-  published["@7984877"] = scene
-end
-
--- Black Pond / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0da0b3694.png", -1380, -1000, 1},
-      {"1a0da09ee52.png", -1380, 200, 1},
-      {"1a0f838ff52.png", 800, -1000, 1},
-      {"1a0da0ac14d.png", 800, 200, 1},
-    },
-  }
-  catalog["832829552-31457-36"] = scene
-  published["@7984910"] = scene
-end
-
--- Honeymoon / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0f83916c5.png", -1380, -1000, 1},
-      {"1a0d9d597e0.png", -1380, 200, 1},
-      {"1a0d9d5c6c1.png", 800, -1000, 1},
-      {"1a0d9d568fd.png", 800, 200, 1},
-    },
-  }
-  catalog["261857337-60945-47"] = scene
-  published["@7984906"] = scene
-end
-
--- Light Dark / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9d0ba13.png", -1380, -1000, 1},
-      {"1a0d9d18d5b.png", -1380, 200, 1},
-      {"1a0d9d2f000.png", 800, -1000, 1},
-      {"1a0f8392e35.png", 800, 200, 1},
-    },
-  }
-  catalog["994962547-31312-57"] = scene
-  published["@7984948"] = scene
-  catalog["486093842-31252-57"] = scene
-  published["@7985733"] = scene
-end
-
--- Quad Cannons / two
-do
-  local scene = {
-    width=1600, height=400,
-    pieces={
-      {"1a0d9cb7983.png", -1380, -1000, 1},
-      {"1a0d9d05c4d.png", -1380, 200, 1},
-      {"1a0d9cfcfa2.png", -290, 200, 1},
-      {"1a0d9ceb4b8.png", 800, -1000, 1},
-      {"1a0f83945a1.png", 800, 200, 1},
-      {"1a0d9cf415f.png", 1890, 200, 1},
-    },
-  }
-  catalog["686773498-50234-45"] = scene
-  published["@7985007"] = scene
-end
-
--- No Jump Tower / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0f839edd7.png", -1380, -1000, 1},
-      {"1a0da4e7349.png", -1380, 200, 1},
-      {"1a0da4fd405.png", 400, -1000, 1},
-      {"1a0da4ee895.png", 400, 200, 1},
-    },
-  }
-  catalog["1033935322-46612-41"] = scene
-  published["@7984995"] = scene
-end
-
--- Portal Soccer / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da4f1757.png", -1380, -1000, 1},
-      {"1a0da4f463e.png", -1380, 200, 1},
-      {"1a0f83a0213.png", 400, -1000, 1},
-      {"1a0f83a198c.png", 400, 200, 1},
-    },
-  }
-  catalog["1549043415-38799-62"] = scene
-  published["@7985017"] = scene
-end
-
--- Cannon Soccer / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da57b347.png", -1380, -1000, 1},
-      {"1a0f839bae1.png", -1380, 200, 1},
-      {"1a0da569932.png", 400, -1000, 1},
-      {"1a0da5725dc.png", 400, 200, 1},
-    },
-  }
-  catalog["525795544-27176-58"] = scene
-  published["@7985019"] = scene
-end
-
--- Eeerie Basement / normal_small
-do
-  local scene = {
-    width=800, height=400,
-    pieces={
-      {"1a0da559750.png", -1380, -1000, 1},
-      {"1a0da5623ff.png", -1380, 200, 1},
-      {"1a0f839d251.png", 400, -1000, 1},
-      {"1a0da550aa8.png", 400, 200, 1},
-    },
-  }
-  catalog["859503558-49629-64"] = scene
-  published["@7985021"] = scene
-end
-
--- Cherry Blossom / four_three
-do
-  local scene = {
-    width=1200, height=400,
-    pieces={
-      {"1a0da6335f7.png", -1380, -1000, 1},
-      {"1a0da637c42.png", -1380, 200, 1},
-      {"1a0da631e7a.png", 600, -1000, 1},
-      {"1a0da6364cf.png", 600, 200, 1},
-      {"1a0f839747c.png", 366.76336375488916, 248.9928292046936, 0.06714471968709257},
-      {"1a0f839747c.png", 766.7633637548892, 248.9928292046936, 0.06714471968709257},
-    },
-  }
-  catalog["947432607-7939-27"] = scene
-  published["@7985277"] = scene
-  catalog["4852054-7879-27"] = scene
-  published["@7985692"] = scene
-end
-
-local active, personal, shown = nil, {}, {}
--- Temporarily off. Set to true to bring the map background artwork back.
-mapBackgrounds.enabled = false
--- Temporarily off. Set to true to bring back the court side-wall markers.
-mapBackgrounds.bordersEnabled = false
-local hidden, broadcast = {}, nil
-local status = "waiting for a gameplay map"
-local sent = 0
-local attributes = {'T','X','Y','L','H','P','c','o'}
-
--- Native-size PNGs match the original 14px marker without textarea borders.
-mapBackgrounds.borderImages = {'1a0f8be4795.png', '1a0f8be3022.png'} -- Left, right; native 14px width.
-local bordersDrawn, borderRects = false, {}
-local hiddenBorders, borderPersonal, borderShown = {}, {}, {}
-local borderShared
-
-local function clearBorders(name)
-  for _, id in ipairs(borderPersonal[name] or {}) do tfm.exec.removeImage(id) end
-  borderPersonal[name], borderShown[name] = nil, nil
-end
-
-function mapBackgrounds.showBorders(name)
-  if not mapBackgrounds.bordersEnabled then return end
-  if not bordersDrawn or mapBackgrounds.borderImages[1]=='' or mapBackgrounds.borderImages[2]=='' then return end
-  if name and (hiddenBorders[name] or borderShown[name] or not tfm.get.room.playerList[name]) then return end
-  if name and borderShared then borderShown[name]=true; return end
-  if not name then
-    if borderShared then return end
-    for player in pairs(tfm.get.room.playerList) do
-      if hiddenBorders[player] then
-        for viewer in pairs(tfm.get.room.playerList) do mapBackgrounds.showBorders(viewer) end
-        return
-      end
-    end
-  end
-  local ids={}
-  for i,r in ipairs(borderRects) do
-    -- Width always 1:1; height follows the XML court. No extra padding.
-    local id=tfm.exec.addImage(mapBackgrounds.borderImages[i],'!1000',r.x,0,name,1,r.height/400,0,1,0,0)
-    if id then ids[#ids+1]=id end
-  end
-  if name then borderPersonal[name],borderShown[name]=ids,true
-  else
-    borderShared=ids
-    for player in pairs(tfm.get.room.playerList) do borderShown[player]=true end
-  end
-end
-
-function mapBackgrounds.bordersHidden(name) return not mapBackgrounds.bordersEnabled or hiddenBorders[name]==true end
-
-function mapBackgrounds.toggleBorders(name)
-  if not mapBackgrounds.bordersEnabled or not tfm.get.room.playerList[name] then return end
-  hiddenBorders[name]=not hiddenBorders[name] or nil
-  if borderShared then
-    for _,id in ipairs(borderShared) do tfm.exec.removeImage(id) end
-    borderShared=nil
-    for viewer in pairs(tfm.get.room.playerList) do
-      clearBorders(viewer);mapBackgrounds.showBorders(viewer)
-    end
-  else clearBorders(name);mapBackgrounds.showBorders(name) end
-end
-
-local function drawCourtBorders(xml, width, height, searchMargin)
-  if bordersDrawn then return end
-  searchMargin = searchMargin or 80
-  local edges, distances = {0, width}, {math.huge, math.huge}
-  for tag in xml:gmatch('<S%s+[^>]*>') do
-    local x = tonumber(mapXml.attribute(tag, 'X'))
-    local y = tonumber(mapXml.attribute(tag, 'Y'))
-    local w = tonumber(mapXml.attribute(tag, 'L'))
-    local h = tonumber(mapXml.attribute(tag, 'H'))
-    local kind = tonumber(mapXml.attribute(tag, 'T'))
-    local collision = mapXml.attribute(tag, 'c')
-    local physics = {}
-    for value in ((mapXml.attribute(tag, 'P') or '') .. ','):gmatch('(.-),') do
-      physics[#physics + 1] = tonumber(value) or 0
-    end
-    if x and y and w and h and kind ~= 13 and kind ~= 9
-      and collision ~= '4' and (physics[1] or 0) == 0
-      and (physics[5] or 0) % 180 == 0
-      and w <= 100 and h >= height * 0.75
-      and y - h / 2 <= height * 0.25 and y + h / 2 >= height * 0.75 then
-      local faces = {x + w / 2, x - w / 2}
-      for side = 1, 2 do
-        local target = side == 1 and 0 or width
-        local distance = math.abs(faces[side] - target)
-        if distance <= searchMargin and distance < distances[side] then
-          edges[side], distances[side] = faces[side], distance
-        end
-      end
-    end
-  end
-  for side,x in ipairs(edges) do
-    borderRects[side]={x=x+(side==1 and -14 or 0),height=height}
-  end
-  bordersDrawn=true
-  mapBackgrounds.showBorders()
-end
-
--- These hash fields are non-negative integers; encode digits without relying
--- on the host's floating-point string formatting.
-local function integerKey(value)
-  local result = ''
-  repeat
-    result = string.char(48 + value % 10) .. result
-    value = math.floor(value / 10)
-  until value == 0
-  return result
-end
-
--- Keep only the last exact XML; published codes still bypass this fallback.
-local lastGeometryXML, lastGeometryKey
-local function geometryKey(xml)
-  if xml == lastGeometryXML then return lastGeometryKey end
-  local params = xml:match('<P%s+[^>]*>') or ''
-  local values = {(mapXml.attribute(params, 'L') or '800') .. '|' ..
-    (mapXml.attribute(params, 'H') or '400') .. ';'}
-  local count = 0
-  for tag in xml:gmatch('<S%s+[^>]*>') do
-    count = count + 1
-    local fields = {}
-    for i, key in ipairs(attributes) do fields[i] = mapXml.attribute(tag, key) or '' end
-    values[#values + 1] = table.concat(fields, '|') .. ';'
-  end
-  local hash, check = 0, 0
-  local value = table.concat(values)
-  for i = 1, #value do
-    local byte = value:byte(i)
-    hash = (hash * 31 + byte) % 2147483647
-    check = (check + byte) % 65521
-  end
-  local key = integerKey(hash) .. '-' .. integerKey(check) .. '-' .. integerKey(count)
-  lastGeometryXML, lastGeometryKey = xml, key
-  return key
-end
-
-function mapBackgrounds.newGame()
-  floorVisuals.newGame()
-  -- Images from the previous map have already been removed by the host.
-  active, personal, shown = nil, {}, {}
-  broadcast = nil
-  sent = 0
-  bordersDrawn, borderRects = false, {}
-  borderPersonal,borderShown,borderShared={},{},nil
-end
-
-function mapBackgrounds.clearPlayer(name)
-  floorVisuals.clearPlayer(name)
-  local ids = personal[name]
-  if ids then
-    for _, id in ipairs(ids) do tfm.exec.removeImage(id) end
-  end
-  personal[name], shown[name] = nil, nil
-end
-
-function mapBackgrounds.show(name)
-  if not mapBackgrounds.enabled then
-    -- Backgrounds are off: every player gets the hidden-background floor.
-    clubhouse.each(name, floorVisuals.show)
-    return
-  end
-  if name and hidden[name] then floorVisuals.show(name) end
-  if not active or (name and (shown[name] or hidden[name])) then return end
-  if not name then
-    for player in pairs(tfm.get.room.playerList) do
-      if hidden[player] then
-        for viewer in pairs(tfm.get.room.playerList) do mapBackgrounds.show(viewer) end
-        return
-      end
-    end
-  end
-  local ids = {}
-  for _, piece in ipairs(active.pieces) do
-    local id = tfm.exec.addImage(piece[1], piece.layer or '?1000', piece[2], piece[3], name,
-      piece[4], piece.scaleY or piece[4], 0, 1, 0, 0)
-    if id then ids[#ids + 1] = id end
-  end
-  sent = #ids
-  if name then
-    personal[name], shown[name] = ids, true
-  else
-    broadcast = ids
-    -- Broadcast when everybody wants backgrounds; retain the cheap default path.
-    for player in pairs(tfm.get.room.playerList) do shown[player] = true end
-  end
-end
-
-function mapBackgrounds.isHidden(name) return not mapBackgrounds.enabled or hidden[name] == true end
-
-function mapBackgrounds.toggleHidden(name)
-  if not mapBackgrounds.enabled or not tfm.get.room.playerList[name] then return end
-  hidden[name] = not hidden[name] or nil
-  if broadcast then
-    -- A shared image cannot be removed for one viewer only.
-    for _, id in ipairs(broadcast) do tfm.exec.removeImage(id) end
-    broadcast = nil
-    for viewer in pairs(tfm.get.room.playerList) do
-      mapBackgrounds.clearPlayer(viewer)
-      mapBackgrounds.show(viewer)
-    end
-  else
-    mapBackgrounds.clearPlayer(name)
-    mapBackgrounds.show(name)
-  end
-end
-
-function mapBackgrounds.leave(name)
-  mapBackgrounds.clearPlayer(name)
-  hidden[name], hiddenBorders[name] = nil, nil
-  clearBorders(name)
-end
-
-function mapBackgrounds.refresh(name)
-  if not active or not name then return false end
-  local now = os.time()
-  if type(shown[name]) == 'number' and now - shown[name] < 5000 then return false end
-  mapBackgrounds.clearPlayer(name)
-  mapBackgrounds.show(name)
-  shown[name] = now
-  return true
-end
-
-function mapBackgrounds.prepare()
-  local info = tfm.get.room.xmlMapInfo
-  if not info or type(info.xml) ~= 'string' then return false end
-  floorVisuals.setXML(info.xml, info.mapCode, mapLoad.getSourceTarget() or tfm.get.room.currentMap)
-  for name in pairs(hidden) do floorVisuals.show(name) end
-  local params = info.xml:match('<P%s+[^>]*>') or ''
-  local width = tonumber(mapXml.attribute(params, 'L')) or 800
-  local height = tonumber(mapXml.attribute(params, 'H')) or 400
-  local code = tostring(mapLoad.getSourceTarget() or tfm.get.room.currentMap)
-  if code:sub(1, 1) ~= '@' then code = '@' .. code end
-  local entry = published[code] or catalog[geometryKey(info.xml)]
-  -- Scene metadata follows every geometry and published-code alias.
-  local noBorders = entry and entry.hideBorders
-  -- Honeymoon's four-team background is not uploaded yet.
-  noBorders = noBorders or code == '@7984904' or code == '@7984905'
-    or code == '@7984906' or code == '@7984907'
-  -- Match live catalog targets so exclusions follow map reuploads and mode variants.
-  if not noBorders then
-    local excludedNames = {['quad cannons']=true, ['top player']=true,
-      chaos=true, lacostes=true, handball=true, squad=true}
-    for _, maps in ipairs({customMaps, customMapsThreeTeamsMode, customMapsFourTeamsMode}) do
-      for _, map in ipairs(maps) do
-        local name = type(map[3]) == 'string' and map[3]:lower() or ''
-        local allVariants = excludedNames[name] or name:find('soccer', 1, true)
-        local dustyTwoAlive = maps == customMapsFourTeamsMode and name == 'dusty journey'
-        if allVariants or dustyTwoAlive then
-          for _, slot in ipairs({1, 2, 5, 'twoTeams', 'extraLarge'}) do
-            local target = (allVariants or slot == 5) and map[slot]
-            if type(target) == 'string' and (target == code or target == info.xml
-              or (entry and published[target] == entry)) then
-              noBorders = true
-              break
-            end
-          end
-        end
-        if noBorders then break end
-      end
-      if noBorders then break end
-    end
-  end
-  if not noBorders then drawCourtBorders(info.xml, width, height, entry and entry.borderSearchMargin) end
-  if not mapBackgrounds.enabled then
-    status = "map backgrounds disabled"
-    mapBackgrounds.show()
-    return false
-  end
-  if roomConfig.settings.minimalist then status = "minimalist enabled"; return false end
-  if not entry then status = "no complete background for this map"; return false end
-  if width ~= entry.width or height ~= entry.height then
-    status = "map dimensions differ from the export"; return false
-  end
-  -- Add artwork only. Preserve the native XML, backgrounds and ground visibility.
-  status = "background requested"
-  active = entry
-  mapBackgrounds.show()
-  return false
-end
-
-function mapBackgrounds.diagnose(name)
-  local code = tostring(mapLoad.getSourceTarget() or tfm.get.room.currentMap)
-  if code:sub(1,1) == '<' then code = 'XML' end
-  tfm.exec.chatMessage('<j>BACKGROUND: map=' .. code .. ' status=' .. status ..
-    ' images=' .. tostring(sent) .. '/' .. tostring(active and #active.pieces or 0) .. '<n>', name)
-end
-
-end
-
-
-
 --[[ src/ui/panels/documents.lua ]]--
 
 function clubhouse.document(name, key, page)
@@ -20385,8 +13356,7 @@ function clubhouse.documentCallback(name, c)
     clubhouse.closeProfile(name)
     uiState.openRank[name] = false
     clubhouse.closeRanking(name)
-    ui.addWindow(266, "" .. playerState.language[name].tr.realModeRules .. "", name, 125, 60, 650, 300, 1, false, true,
-      playerState.language[name].tr.closeUIText)
+    clubhouse.document(name,"real_rules")
   else
     return false
   end
@@ -20425,7 +13395,6 @@ function clubhouse.refresh(name)
   clubhouse.closeWindows(name)
   clubhouse.launcher(name,23);clubhouse.launcher(name,30);clubhouse.launcher(name,31)
   if gameState.phase=="startGame" then
-    clubhouse.lobby(name)
     for id,r in pairs(clubhouse.joinAreas) do clubhouse.joinArea(id,r.text,name,r.x,r.y,r.width,r.height,r.background,r.border,r.alpha,r.fixed) end
   end
 end
@@ -20502,7 +13471,6 @@ end
 end
 
 function clubhouse.clearPlayer(name)
-  clubhouse.clearLobbyArtwork(name)
   clubhouse.pageRequests[name]=nil
   clubhouse.ballCategoryState[name]=nil
   clubhouse.cancelSelectionCooldown(name)
@@ -20523,25 +13491,16 @@ function clubhouse.prepareLobbyPlayer(name)
   clubhouse.cancelSelectionCooldown(name)
 end
 
--- Preserve broadcast ownership while rebuilding a current lobby viewer.
+-- Rebuild one current lobby viewer from scratch.
 function clubhouse.rebuildLobbyPlayer(name)
-  local viewers=clubhouse.lobbyArtworkViewers
-  local sharedArtwork=viewers and viewers[name] and
-    not (clubhouse.lobbyArtworkPlayers and clubhouse.lobbyArtworkPlayers[name])
   clubhouse.clearPlayer(name)
-  -- clearPlayer also forgets artwork ownership. A viewer of the current
-  -- broadcast still has those three images; only late arrivals need copies.
-  if sharedArtwork then viewers[name]=true end
   clubhouse.closeWindows(name)
-  clubhouse.lobby(name)
 end
 
 function clubhouse.releaseDepartedState(name)
   -- Only after departure cleanup: live panel resets also call clearPlayer.
   -- These values are initialized again on arrival; session data stays intact.
   uiState.pagesList[name]=nil
-  uiState.selectMapImages[name]=nil
-  uiState.playerAchievementsImages[name]=nil
   uiState.pagePlayerSettings[name]=nil
   uiState.selectMapOpen[name]=nil
   uiState.selectMapPage[name]=nil
@@ -20553,20 +13512,18 @@ function clubhouse.releaseDepartedState(name)
 end
 
 function clubhouse.reset()
-  clubhouse.clearLobbyArtwork()
   local names={};for name in pairs(clubhouse.views) do names[#names+1]=name end
   for _,name in ipairs(names) do clubhouse.clearPlayer(name) end
-  clubhouse.joinAreas={};clubhouse.scoreAreas={}
+  clubhouse.joinAreas={}
 end
 
 function clubhouse.newGame()
-  clubhouse.clearLobbyArtwork()
   clubhouse.each(nil,function(name)
     clubhouse.closeWindows(name)
     clubhouse.clear(name,"victory")
     clubhouse.clear(name,"score")
   end)
-  if gameState.phase=="startGame" then clubhouse.lobby() else clubhouse.removeLobby() end
+  if gameState.phase~="startGame" then clubhouse.removeLobby() end
 end
 
 
@@ -20578,7 +13535,8 @@ function clubhouse.launcher(name, id)
     local index = id == 23 and 1 or id == 30 and 2 or 3
     local b = clubhouse.launchers[index]
     local key = "launcher" .. id
-    if (id ~= 23 and clubhouse.hasPanel(player)) or gameState.phase ~= "startGame" then
+    if (id ~= 23 and clubhouse.hasPanel(player)) or gameState.phase ~= "startGame"
+      or (id == 31 and (roomConfig.permissions[player] or 1) < 2) then
       clubhouse.clear(player, key);return
     end
     if lobbyTransition and not lobbyTransition.allowsDraw(player) then return end
@@ -20611,28 +13569,6 @@ function clubhouse.clearPanels(name, skipRestore)
     clubhouse.launcher(player,23)
     if not skipRestore then clubhouse.restoreLobbyControls(player) end
   end)
-end
-
-function clubhouse.clearLobbyArtwork(name)
-  local personal=clubhouse.lobbyArtworkPlayers or {}
-  if name then
-    for _,id in pairs(personal[name] or {}) do tfm.exec.removeImage(id) end
-    personal[name]=nil
-    if clubhouse.lobbyArtworkViewers then clubhouse.lobbyArtworkViewers[name]=nil end
-    return
-  end
-  for _,images in pairs(personal) do
-    for _,id in pairs(images) do tfm.exec.removeImage(id) end
-  end
-  for _,id in pairs(clubhouse.lobbyArtwork or {}) do tfm.exec.removeImage(id) end
-  clubhouse.lobbyArtwork=nil
-  clubhouse.lobbyArtworkPlayers=nil
-  clubhouse.lobbyArtworkViewers=nil
-end
-
--- The lobby currently draws no artwork (background and logos removed).
--- Kept as an entry point so existing callers stay unchanged.
-function clubhouse.lobby(name)
 end
 
 -- Index is the roster slot; Blue callback numbers differ outside 3-team mode.
@@ -20692,7 +13628,10 @@ function clubhouse.joinArea(id, text, name, x, y, width, height, background, bor
     if not occupied or text:find(">" .. player,1,true) then rendered="<a href='event:" .. event .. "'>" .. rendered .. "</a>" end
     clubhouse.image(player,key,filename,x,y,"background","~" .. id)
     clubhouse.area(player,key,id,"<p align='center'><font size='" .. (occupied and 10 or 12) .. "' color='#E3ECE7'>" .. rendered .. "</font></p>",x+18,y+9,116,20)
-    clubhouse.state(player,key).signature=signature
+    local drawn=clubhouse.state(player,key)
+    drawn.signature=signature
+    drawn.text,drawn.x,drawn.y=text,x,y
+    drawn.translation=playerState.language[player] and playerState.language[player].tr
   end)
 end
 
@@ -20705,16 +13644,19 @@ function clubhouse.hasPanel(name)
 end
 
 function clubhouse.lobbyTimer(name)
+  local seconds=gameState.match.round.initTimer
   clubhouse.each(name,function(player)
+    -- Opening a panel clears this view, so a current one needs no further checks.
+    local drawn=clubhouse.views[player] and clubhouse.views[player].lobbyTimer
+    if drawn and drawn.seconds==seconds and drawn.areas[7] and gameState.phase=="startGame" then return end
     if gameState.phase~="startGame" or clubhouse.hasPanel(player) then
       clubhouse.clear(player,"lobbyTimer")
       return
     end
     if lobbyTransition and not lobbyTransition.allowsDraw(player) then return end
     local state=clubhouse.state(player,"lobbyTimer")
-    if state.seconds==gameState.match.round.initTimer and state.areas[7] then return end
-    clubhouse.area(player,"lobbyTimer",7,"<p align='center'><font size='18' color='#E3ECE7'>" .. string.format("%d",gameState.match.round.initTimer) .. "</font></p>",375,65,50,25)
-    state.seconds=gameState.match.round.initTimer
+    clubhouse.area(player,"lobbyTimer",7,"<p align='center'><font size='18' color='#E3ECE7'>" .. string.format("%d",seconds) .. "</font></p>",375,65,50,25)
+    state.seconds=seconds
   end)
 end
 
@@ -20728,12 +13670,19 @@ function clubhouse.restoreLobbyControls(name)
   if lobbyTransition and not lobbyTransition.allowsDraw(name) then return end
   if not tfm.get.room.playerList[name] or gameState.phase~="startGame" or clubhouse.hasPanel(name) then return end
   clubhouse.lobbyTimer(name)
-  for id,r in pairs(clubhouse.joinAreas) do clubhouse.joinArea(id,r.text,name,r.x,r.y,r.width,r.height,r.background,r.border,r.alpha,r.fixed) end
+  local views=clubhouse.views[name] or {}
+  local translation=playerState.language[name] and playerState.language[name].tr
+  for id,r in pairs(clubhouse.joinAreas) do
+    -- Rebuild only seats that are missing or no longer current for this viewer.
+    local drawn=views["join"..id]
+    if not drawn or drawn.text~=r.text or drawn.x~=r.x or drawn.y~=r.y or drawn.translation~=translation then
+      clubhouse.joinArea(id,r.text,name,r.x,r.y,r.width,r.height,r.background,r.border,r.alpha,r.fixed)
+    end
+  end
   clubhouse.launcher(name,30);clubhouse.launcher(name,31)
 end
 
 function clubhouse.removeLobby()
-  clubhouse.clearLobbyArtwork()
   clubhouse.each(nil,function(player)
     clubhouse.clear(player,"launcher23")
     clubhouse.clear(player,"menu")
@@ -20752,8 +13701,17 @@ function clubhouse.drawScores(entries,viewer)
   -- Frames and numbers share map coordinates, so neither follows the camera.
   -- Text is shared only within this draw; later scores always build fresh text.
   local scoreTexts, detailTexts
+  -- Real Mode asks for a redraw on every touch. Viewers already showing these
+  -- exact entries are skipped; clearing a score view discards its signature.
+  local parts = {}
+  for slot,entry in ipairs(entries) do
+    parts[slot] = table.concat({tostring(entry.value),entry.color,entry.x,entry.detail or "",entry.detailX or ""},"|")
+  end
+  local signature = table.concat(parts,";")
   clubhouse.each(viewer,function(player)
-    clubhouse.beginUpdate(player,"score")
+    local view = clubhouse.views[player] and clubhouse.views[player].score
+    if view and view.scoreSignature == signature then return end
+    clubhouse.beginUpdate(player,"score").scoreSignature = signature
     if not scoreTexts then scoreTexts, detailTexts = {}, {} end
     for slot,entry in ipairs(entries) do
       local x = entry.x
@@ -21215,54 +14173,35 @@ do
 
   function clubhouse.settings(name)
     if not uiState.settings[name] then return end
-    local admin=(roomConfig.permissions[name] or 1)>=2
+    -- Every page changes the room, so only admins may open the panel.
+    if (roomConfig.permissions[name] or 1)<2 then
+      uiState.settings[name]=false
+      clubhouse.clear(name,"settings")
+      clubhouse.restoreLobbyControls(name)
+      return
+    end
     clubhouse.panel(name,"settings")
     clubhouse.closeLabel(name,"settings")
-    local page=admin and (tonumber(uiState.pagePlayerSettings[name]) or 1) or 3
-    if page<1 or page>4 then page=1 end
+    local page=tonumber(uiState.pagePlayerSettings[name]) or 1
+    if page<1 or page>3 then page=1 end
     uiState.pagePlayerSettings[name]=page
     if not uiState.settingsMode[name] or page~=1 then clubhouse.clear(name,"dropdown_modes") end
     if not uiState.settingsMode[name] or page~=2 then clubhouse.clear(name,"dropdown_map_sizes") end
-    clubhouse.label(name,"settings","tab_left",nil,admin and "prevSettings1" or nil,(page==1 or page==4) and "#DEC18A" or "#A9BCB4")
-    clubhouse.label(name,"settings","tab_right",nil,admin and "nextSettings2" or "nextSettings3",(page==2 or page==3) and "#DEC18A" or "#A9BCB4")
-    if page==4 then
-      clubhouse.defaultMapSettings(name)
-      clubhouse.navigation(name,"settings",2,4,"prevSettings1","nextSettings2")
-      clubhouse.endUpdate(name,"settings")
-      return
-    end
+    clubhouse.label(name,"settings","tab_left",nil,"prevSettings1",(page==1 or page==3) and "#DEC18A" or "#A9BCB4")
+    clubhouse.label(name,"settings","tab_right",nil,"nextSettings2",page==2 and "#DEC18A" or "#A9BCB4")
     if page==3 then
-      clubhouse.personalDisplayOptions(name)
-      clubhouse.label(name,"settings","label_3",clubhouse.text(name,"display.personal"),nil,"#DEC18A")
-      clubhouse.label(name,"settings","label_4",clubhouse.text(name,"display.session"),nil,"#A9BCB4")
-      for i=3,4 do clubhouse.label(name,"settings","action_"..i,"") end
-      clubhouse.navigation(name,"settings",admin and 4 or 1,admin and 4 or 1,"prevSettings2",nil)
+      clubhouse.defaultMapSettings(name)
+      clubhouse.navigation(name,"settings",2,3,"prevSettings1","nextSettings2")
       clubhouse.endUpdate(name,"settings")
       return
     end
     drawSettingsRows(name, page)
-    clubhouse.navigation(name,"settings",page==1 and 1 or 3,4,"prevSettings4",page==1 and "nextSettings4" or "nextSettings3")
+    clubhouse.navigation(name,"settings",page==1 and 1 or 3,3,"prevSettings3",page==1 and "nextSettings3" or nil)
     if uiState.settingsMode[name] then
       drawSettingsDropdown(name, page)
     end
     clubhouse.endUpdate(name,"settings")
   end
-end
-
--- Reuse the hosted settings image and its two first action frames.
-function clubhouse.personalDisplayOptions(name)
-  clubhouse.label(name,"settings","label_1",clubhouse.text(name,"display.background"))
-  clubhouse.label(name,"settings","label_2",clubhouse.text(name,"display.indicator"))
-  clubhouse.label(name,"settings","action_1",clubhouse.text(name,mapBackgrounds.isHidden(name) and "display.hidden" or "display.visible"),"toggleMapBackground")
-  clubhouse.label(name,"settings","action_2",clubhouse.text(name,mapBackgrounds.bordersHidden(name) and "display.hidden" or "display.visible"),"toggleCourtIndicator")
-end
-
--- Personal display changes belong to the settings panel after the shared input guard.
-function clubhouse.personalDisplayCallback(name, c)
-  if not uiState.settings[name] or uiState.pagePlayerSettings[name]~=3 or not (clubhouse.views[name] and clubhouse.views[name].settings) then return end
-  if c=='toggleMapBackground' then mapBackgrounds.toggleHidden(name)
-  else mapBackgrounds.toggleBorders(name) end
-  clubhouse.personalDisplayOptions(name)
 end
 
 function clubhouse.defaultMapSettings(name)
@@ -21282,7 +14221,7 @@ function clubhouse.defaultMapCallback(name,callback)
   local views=clubhouse.views[name] or {}
   local picking=views.selector and views.selector.defaultMapPicker
   if callback=="chooseDefaultMap" or callback=="clearDefaultMap" then
-    if not uiState.settings[name] or uiState.pagePlayerSettings[name]~=4 or not views.settings then return end
+    if not uiState.settings[name] or uiState.pagePlayerSettings[name]~=3 or not views.settings then return end
     if callback=="clearDefaultMap" then roomConfig.settings.defaultMap=nil;clubhouse.refreshSettings();return end
     if gameState.match.mode.realMode then return end
     clubhouse.closeWindows(name)
@@ -21298,7 +14237,7 @@ function clubhouse.defaultMapCallback(name,callback)
     roomConfig.settings.defaultMap=gameMaps.selectionCatalog()[index][3]
   end
   clubhouse.closeWindows(name)
-  uiState.settings[name]=true;uiState.pagePlayerSettings[name]=4
+  uiState.settings[name]=true;uiState.pagePlayerSettings[name]=3
   clubhouse.refreshSettings()
 end
 
@@ -21375,8 +14314,8 @@ end
 
 local function changeSettingsPage(name, c)
   local page = tonumber(string.sub(c, 13))
-  if page ~= 1 and page ~= 2 and page ~= 3 and page ~= 4 then return true end
-  if (roomConfig.permissions[name] or 1)<2 and page~=3 then return true end
+  if page ~= 1 and page ~= 2 and page ~= 3 then return true end
+  if (roomConfig.permissions[name] or 1)<2 then return true end
   uiState.settingsMode[name] = false
   uiState.pagePlayerSettings[name] = page
 
@@ -21458,6 +14397,7 @@ function clubhouse.settingsCallback(name, c)
   elseif c == "consumables" then
     toggleConsumables(name)
   elseif c == "settings" then
+    if (roomConfig.permissions[name] or 1)<2 then return true end
     clubhouse.closeWindows(name, true)
     uiState.settings[name] = true
 
@@ -21509,50 +14449,11 @@ end
 
 
 
---[[ src/ui/removeWindow/closeWindow.lua ]]--
-
-function clubhouse.closeLegacyWindow(id, name)
-  local number = tonumber(id)
-  if number == 23 or number == 30 or number == 31 then clubhouse.clear(name, "launcher" .. number) end
-  if number == 24 then
-    for _, key in ipairs({"settings","selector","selector_balls","help","credits","sync","dropdown_modes","dropdown_map_sizes"}) do clubhouse.clear(name,key) end
-  elseif number == 266 then clubhouse.clear(name,"real_rules") end
-  local id = tostring(id)
-  local str = "0"
-  ui.removeTextArea(id, name)
-  for i = 1, 9 do
-    ui.removeTextArea(id .. "" .. str .. "", name)
-    str = "" .. str .. "0"
-  end
-end
-
-
-
---[[ src/ui/removeWindow/removeButtons.lua ]]--
-
-function clubhouse.removeLegacyButtons(id, name)
-  local id = tostring(id)
-  local str = "000000000"
-  ui.removeTextArea(id, name)
-  for i = 10, 14 do
-    ui.removeTextArea(id .. "" .. str .. "", name)
-    str = "" .. str .. "0"
-  end
-end
-
-
-
 --[[ src/ui/removeWindow/removeSelectUi.lua ]]--
 
 function clubhouse.clearSelectors(name)
   clubhouse.clear(name, "selector")
   clubhouse.clear(name, "selector_balls")
-  uiState.selectMapImages[name] = uiState.selectMapImages[name] or {}
-
-  for i = 1, #uiState.selectMapImages[name] do
-    tfm.exec.removeImage(uiState.selectMapImages[name][i])
-  end
-  uiState.selectMapImages[name] = {}
 end
 
 
@@ -21571,8 +14472,8 @@ end
 --[[ src/ui/removeWindow/removeWindowsOnBottom.lua ]]--
 
 function clubhouse.removeBottomWindows()
-  clubhouse.closeLegacyWindow(30, nil)
-  clubhouse.closeLegacyWindow(31, nil)
+  clubhouse.clear(nil,"launcher30")
+  clubhouse.clear(nil,"launcher31")
 end
 
 
@@ -21600,12 +14501,6 @@ function clubhouse.scheduleTrophyRemoval(name)
     end
   end, 10000, 1, "trophy" .. name .. "")
 end
-
-
-
---[[ src/ui/removeWindow/trophies/removeUiTrophies.lua ]]--
-
--- Profile closure is defined with its private state in ui/addWindow/profileUi.lua.
 
 
 
@@ -21818,7 +14713,6 @@ function gameState.resetMatch()
       teamsMode = false,
       twoTeamsMode = false,
       realMode = false,
-      actualMode = "",
       threeTeamsMode = false
     },
     rules = {
@@ -21826,7 +14720,6 @@ function gameState.resetMatch()
       banCommandIsEnabled = true,
       killSpec = false,
       physicObjectForce = 1,
-      enableAfkMode = false,
       consumables = false
     },
     balls = {
@@ -21916,8 +14809,6 @@ local function resetRoundState()
 
   gameState.resetMatch()
 
-  playerState.coordinates = {}
-  gameState.court.webY = 460
   playerState.nextGroundId = 100000 -- Player grounds: separate from XML grounds and 99990..99998 map helpers.
   playerState.physicId = {}
   gameScores.reset()
@@ -21938,19 +14829,12 @@ local function resetPlayerForLobby(name, prepared)
   playerState.force[name] = 0
   playerState.canTransform[name] = true
   playerState.inGame[name] = false
-  playerState.coordinates[name] = { x = 0, y = 0 }
   playerState.physicId[name] = 0
   sessionRanking.resetPlayerHistory(name)
   playerState.dead[name] = false
   playerState.pressSpace[name] = false
   playerState.outOfCourt[name] = false
   playerState.outOfCourtText[name] = false
-
-  --[[
-  for i = 1, #keys do
-    system.bindKeyboard(name, keys[i], true, true)
-  end
-  ]]
 
   tfm.exec.setNameColor(name, 0xD1D5DB)
   tfm.exec.setPlayerScore(name, 0, false)
@@ -22008,8 +14892,6 @@ function matchLifecycle.resetLobby(staged, prepared)
 
   clubhouse.launcher(nil,23)
   clubhouse.launcher(nil,30)
-
-  ui.removeTextArea(0)
 
   resetLobbySeats()
 
